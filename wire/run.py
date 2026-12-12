@@ -40,8 +40,13 @@ def words(t):
     return [w for w in re.findall(r"[a-z0-9']+", t) if w not in STOP and len(w) > 2]
 
 
+def _stems(ws):
+    # "Serbia"/"Serbian", "kills"/"killed" count as the same word; bare numbers are ignored
+    return {w[:5] for w in ws if not w.isdigit()}
+
+
 def jacc(a, b):
-    a, b = set(a), set(b)
+    a, b = _stems(a), _stems(b)
     return len(a & b) / max(1, len(a | b))
 
 
@@ -123,7 +128,7 @@ def pick(items, state):
             if c == "africa" and sum(1 for x in chosen if x["cont"] == "africa") >= AFRICA_MAX * 2:
                 continue
             q = [it for it in queues[c] if kinds[it["kind"]] < KIND_MAX[it["kind"]] * 2
-                 and not any(jacc(it["words"], y["words"]) >= 0.34 for y in chosen)]
+                 and not any(jacc(it["words"], y["words"]) >= 0.3 for y in chosen)]
             if not q:
                 continue
             # prefer a kind this run hasn't had yet, then score
