@@ -335,14 +335,16 @@ def push_supabase(stories):
     url, key = os.getenv("SUPABASE_URL", "").rstrip("/"), os.getenv("SUPABASE_SERVICE_KEY", "")
     if not url or not key:
         return
-    h = {"apikey": key, "Authorization": f"Bearer {key}", "Content-Type": "application/json", "Prefer": "resolution=merge-duplicates,return=minimal"}
+    h = {"apikey": key, "Content-Type": "application/json", "Prefer": "resolution=merge-duplicates,return=minimal"}
+    if not key.startswith("sb_"):  # legacy service_role JWT; new sb_secret_ keys go in apikey only
+        h["Authorization"] = f"Bearer {key}"
     rows = [{"path": f"stories/{s['id']}", "col": "stories", "doc_id": s["id"], "data": {k: v for k, v in s.items() if k != "id"}} for s in stories]
     rows.append({"path": "wire/status", "col": "wire", "doc_id": "status",
                  "data": {"lastRun": int(now.timestamp() * 1000), "lastCount": len(stories), "note": f"{len(stories)} stories from the wire"}})
     r = requests.post(f"{url}/rest/v1/docs?on_conflict=path", headers=h, json=rows, timeout=30)
     if not r.ok:
         log(f"Supabase write failed: HTTP {r.status_code} {r.text[:200]}")
-        return
+        sys.exit(1)
     log(f"Published {len(stories)} stories to the website")
     # keep the newest 200 stories
     r = requests.get(f"{url}/rest/v1/docs", headers=h, params={"select": "ts", "col": "eq.stories", "order": "ts.desc", "offset": "199", "limit": "1"}, timeout=30)
