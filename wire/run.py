@@ -177,16 +177,33 @@ SCHEMA = {
 }
 
 
+GEMINI_SCHEMA_OK = True
+
+
 def ask_gemini(prompt):
     key = os.environ["GEMINI_API_KEY"]
     model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-    body = {"systemInstruction": {"parts": [{"text": STYLE}]},
-            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json", "responseSchema": SCHEMA}}
-    r = requests.post(url, params={"key": key}, json=body, timeout=90)
+    global GEMINI_SCHEMA_OK
+    def call(with_schema):
+        sys_text = STYLE if with_schema else STYLE + "\n\nReturn ONE JSON object with exactly these keys and allowed values: " + json.dumps(SCHEMA["properties"])
+        cfg = {"temperature": 0.4, "responseMimeType": "application/json"}
+        if with_schema:
+            cfg["responseSchema"] = SCHEMA
+        body = {"systemInstruction": {"parts": [{"text": sys_text}]},
+                "contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": cfg}
+        return requests.post(url, headers={"x-goog-api-key": key}, json=body, timeout=90)
+    r = call(GEMINI_SCHEMA_OK)
+    if r.status_code == 400 and GEMINI_SCHEMA_OK:
+        log(f"    gemini 400 with schema: {r.text[:300]}")
+        GEMINI_SCHEMA_OK = False
+        r = call(False)
+    if not r.ok:
+        log(f"    gemini said: {r.text[:300]}")
     r.raise_for_status()
-    return json.loads(r.json()["candidates"][0]["content"]["parts"][0]["text"])
+    txt = r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+    txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", txt)
+    return json.loads(txt)
 
 
 def ask_openai_compat(prompt):
