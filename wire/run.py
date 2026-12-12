@@ -162,11 +162,11 @@ SCHEMA = {
         "ok": {"type": "boolean"},
         "continent": {"type": "string", "enum": CONTS},
         "cat": {"type": "string", "enum": ["africa", "world", "sports", "music", "fashion", "life"]},
-        "sub": {"type": "string", "enum": ["politics", "business", "startups", "tragedy", ""]},
-        "reg": {"type": "string", "enum": ["west", "east", "south", "north", "central", "pan", ""]},
+        "sub": {"type": "string", "enum": ["politics", "business", "startups", "tragedy"]},
+        "reg": {"type": "string", "enum": ["west", "east", "south", "north", "central", "pan"]},
         "c": {"type": "string"},
-        "wt": {"type": "string", "enum": ["conflict", "economy", "tech", "politics", "climate", ""]},
-        "g": {"type": "string", "enum": ["afrobeats", "amapiano", "rnb", "hiphop", "rap", "afrohouse", "east", "gospel", "alte", "global", ""]},
+        "wt": {"type": "string", "enum": ["conflict", "economy", "tech", "politics", "climate"]},
+        "g": {"type": "string", "enum": ["afrobeats", "amapiano", "rnb", "hiphop", "rap", "afrohouse", "east", "gospel", "alte", "global"]},
         "aud": {"type": "array", "items": {"type": "string", "enum": ["young", "grown"]}},
         "tag": {"type": "string"}, "title": {"type": "string"}, "hook": {"type": "string"},
         "body": {"type": "string"}, "label": {"type": "string", "enum": ["Why this matters", "What this means next", "Next up", "Our call", "What to watch"]},
@@ -182,7 +182,7 @@ GEMINI_SCHEMA_OK = True
 
 def ask_gemini(prompt):
     key = os.environ["GEMINI_API_KEY"]
-    model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+    model = os.getenv("GEMINI_MODEL") or "gemini-3.5-flash-lite"
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     global GEMINI_SCHEMA_OK
     def call(with_schema):
@@ -194,6 +194,11 @@ def ask_gemini(prompt):
                 "contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": cfg}
         return requests.post(url, headers={"x-goog-api-key": key}, json=body, timeout=90)
     r = call(GEMINI_SCHEMA_OK)
+    if r.status_code == 404 and model != "gemini-3.5-flash-lite":
+        log(f"    {model} unavailable, switching to gemini-3.5-flash-lite")
+        os.environ["GEMINI_MODEL"] = model = "gemini-3.5-flash-lite"
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        r = call(GEMINI_SCHEMA_OK)
     if r.status_code == 400 and GEMINI_SCHEMA_OK:
         log(f"    gemini 400 with schema: {r.text[:300]}")
         GEMINI_SCHEMA_OK = False
