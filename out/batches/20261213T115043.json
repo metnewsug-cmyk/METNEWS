@@ -1,0 +1,138 @@
+[
+ {
+  "tag": "USA · Protests",
+  "title": "Rallies across the US honour Chinese chef killed in New York subway attack",
+  "hook": "Thousands of demonstrators marched across the US to mourn a Chinese chef who died after being beaten in the New York City subway.",
+  "body": "More than 100 events took place from Anchorage to Brooklyn following the death of 42-year-old Jacky Jie Cai Liang. Mr Liang was attacked in late November and died in hospital on 4 December. Three young suspects remain in custody, with the oldest facing a murder charge. The victim's family arrived in the US for an upcoming funeral service after receiving emergency travel visas.",
+  "take": "The killing has sparked global outrage and mass demonstrations calling for public safety reforms and protection for immigrant families. Local authorities responded by boosting security forces across the subway network.",
+  "stat": "100",
+  "statLabel": "Number of rallies planned across the US to honour the chef",
+  "label": "Why this matters",
+  "art": "candle",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "conflict",
+  "id": "rallies-across-the-us-honour-chinese-chef-2026-12-13",
+  "src": "ABC News Australia",
+  "url": "https://www.abc.net.au/news/2026-12-13/us-rallies-honour-immigrant-jie-cai-liang-nyc-subway-attack/107494450",
+  "via": "wire",
+  "ts": 1797162643388
+ },
+ {
+  "tag": "Las Vegas · UFC 335",
+  "title": "Diego Lopes claims BMF title with quick knockout at UFC 335",
+  "hook": "Diego Lopes secured a fast victory in Las Vegas, stopping Charles Oliveira inside the opening minute to claim the BMF belt.",
+  "body": "Diego Lopes secured a career-defining victory at UFC 335 in Las Vegas by knocking out Charles Oliveira in 58 seconds. The 31-year-old caught his fellow Brazilian with a sharp combination at the T-Mobile Arena to capture the belt. In the co-main event, Alex Pereira defeated Sergei Pavlovich with a knockout to eye another title shot. Meanwhile, Britain's Shanelle Dyer suffered her first defeat in the promotion against veteran Angela Hill.",
+  "take": "The rapid finish cements Lopes near the top of the lightweight division. For Oliveira, the loss prompts questions about his future in the sport following a difficult period.",
+  "stat": "58",
+  "statLabel": "Seconds taken by Diego Lopes to knock out Charles Oliveira",
+  "label": "What this means next",
+  "art": "globe",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "wr": "americas",
+  "id": "diego-lopes-claims-bmf-title-with-quick-2026-12-13",
+  "src": "BBC Sport",
+  "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797162583388
+ },
+ {
+  "tag": "Japan · Monarchy",
+  "title": "Japan Princess Aiko supporters protest male-only succession law",
+  "hook": "Angry fans of Japan's Princess Aiko have turned into street activists after new rules barred her from becoming empress.",
+  "body": "Prime Minister Sanae Takaichi pushed through regulations keeping Japan's imperial succession strictly male-only, excluding Princess Aiko. Protesters have gathered over 120,000 signatures in a petition for a gender-equal system. Rallies in Tokyo have drawn conservative women and retirees who are speaking out against sexism in government for the first time. The line of succession will instead pass to the emperor's younger brother and then to his son, Prince Hisahito.",
+  "take": "The protests highlight a rare public clash between ordinary citizens and traditionalist politicians over gender equality in high places. Experts note it serves as a broad test of how well Japan's political leadership listens to public opinion.",
+  "stat": "120,000",
+  "statLabel": "Signatures gathered by protesters for a gender-equal royal system",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "politics",
+  "id": "japan-princess-aiko-supporters-protest-male-only-2026-12-13",
+  "src": "The Straits Times",
+  "url": "https://www.straitstimes.com/asia/east-asia/new-law-bans-japanese-princess-from-becoming-empress-her-fans-are-taking-to-the-streets-to-protest",
+  "via": "wire",
+  "ts": 1797162463388
+ },
+ {
+  "tag": "Global · Energy",
+  "title": "BP faces investor scrutiny over strategy after windfall from Iran conflict",
+  "hook": "Energy giant BP prepares to reveal its long-term direction in New York, as markets look for clues on how the firm will use funds from a 2026 industry windfall.",
+  "body": "BP will host its Strategy Day in New York on Tuesday to outline its future plans following a period of leadership change and buyout rumors. The energy firm reported that net debt dropped to $13.9 billion by the end of September, hitting its target early. Analysts expect the company to address debt reduction, potential share buybacks, and its core oil and gas operations during the event. Meanwhile, activist group ACCR warned against new fossil fuel exploration due to historical value losses.",
+  "take": "The upcoming strategy update will test whether BP leans toward rewarding investors or accelerating debt cuts after a lucrative period. How the firm balances cash returns against broader energy transition pressures will set the tone for its market valuation.",
+  "stat": "$13.9bn",
+  "statLabel": "BP's net debt at the end of September",
+  "label": "What this means next",
+  "art": "money",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "economy",
+  "id": "bp-faces-investor-scrutiny-over-strategy-after-2026-12-13",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+  "via": "wire",
+  "ts": 1797162343388
+ },
+ {
+  "tag": "Kenya · Transport",
+  "title": "Traffic halts on Thika Road after two matatus overturn",
+  "hook": "Two public service vehicles collided near Garden City Mall on Sunday, temporarily halting traffic.",
+  "body": "Traffic slowed down along the Thika Road outbound carriageway after two matatus crashed and overturned on 13 Dec. One vehicle belonged to NICCO Sacco, while details regarding the second transport provider remained unknown. Witnesses reported that one of the vehicles lost control and swerved into the opposing lane. Bystanders rushed to the wreckage to help potential victims while authorities worked to clear the route.",
+  "take": "Road safety concerns remain a key issue for commuters using major transit routes across the region. Authorities are expected to provide further updates once investigations into the incident conclude.",
+  "stat": "13 Dec",
+  "statLabel": "Date of the traffic collision along Thika Road",
+  "label": "What to watch",
+  "art": "car",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "east",
+  "c": "Kenya",
+  "sub": "tragedy",
+  "id": "traffic-halts-on-thika-road-after-two-2026-12-13",
+  "src": "Kenyans.co.ke",
+  "url": "https://www.kenyans.co.ke/news/130245-thika-road-traffic-disrupted-after-two-matatus-collide-near-garden-city",
+  "via": "wire",
+  "ts": 1797162403388
+ },
+ {
+  "tag": "USA · Midterms",
+  "title": "Republicans secure final House seats after Louisiana runoff",
+  "hook": "The Republican Party claimed the last two congressional seats from the US midterms following runoffs in Louisiana.",
+  "body": "Gabe Firment and Blake Miguez won election to the House on Saturday after the initial vote last month triggered a runoff. Firment took the fifth district, while Miguez defeated Chauna Banks in the sixth district. Despite these wins, the Democrats secured control of the House with a majority of 260-175. The elections served as a referendum on President Donald Trump's second term, with voters focused on living costs and the Iran war.",
+  "take": "The conclusion of the midterm contests finalises the legislative map as parties prepare for the new congressional term. Observers will watch how the balance of power affects policy decisions on domestic costs and foreign affairs.",
+  "stat": "260-175",
+  "statLabel": "Democratic majority in the US House of Representatives",
+  "label": "What this means next",
+  "art": "capitol",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "republicans-secure-final-house-seats-after-louisiana-2026-12-13",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797162523388
+ }
+]
