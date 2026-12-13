@@ -1,0 +1,70 @@
+[
+ {
+  "tag": "Gaza · Conflict",
+  "title": "Baby born via emergency C-section after air strike kills parents in Gaza",
+  "hook": "Doctors in southern Gaza delivered a baby boy via emergency C-section after an air strike killed his parents.",
+  "body": "Medics at Nasser Hospital performed an emergency delivery on Saturday after the mother's body arrived following an overnight strike in Mawasi. The infant, whose parents Rawiya Abu Mousa and Tawfiq were killed in the blast, sustained a shrapnel injury to his back. Medical staff placed the newborn on a ventilator while he remains under observation in hospital. The military confirmed the strike targeted an operative, as regional violence persists despite previous diplomatic efforts.",
+  "take": "The incident highlights the severe human toll of ongoing hostilities in the region. Medical teams continue to provide critical care to the newborn as wider conflict dynamics persist.",
+  "stat": "1,763",
+  "statLabel": "Palestinians killed since the ceasefire came into effect",
+  "label": "What this means next",
+  "art": "health",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "baby-born-via-emergency-c-section-after-2026-12-13",
+  "src": "ABC News Australia",
+  "url": "https://www.abc.net.au/news/2026-12-13/baby-born-c-section-in-gaza-after-mother-killed-in-israel-strike/107493866",
+  "via": "wire",
+  "ts": 1797122644452
+ },
+ {
+  "tag": "Israel · Politics",
+  "title": "Israelis stage rival rallies in Tel Aviv over new government",
+  "hook": "Thousands of Israelis have gathered in Tel Aviv for opposing demonstrations following the formation of a new administration.",
+  "body": "Opposing groups of demonstrators filled the streets of Tel Aviv on Saturday as the country's new administration began its tenure. Police deployed water cannons and arrested 24 individuals after some demonstrators blocked a major highway, hurled stones, and set tyres ablaze. Five law enforcement officers sustained injuries during the clashes. Meanwhile, supporters of former leader Benjamin Netanyahu held a separate rally on Kaplan Street, while crowds nearby celebrated the change in leadership.",
+  "take": "The protests highlight deep societal fractures as the new administration attempts to govern with a fragile minority coalition. Observers will be watching whether the government can bridge these divisions while addressing pressing domestic and international challenges.",
+  "stat": "24",
+  "statLabel": "People arrested by police during the highway protests",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "politics",
+  "id": "israelis-stage-rival-rallies-in-tel-aviv-2026-12-13",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797122584452
+ },
+ {
+  "tag": "Music · Lawsuit",
+  "title": "Gotye sues Doechii for $10m over unpermitted sample",
+  "hook": "Musician Gotye and his label have launched a high-value copyright lawsuit against rapper Doechii over her hit track.",
+  "body": "Australian artist Wouter De Backer, known as Gotye, filed a legal complaint in Los Angeles alongside his label. The lawsuit targets Doechii alongside several major music companies regarding the track Anxiety. Court documents reveal that talks over licensing broke down before the song dropped in March 2025. The plaintiff alleges the instrumental track takes heavily from his 2011 global hit without a finalized agreement.",
+  "take": "This high-profile dispute highlights the strict legal boundaries around unauthorized music sampling and royalty splits in modern hip-hop. It serves as a reminder to independent creators and major labels alike regarding the risks of releasing tracks without clear permission.",
+  "stat": "$10million",
+  "statLabel": "Damages sought in the copyright infringement lawsuit",
+  "label": "Why this matters",
+  "art": "scales",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "music",
+  "wr": "europe",
+  "g": "hiphop",
+  "id": "gotye-sues-doechii-for-10m-over-unpermitted-2026-12-13",
+  "src": "NME",
+  "url": "https://www.nme.com/news/music/gotye-sues-doechii-10million-alleged-unauthorised-sample-anxiety-3978685",
+  "via": "wire",
+  "ts": 1797122524452
+ }
+]
