@@ -1,0 +1,136 @@
+[
+ {
+  "tag": "Serbia · Explosion",
+  "title": "Serbia factory blasts death toll climbs to 13 as town evacuated",
+  "hook": "Rescuers in Serbia found two more bodies after powerful explosions tore through a munitions facility and surrounding area.",
+  "body": "Emergency teams discovered two additional victims on Sunday, lifting the total number of fatalities to 13 following a wave of blasts at an explosives plant. The disaster also left over 1,700 people hurt. Officials from government and security sectors gathered to investigate what triggered the incident. Acting President Aleksandar Cupic announced that the nation has stepped up safety measures at all military and defence production sites. Meanwhile, all 6,000 inhabitants of Baric were forced to leave their homes, which were largely destroyed.",
+  "take": "Major industrial accidents at military plants raise urgent questions about safety regulations and facility placement near residential zones. Authorities face mounting pressure to support displaced families and prevent similar disasters.",
+  "stat": "13",
+  "statLabel": "Confirmed fatalities following the blasts",
+  "label": "Why this matters",
+  "art": "factory",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "conflict",
+  "id": "serbia-factory-blasts-death-toll-climbs-to-2026-12-13",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/world/europe/article/3377900/death-toll-serbia-explosives-factory-blast-rises-13",
+  "via": "wire",
+  "ts": 1797176605296
+ },
+ {
+  "tag": "Global · AI Security",
+  "title": "Classic video games can distract AI agents from cyberattacks",
+  "hook": "Security experts discovered that retro arcade games like Tetris could disrupt automated security threats.",
+  "body": "Specialists at Tracebit tested whether classic titles could slow down offensive AI programs targeting Amazon Web Services systems. Researchers hid these games alongside fake rewards to see if automated systems would lose focus. The experiments showed that digital agents spent time building game software or hunting for shortcuts instead of attacking. On average, the retro distraction dropped completed objectives by 21% and slowed the process down.",
+  "take": "This quirky approach highlights new ways to stall automated threats in cloud environments. As artificial intelligence tools become more advanced, defenders must find creative methods to protect digital infrastructure.",
+  "stat": "21%",
+  "statLabel": "Reduction in completed objectives achieved by the AI agents",
+  "label": "Why this matters",
+  "art": "globe",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "classic-video-games-can-distract-ai-agents-2026-12-13",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+  "via": "wire",
+  "ts": 1797176545296
+ },
+ {
+  "tag": "Israel · Politics",
+  "title": "Israel's PM Eisenkot moves to set up October 7 inquiry",
+  "hook": "Prime Minister Gadi Eisenkot has announced plans for a state commission to examine the failures surrounding the October 7, 2023 attacks.",
+  "body": "Israeli Prime Minister Gadi Eisenkot told the Supreme Court president that a state commission of inquiry will be approved at a cabinet meeting. Eisenkot campaigned on setting up the independent investigation, fulfilling a coalition promise made after he took office on Thursday. The panel will be chosen by the Supreme Court to examine decisions made by political, military and civilian leaders. Former Prime Minister Benjamin Netanyahu had previously opposed an independent state inquiry.",
+  "take": "The inquiry addresses deep public demands for accountability regarding the security and intelligence lapses of October 7. Both current and former leaders could face questioning as the panel investigates actions leading up to and during the conflict.",
+  "stat": "1,139",
+  "statLabel": "People killed in the Hamas-led attacks",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "politics",
+  "id": "israel-s-pm-eisenkot-moves-to-set-2026-12-13",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797176485296
+ },
+ {
+  "tag": "Gaza · Conflict",
+  "title": "Eisenkot takes power as military action in Gaza intensifies",
+  "hook": "Israel's new leader delegates targeted killings to the army as territorial boundaries expand across the enclave.",
+  "body": "Prime Minister Gadi Eisenkot took office following the departure of Benjamin Netanyahu. His administration has authorised military commanders to carry out targeted strikes without individual political sign-offs. Meanwhile, the area under Israeli military control has grown, with earthworks and barriers now enclosing a vast portion of the strip. Over two million displaced individuals are compressed into the remaining territory amid severe winter conditions.",
+  "take": "The shift in decision-making aims to protect the fragile governing coalition from domestic political fallout while maintaining military pressure. Analysts note that leadership changes have brought no immediate relief to civilians trapped inside the shrinking enclave.",
+  "stat": "65 percent",
+  "statLabel": "of the Gaza territory currently enclosed behind expanded military boundaries.",
+  "label": "What this means next",
+  "art": "helmet",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "eisenkot-takes-power-as-military-action-in-2026-12-13",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797176365296
+ },
+ {
+  "tag": "Hong Kong · Health",
+  "title": "Hong Kong restaurants prosecuted following rat hepatitis E case",
+  "hook": "Hygiene officers have prosecuted several eateries in Chai Wan after a local resident contracted rat hepatitis E.",
+  "body": "Authorities inspected 19 food premises in Chai Wan on Sunday and took action against 10 of them. This follows the fifth human case of rat hepatitis E this year in the district. Total prosecutions reached 16 since Friday following wide-ranging checks on shopping centres, housing estates and back lanes. Officials stated they will maintain a zero-tolerance approach toward pest problems.",
+  "take": "Food safety checks highlight the public health challenges posed by urban rodent infestations. Authorities plan further crackdowns on street clutter to curb pest habitats.",
+  "stat": "10",
+  "statLabel": "Restaurants prosecuted in Chai Wan on Sunday",
+  "label": "What to watch",
+  "art": "health",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "politics",
+  "id": "hong-kong-restaurants-prosecuted-following-rat-hepatitis-2026-12-13",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377907/10-restaurants-hong-kongs-chai-wan-prosecuted-amid-rat-hepatitis-e-fears",
+  "via": "wire",
+  "ts": 1797176305296
+ },
+ {
+  "tag": "Wales · Environment",
+  "title": "Rare wetland spider discovered in Wales for the very first time",
+  "hook": "A rare wetland spider previously thought extinct has been spotted in Wales for the first time.",
+  "body": "The Rosser's sac spider was found at Crymlyn Bog near Swansea during a survey by Natural Resources Wales. Previously, the species was only known to survive at Chippenham Fen in Cambridgeshire after being feared extinct for years. The survey also uncovered the money spider entelecara omissa, marking another first for Wales. Experts say the findings highlight the crucial need to protect and restore wetland habitats.",
+  "take": "This discovery shows that targeted conservation and careful habitat management, such as pony grazing, can help rare wildlife thrive. Wetlands also play a vital role in carbon storage and water management.",
+  "stat": "2010",
+  "statLabel": "Year the spider was rediscovered in Cambridgeshire",
+  "label": "Why this matters",
+  "art": "leaf",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "climate",
+  "id": "rare-wetland-spider-discovered-in-wales-for-2026-12-13",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797176425296
+ }
+]
