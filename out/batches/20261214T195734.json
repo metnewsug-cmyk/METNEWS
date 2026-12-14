@@ -1,0 +1,70 @@
+[
+ {
+  "tag": "Google · AI",
+  "title": "Google redesigns Gemini AI assistant to handle calls and shopping",
+  "hook": "Google is revamping its consumer artificial intelligence assistant once again, aiming to outpace rival technology firms by introducing features that handle phone calls and online purchases.",
+  "body": "The Alphabet subsidiary has unveiled a fresh version of its Gemini tool designed to independently check prices, sign into internet accounts and pull details from personal calendars and emails. This updated assistant is initially deploying without cost in South Korea, Canada, the United States and Australia, with broader international distribution slated for next year. The company is also integrating these advanced capabilities into its voice system across more than 70 languages. This push coincides with a wider industry race to evolve beyond simple chatbots into autonomous helpers that complete real-world chores.",
+  "take": "As major technology firms race to build autonomous digital helpers, the competitive landscape is shifting from conversational chat tools to task-oriented assistants. This transition touches everything from retail transactions to online advertising, opening up multi-billion dollar markets while raising new questions about liability and security.",
+  "stat": "1 billion",
+  "statLabel": "Monthly active users currently reached by the Gemini platform worldwide",
+  "label": "Why this matters",
+  "art": "phone",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "google-redesigns-gemini-ai-assistant-to-handle-2026-12-14",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+  "via": "wire",
+  "ts": 1797278194520
+ },
+ {
+  "tag": "Wales · Climate",
+  "title": "Wales appoints fresh environment minister to handle climate crisis",
+  "hook": "Sera Evans takes up the deputy environment role in Wales as the country deals with record dry spells and rising temperatures.",
+  "body": "The Welsh administration named Sera Evans, MS for Afan Ogwr Rhondda, as the new deputy minister for the environment. She will oversee wildlife protection, waste management, air quality, and coal tip safety. The appointment follows a summer marked by the driest July in 190 years, widespread wildfires, and low river levels. First Minister Rhun ap Iorwerth stated that her community background will prove valuable.",
+  "take": "Governments face mounting pressure to address extreme weather events through dedicated leadership. As climate impacts intensify globally, local officials must balance ecological protection with community resilience.",
+  "stat": "190 years",
+  "statLabel": "Record dry July span in Wales",
+  "label": "What this means next",
+  "art": "thermo",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "climate",
+  "id": "wales-appoints-fresh-environment-minister-to-handle-2026-12-14",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797278134520
+ },
+ {
+  "tag": "Global · Tech",
+  "title": "Meta services return online after global outage impacts platforms",
+  "hook": "Popular apps including Instagram and WhatsApp faced disruptions on Monday before the tech firm restored normal operations.",
+  "body": "Meta platforms experienced a major service interruption on Monday that affected tens of thousands of users globally. Applications such as Instagram, Facebook, and WhatsApp went offline alongside the company's AI agent tool. A company spokesperson stated that an internal system fault caused the disruption rather than a security breach. Normal operations resumed later in the day following quick repairs.",
+  "take": "This glitch highlights how deeply modern societies depend on a handful of massive tech networks for daily communication and business. With public anxiety mounting over software reliability, tech giants face growing scrutiny to keep their digital infrastructure stable.",
+  "stat": "40,000",
+  "statLabel": "Meta users reporting issues on Downdetector during the outage",
+  "label": "Why this matters",
+  "art": "phone",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "meta-services-return-online-after-global-outage-2026-12-14",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797278254520
+ }
+]
