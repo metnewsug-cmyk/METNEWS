@@ -1,0 +1,139 @@
+[
+ {
+  "tag": "Meta · Tech",
+  "title": "Meta platforms face widespread disruptions",
+  "hook": "Millions experienced technical hitches as Facebook, Instagram and WhatsApp suffered a major outage.",
+  "body": "Meta services encountered technical issues on Monday, affecting user feeds and message functions. Downdetector registered tens of thousands of problem reports for both Instagram and Facebook from early morning. WhatsApp and the Muse AI agent also experienced disruptions. Meta confirmed it was working to resolve the issue as quickly as possible.",
+  "take": "Sudden tech failures highlight how heavily daily communication and business rely on a few major digital platforms. When these services go down, users globally face immediate disruptions.",
+  "stat": "180,000",
+  "statLabel": "Reports logged for Instagram problems on Downdetector",
+  "label": "Why this matters",
+  "art": "phone",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "meta-platforms-face-widespread-disruptions-2026-12-14",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+  "via": "wire",
+  "ts": 1797230530928
+ },
+ {
+  "tag": "India · Aviation",
+  "title": "IndiGo cancels over 250 flights following global Microsoft outage",
+  "hook": "India's biggest carrier canceled hundreds of flights after a widespread Microsoft technical failure hit its computer systems.",
+  "body": "IndiGo called off more than 250 services planned for Monday due to the global Microsoft cloud disruption. The Ministry of Civil Aviation stated that Azure cloud issues affected airline operations across major hubs like New Delhi, Mumbai and Bengaluru. Microsoft reported that the glitch started on Sunday evening, ruling out any malicious cyberattack and pointing instead to a software change. IndiGo later confirmed its networks were functioning again while offering full refunds or free rebookings to stranded travelers.",
+  "take": "This incident shows how deeply global cloud infrastructure underpins modern transport networks. When core services fail, physical supply chains and passenger travel face immediate bottlenecks.",
+  "stat": "250",
+  "statLabel": "flights canceled by IndiGo",
+  "label": "Why this matters",
+  "art": "plane",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "tech",
+  "id": "indigo-cancels-over-250-flights-following-global-2026-12-14",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+  "via": "wire",
+  "ts": 1797230410928
+ },
+ {
+  "tag": "Malawi · Football",
+  "title": "Temwa Chawinga wins BBC Women's Footballer of the Year",
+  "hook": "Malawi striker Temwa Chawinga has claimed a major global accolade following stellar performances for her club and national team.",
+  "body": "The 28-year-old forward secured the BBC World Service prize after a public vote. She helped her club side lift their first league title and guided her country to a historic appearance at the Women's Africa Cup of Nations final. She is the first player from her nation to claim the trophy. Arsenal forward Alessia Russo finished second in the voting, while Manchester City striker Khadija Shaw came third.",
+  "take": "This award marks a historic milestone for East African football, celebrating a player who rose through early obstacles to reach the global summit of the women's game.",
+  "stat": "28",
+  "statLabel": "Age of the Malawian forward",
+  "label": "Why this matters",
+  "art": "trophy",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "reg": "east",
+  "c": "Malawi",
+  "id": "temwa-chawinga-wins-bbc-women-s-footballer-2026-12-14",
+  "src": "Nile Post",
+  "url": "https://nilepost.co.ug/sports/394670/chawinga-voted-bbc-womens-footballer-of-the-year",
+  "via": "wire",
+  "ts": 1797230470928
+ },
+ {
+  "tag": "Aston Martin · Drones",
+  "title": "Aston Martin ends sponsor deal with drone maker linked to Israeli army",
+  "hook": "The racing team terminates its partnership with a US drone supplier following staff resignations and intense public scrutiny.",
+  "body": "Aston Martin terminated its sponsorship deal with Ondas with immediate effect following staff resignations. The US firm manufactures drones for the Israeli Ministry of Defence and secured a three-season partnership with the racing outfit. Ondas's branding appeared on the vehicles during the final three races of the calendar. The decision follows a media report detailing employee departures over the promotion.",
+  "take": "Corporate sponsorships face intense scrutiny regarding military supply chains and global conflicts. The rapid termination highlights how internal staff pressure can force major brands to rethink commercial partnerships during ongoing international crises.",
+  "stat": "74,800",
+  "statLabel": "People killed in Israeli attacks in Gaza",
+  "label": "Why this matters",
+  "art": "car",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "conflict",
+  "id": "aston-martin-ends-sponsor-deal-with-drone-2026-12-14",
+  "src": "Nile Post",
+  "url": "https://nilepost.co.ug/sports/394661/aston-martin-ditch-sponsor-that-supplies-israeli-army",
+  "via": "wire",
+  "ts": 1797230230928
+ },
+ {
+  "tag": "USA · G20 Summit",
+  "title": "G20 leaders gather in Florida for US-hosted summit amid exclusions",
+  "hook": "Top global leaders meet in Florida for the G20 summit under Donald Trump, focusing on trade and AI while facing criticism over excluded nations and institutions.",
+  "body": "Delegates from roughly 35 countries arrived in Florida for the two-day summit starting on Monday at Trump National Doral Miami. Discussions center on economic growth, artificial intelligence, and energy security. The guest list excludes figures like Ukraine's leader and South Africa's president, alongside representatives from the United Nations. Meanwhile, Russia's president will join remotely through a videolink.",
+  "take": "The summit reflects a shift towards transactional diplomacy and away from traditional multilateral bodies. The exclusion of key international institutions and member states highlights growing fractures in global cooperation.",
+  "stat": "35",
+  "statLabel": "Countries expected to attend the two-day Florida summit",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "g20-leaders-gather-in-florida-for-us-2026-12-14",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797230290928
+ },
+ {
+  "tag": "UK · G20 Summit",
+  "title": "UK leader vows to challenge Russia over Ukraine at G20 summit",
+  "hook": "British Prime Minister Andy Burnham says he will confront Russia over its invasion if Moscow's leader joins the G20 leaders' summit.",
+  "body": "Speaking on his flight to Miami on Sunday, Mr. Burnham stated he intends to remain in the room rather than walk out if the Russian president dials in. He pledged to use the major economies gathering to demonstrate unshakeable support for Kyiv and demand an immediate ceasefire. The British leader also argued that any future peace discussions between the warring nations ought to be hosted on neutral ground.",
+  "take": "The approach highlights London's strategy to maintain diplomatic pressure on Moscow at international forums. Observers will watch how global leaders navigate diplomatic friction over the conflict during the summit.",
+  "stat": "13 Dec",
+  "statLabel": "Date of the announcement on board the plane",
+  "label": "What this means next",
+  "art": "capitol",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "conflict",
+  "id": "uk-leader-vows-to-challenge-russia-over-2026-12-14",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20/article71811828.ece",
+  "via": "wire",
+  "ts": 1797230350928
+ }
+]
