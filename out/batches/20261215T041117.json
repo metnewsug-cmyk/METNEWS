@@ -1,0 +1,141 @@
+[
+ {
+  "tag": "Oklahoma · Police",
+  "title": "Oklahoma Police Force Resigns After Tasing Elderly Woman",
+  "hook": "An entire police department steps down following the pepper-spraying and repeated tasing of an elderly driver during a traffic stop.",
+  "body": "Every officer on the force in a small Oklahoma town has quit after an incident involving a 70-year-old motorist. Footage of the traffic stop shows law enforcement using pepper spray and a taser on the driver. The mass resignation follows widespread public scrutiny over the use of force during the encounter.",
+  "take": "This event highlights growing accountability demands regarding police conduct and traffic enforcement tactics. Incidents involving excessive force against elderly citizens often trigger intense national debate over officer training and community trust.",
+  "stat": "70",
+  "statLabel": "Age of the woman tasered during the traffic stop",
+  "label": "Why this matters",
+  "art": "gavel",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "oklahoma-police-force-resigns-after-tasing-elderly-2026-12-15",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797307817005
+ },
+ {
+  "tag": "Global · Technology",
+  "title": "OpenAI unveils voice-controlled computer interface named Skydive",
+  "hook": "OpenAI has introduced Skydive, a new system allowing users to command desktop computers in real time using only spoken words.",
+  "body": "OpenAI revealed the new interface on Monday through a demonstration video highlighting tasks like email management and 3D modeling. The company stated that Skydive runs faster than previous computer-use tools by translating speech directly into actions. The software is currently accessible via the macOS desktop app for Pro subscribers in select regions and Business Premium users globally. Developers are also building a version for Windows users.",
+  "take": "This release marks another step in the race among artificial intelligence developers to build more responsive and practical tools for everyday tasks. As competition heats up with market rivals, faster voice-driven interfaces could soon change how people interact with desktop systems worldwide.",
+  "stat": "10",
+  "statLabel": "Times faster than previous AI capabilities",
+  "label": "Why this matters",
+  "art": "phone",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "openai-unveils-voice-controlled-computer-interface-named-2026-12-15",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797307757005
+ },
+ {
+  "tag": "Global · Tech",
+  "title": "Oracle quickly resells Microsoft's abandoned AI hardware",
+  "hook": "Oracle reveals it swiftly found a new buyer for a massive chunk of graphics processing units left behind by rival Microsoft.",
+  "body": "Oracle executives revealed during an earnings call that Microsoft let a major cloud hardware agreement expire. Microsoft initially secured the processing cluster years ago to power search operations. When Microsoft chose not to renew the deal, Oracle quickly pivoted and offloaded the hardware to a different buyer. The tech firm stated that the transition took mere hours and fetched a higher price than the previous arrangement.",
+  "take": "This rapid resale highlights intense global hunger for specialised processing hardware powering modern artificial intelligence workloads. It also reassures investors worried about hefty cloud infrastructure spending by major technology providers.",
+  "stat": "12%",
+  "statLabel": "Price premium secured on the resold hardware cluster",
+  "label": "Why this matters",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "oracle-quickly-resells-microsoft-s-abandoned-ai-2026-12-15",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+  "via": "wire",
+  "ts": 1797307697005
+ },
+ {
+  "tag": "Japan · Crime",
+  "title": "Japan crime boss gets death penalty for remote robberies",
+  "hook": "A Japanese court sentences a syndicate leader to death for masterminding deadly robberies from an immigration facility abroad.",
+  "body": "Yuki Watanabe, 42, directed a gang behind a wave of heists known as the Luffy robberies while detained in the Philippines. The syndicate targeted elderly residents, including a 2023 attack that left a 90-year-old woman dead in suburban Tokyo. The leaders recruited members via social media and used encrypted messaging apps to command operations from behind bars. Watanabe faced multiple charges including fraud and several counts of robbery, and was convicted on all counts by the Tokyo District Court.",
+  "take": "The ruling marks a harsh stance against transnational criminal syndicates operating through digital platforms. Courts continue to grapple with how incarcerated leaders exploit technology to direct violence across borders.",
+  "stat": "42",
+  "statLabel": "Age of syndicate leader Yuki Watanabe",
+  "label": "Why this matters",
+  "art": "gavel",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "politics",
+  "id": "japan-crime-boss-gets-death-penalty-for-2026-12-15",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cqx2xzx1lx9ro?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797307877005
+ },
+ {
+  "tag": "USA · Tech",
+  "title": "Oracle insists AI expansion is funded as revenue beats expectations",
+  "hook": "Oracle has reassured investors that its massive artificial intelligence investments are fully covered through 2030, even as questions persist over costs and market demand.",
+  "body": "The tech firm announced that its massive new Texas data facility was finished ahead of schedule. During its latest financial update, revenue jumped 38 percent to reach $22.1 billion. Net income dipped to just under $5 billion, following a prior period that included a major one-time asset sale. The company also maintained its projected annual sales target above $90 billion.",
+  "take": "Oracle remains a key indicator for the broader artificial intelligence sector as firms race to build massive infrastructure. While funding is secured through creative financing and customer prepayments, investors remain cautious about long-term returns and cash flow pressures.",
+  "stat": "$22.1bn",
+  "statLabel": "Total revenue reported for the quarter",
+  "label": "Why this matters",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "oracle-insists-ai-expansion-is-funded-as-2026-12-15",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+  "via": "wire",
+  "ts": 1797307577005
+ },
+ {
+  "tag": "Morocco · Diplomacy",
+  "title": "Morocco names first ambassador to Israel following leadership change",
+  "hook": "King Mohammed VI has named Zineb Bentahila as Morocco's first ambassador to Israel, upgrading diplomatic ties after Gadi Eisenkot took office.",
+  "body": "The royal court announced the appointment on Monday, turning the diplomatic mission into a full embassy. The move follows Eisenkot securing parliamentary backing to lead a minority administration, replacing Benjamin Netanyahu. Eisenkot's parents moved from North Africa to Israel during the 1950s. Normalisation between the two countries remains a domestic debate within North African political circles.",
+  "take": "The diplomatic upgrade marks a shift in North African relations with Israel, driven by ties to the new premier's heritage. While supporters hope for policy changes, local critics continue to push against normalisation amid ongoing regional conflict.",
+  "stat": "66",
+  "statLabel": "Age of the newly appointed Israeli prime minister",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "north",
+  "c": "Morocco · Israel",
+  "sub": "politics",
+  "id": "morocco-names-first-ambassador-to-israel-following-2026-12-15",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797307637005
+ }
+]
