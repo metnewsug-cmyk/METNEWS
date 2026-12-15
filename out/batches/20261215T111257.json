@@ -1,0 +1,71 @@
+[
+ {
+  "tag": "Colombia · Diplomacy",
+  "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
+  "hook": "Colombia's leader has officially ended diplomatic relations with Cuba and Nicaragua, delivering on a campaign promise.",
+  "body": "President Abelardo de la Espriella formally cut ties with both nations on 15 Dec 2026. The move fulfils a pledge made during his election campaign. It marks a clear shift in foreign policy. The government is moving towards closer relations with the United States while distancing itself from administrations it terms authoritarian.",
+  "take": "This decision signals a major realignment in South American foreign policy, pivoting firmly towards Washington. Observers will monitor how this diplomatic break affects regional trade agreements and security partnerships across the hemisphere.",
+  "stat": "15 Dec",
+  "statLabel": "Date diplomatic ties were severed",
+  "label": "Why this matters",
+  "art": "flagpole",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "colombia-cuts-diplomatic-ties-with-cuba-and-2026-12-15",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797333177094
+ },
+ {
+  "tag": "China · Earthquake",
+  "title": "Freezing cold hits thousands displaced by deadly quake in China",
+  "hook": "Thousands of people forced from their homes by a deadly earthquake in northwestern China face sub-zero temperatures as relief work continues.",
+  "body": "A shallow tremor struck Gansu province on Monday, leaving at least 62 people dead and over 150 injured. Temperatures dropped to about minus 4 degrees Celsius on Tuesday in the affected region, where intermittent snowfall hampered relief efforts. Authorities reported that more than 7,000 residents were relocated after their homes suffered heavy damage. Forecasters warned that conditions could plunge to minus 15 degrees Celsius over the coming days.",
+  "take": "Freezing winter conditions pose a serious challenge for emergency responders as they try to shelter thousands of displaced residents. Officials face mounting pressure to maintain power supplies and keep snow-covered mountain roads clear.",
+  "stat": "62",
+  "statLabel": "People killed in the earthquake",
+  "label": "What to watch",
+  "art": "thermo",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "climate",
+  "id": "freezing-cold-hits-thousands-displaced-by-deadly-2026-12-15",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797333117094
+ },
+ {
+  "tag": "South Africa · G20",
+  "title": "African Union criticises South Africa's exclusion from G20",
+  "hook": "The African Union has voiced deep concern over the absence of South Africa from a key G20 gathering.",
+  "body": "The continental body stated that the legitimacy of the group depends on every member taking part. South Africa helped found the bloc. The disagreement follows unfounded claims made regarding the nation.",
+  "take": "This diplomatic friction highlights tensions around international forums and member representation. It remains vital to monitor how global institutions handle inclusivity and member rights moving forward.",
+  "stat": "15 Dec",
+  "statLabel": "Date of publication",
+  "label": "Why this matters",
+  "art": "globe",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "south",
+  "c": "South Africa",
+  "sub": "politics",
+  "id": "african-union-criticises-south-africa-s-exclusion-2026-12-15",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/african-union-says-south-africas-absence-hurts-g20-bloc?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797333057094
+ }
+]
