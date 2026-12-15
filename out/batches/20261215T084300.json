@@ -1,0 +1,69 @@
+[
+ {
+  "tag": "Russia · G20 Summit",
+  "title": "Putin addresses G20, claims Ukraine conflict is not an invasion",
+  "hook": "Russian leader Vladimir Putin spoke at the G20 summit, criticizing European sanctions and addressing global economic trends.",
+  "body": "In a speech delivered on Monday, Russian President Vladimir Putin addressed the G20 forum regarding the conflict with Ukraine and international sanctions. He stated that the military action was driven by the right to self-determination rather than being an invasion. Putin also highlighted global economic shifts, population aging, and artificial intelligence investments. He claimed that sanctions imposed by Western nations have caused deindustrialisation and rising inflation across Europe.",
+  "take": "The address highlights ongoing diplomatic divisions at the G20 over the conflict in Ukraine and the economic impact of international sanctions on global markets.",
+  "stat": "11.4%",
+  "statLabel": "Russian economic growth compared to 2022",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "politics",
+  "id": "putin-addresses-g20-claims-ukraine-conflict-is-2026-12-15",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797324120197
+ },
+ {
+  "tag": "Bangladesh · Nuclear",
+  "title": "Heat blamed as Russian nuclear workers die in Bangladesh",
+  "hook": "Three Russian employees at the Rooppur nuclear power plant in Bangladesh have died from heart conditions within 10 days.",
+  "body": "Police reported that three Russian nationals working at Bangladesh's inaugural nuclear power facility passed away due to cardiovascular issues over a ten-day span. Moscow has responded by sending additional medical professionals to the location. The Rooppur plant, constructed with backing from the Russian state nuclear entity Rosatom, links to the national power grid. Approximately 30,000 Russian personnel are stationed at the site. Authorities from both nations confirmed no accidents occurred at the facility, though Rosatom acknowledged the severe local climate poses challenges for the workforce.",
+  "take": "Extreme weather conditions can present severe health risks for foreign workers unaccustomed to local climates, forcing companies to enhance medical infrastructure on large infrastructure projects.",
+  "stat": "30,000",
+  "statLabel": "Russian workers stationed at the Rooppur nuclear plant",
+  "label": "Why this matters",
+  "art": "factory",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "economy",
+  "id": "heat-blamed-as-russian-nuclear-workers-die-2026-12-15",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/asia/south-asia/article/3378145/bangladeshs-extreme-heat-blamed-3-russian-nuclear-workers-die-10-days",
+  "via": "wire",
+  "ts": 1797324180197
+ },
+ {
+  "tag": "Australia · Tennis",
+  "title": "Cruz Hewitt and Moise Kouame secure Australian Open wildcards",
+  "hook": "Cruz Hewitt and French player Moise Kouame have secured main draw wildcards for the upcoming tennis major in Melbourne.",
+  "body": "Tennis officials announced that Cruz Hewitt and Moise Kouame received wildcards on Tuesday for the tournament running from January 17-31. Clara Burel, Alexei Popyrin and Storm Hunter also secured direct entry to the main round at Melbourne Park. Hewitt earned his spot following a strong season that included reaching the Wimbledon junior final. Meanwhile, Novak Djokovic plans to prepare for his campaign at the Adelaide International.",
+  "take": "The inclusion of young rising talents alongside veteran stars highlights the changing landscape of professional tennis. Observers will watch how these players perform when the Melbourne action begins in January.",
+  "stat": "2027",
+  "statLabel": "Year of the upcoming Australian Open tournament",
+  "label": "What to watch",
+  "art": "trophy",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "wr": "asia",
+  "id": "cruz-hewitt-and-moise-kouame-secure-australian-2026-12-15",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/sports/2026/12/15/moise-kouame-and-lleyton-hewitts-son-cruz-handed-australian-open-wildcards?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797324060197
+ }
+]
