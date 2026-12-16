@@ -1,0 +1,25 @@
+[
+ {
+  "tag": "California · Tech Theft",
+  "title": "California Police Recover $200M in Stolen Nvidia Chips",
+  "hook": "Investigators in California have recovered stolen tractor-trailers carrying millions in advanced computer hardware.",
+  "body": "Police in Ontario stopped a fleeing tractor-trailer last week and detained a 25-year-old suspect. Officers later traced a second stolen vehicle to Palmdale and made another arrest. The recovered haul of Nvidia processors is valued at upwards of $200 million. Local law enforcement officers believe the operation was carried out by an organised network.",
+  "take": "This major hardware seizure heaps more pressure on the technology giant as it grapples with domestic security questions and distribution controls. The company continues to face intense scrutiny from lawmakers over supply chain security.",
+  "stat": "$200m",
+  "statLabel": "Value of the recovered chips",
+  "label": "Why this matters",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "tech",
+  "id": "california-police-recover-200m-in-stolen-nvidia-2026-12-16",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+  "via": "wire",
+  "ts": 1797462467714
+ }
+]
