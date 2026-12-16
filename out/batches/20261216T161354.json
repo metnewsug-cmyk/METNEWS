@@ -1,0 +1,138 @@
+[
+ {
+  "tag": "US · Tech",
+  "title": "Nvidia boss admits further affairs during US congressional inquiry",
+  "hook": "Nvidia chief executive Jensen Huang revealed additional personal relationships with foreign nationals during a closed congressional hearing.",
+  "body": "Jensen Huang appeared before the House Intelligence Committee to address past ties to a client company executive. Lawmakers examined whether the chief executive maintained other relationships that could create national security risks or perjury concerns. Company representatives defended the testimony as accurate, while congressional investigators review the statements for contradictions. Meanwhile, the firm faces ongoing market pressures as shares trade significantly below previous peak levels.",
+  "take": "The ongoing scrutiny surrounding the technology leader highlights the close ties between corporate governance, national security, and market stability in the artificial intelligence sector.",
+  "stat": "$119.22",
+  "statLabel": "Nvidia stock closing price on Tuesday",
+  "label": "Why this matters",
+  "art": "chart",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "economy",
+  "id": "nvidia-boss-admits-further-affairs-during-us-2026-12-16",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797437514203
+ },
+ {
+  "tag": "US · Tech Scandal",
+  "title": "US Commerce Secretary Howard Lutnick faces Senate hearing over Nvidia",
+  "hook": "US Commerce Secretary Howard Lutnick faces a grilling on Capitol Hill regarding his department's role in the Nvidia tech transfer controversy.",
+  "body": "Lutnick heads to the Senate's banking committee on Thursday to answer questions about export controls. Lawmakers are expected to query why firm Megaspeed was not blacklisted sooner over shipments of advanced US chips to China. Senators will also examine what the Commerce Department knew about technology diversions and whether Lutnick's family investments created conflicts of interest.",
+  "take": "The hearing will test oversight of crucial American technology exports and chip controls. Lawmakers aim to establish accountability within the cabinet for enforcement gaps that allowed sensitive components to reach restricted markets.",
+  "stat": "2024",
+  "statLabel": "Year the Commerce Department began investigating Singaporean tech firm Megaspeed",
+  "label": "What to watch",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "us-commerce-secretary-howard-lutnick-faces-senate-2026-12-16",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797437634203
+ },
+ {
+  "tag": "Cuba · Politics",
+  "title": "Cuba grants Christmas pardons to 709 inmates",
+  "hook": "Havana announces presidential pardons for 709 prisoners ahead of the Christmas holidays, citing health and conduct.",
+  "body": "State officials revealed the release plan during a television news broadcast on Tuesday. The government stated it had communicated the decision to the Pope. Rights groups confirmed that at least four individuals had been freed by early Wednesday morning. Authorities selected the candidates based on factors including prison conduct, health, and the nature of their crimes. This marks the third round of clemency granted by the island nation this year.",
+  "take": "The move follows historical patterns of granting clemency around religious milestones. Observers will monitor how many political detainees are included as civil rights groups track the ongoing releases.",
+  "stat": "709",
+  "statLabel": "prisoners granted presidential pardons ahead of Christmas",
+  "label": "What this means next",
+  "art": "gavel",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "cuba-grants-christmas-pardons-to-709-inmates-2026-12-16",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797437454203
+ },
+ {
+  "tag": "Adobe · AI",
+  "title": "Adobe adds toggle to disable generative AI in Photoshop and Lightroom",
+  "hook": "Adobe is introducing a new setting that lets users turn off all generative AI features in Photoshop and Lightroom following transparency concerns.",
+  "body": "The new control allows creative professionals to switch off tools like Generative Fill and Generative Remove. Adobe acted after digital platforms struggled with labeling issues and news organisations raised concerns over metadata flagging editorial images. The option appears in the settings menu for current desktop and web versions of the software. Additional applications will receive the update starting in January.",
+  "take": "This update offers creators greater control over their workflows as debates continue over digital authenticity. More applications will gain the feature in the coming months.",
+  "stat": "January",
+  "statLabel": "When the update arrives for Illustrator and InDesign",
+  "label": "What this means next",
+  "art": "laptop",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "adobe-adds-toggle-to-disable-generative-ai-2026-12-16",
+  "src": "The Verge",
+  "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+  "via": "wire",
+  "ts": 1797437574203
+ },
+ {
+  "tag": "Uganda · Standards",
+  "title": "Uganda Bureau Warns Traders Over Underweight Goods",
+  "hook": "The standards watchdog in Uganda has issued a strict warning to manufacturers and traders selling underweight packaged items following rising customer complaints.",
+  "body": "The Uganda National Bureau of Standards took action after receiving complaints about underweight cement, alcoholic drinks and local food items like bread and sugar. Dr Leatitiah Namubiru stated that the agency is increasing stakeholder engagement to help small businesses understand regulatory requirements. Officials noted that packaged goods must display accurate net quantities, addresses, and expiry dates using recognised metric units. In September 2026, inspectors seized 79 tonnes of substandard cement bags in downtown Kampala.",
+  "take": "Ensuring accurate quantities protects buyers from unfair trade practices and builds trust in local manufacturing. This enforcement drive highlights the importance of strict regulatory oversight across East Africa's growing consumer markets.",
+  "stat": "79 tonnes",
+  "statLabel": "Cement seized in a September 2026 operation in Kampala",
+  "label": "Why this matters",
+  "art": "scales",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "east",
+  "c": "Uganda",
+  "sub": "business",
+  "id": "uganda-bureau-warns-traders-over-underweight-goods-2026-12-16",
+  "src": "Nile Post",
+  "url": "https://nilepost.co.ug/business/395238/unbs-warns-manufacturers-over-underweight-packaged-products",
+  "via": "wire",
+  "ts": 1797437394203
+ },
+ {
+  "tag": "Ukraine · Russia War",
+  "title": "Zelenskyy offers to quit as temporary holiday truces agreed",
+  "hook": "Ukrainian leader Volodymyr Zelenskyy says he would resign if it helps stop the war, amid new holiday ceasefire deals.",
+  "body": "Ukrainian President Volodymyr Zelenskyy stated on Tuesday that he is prepared to step down to secure an end to the conflict with Russia. Meanwhile, both warring nations agreed to three separate 48-hour pauses in fighting over the holiday period this month and in January. US President Donald Trump recently questioned Zelenskyy's desire for peace during a G20 summit press conference. Analysts point out that deep disagreements over territory and sovereignty continue to block a lasting settlement.",
+  "take": "Short-term holiday truces offer brief relief to civilians, but the core dispute over land and national sovereignty remains unresolved. Observers note that true peace depends on a broader political settlement rather than temporary pauses in combat.",
+  "stat": "48-hour",
+  "statLabel": "Duration of each of the three agreed holiday ceasefires",
+  "label": "What this means next",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "conflict",
+  "id": "zelenskyy-offers-to-quit-as-temporary-holiday-2026-12-16",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797437334203
+ }
+]
