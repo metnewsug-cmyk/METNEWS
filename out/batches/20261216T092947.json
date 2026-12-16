@@ -1,0 +1,47 @@
+[
+ {
+  "tag": "Australia · Cyber",
+  "title": "Australia tackles major cyberattacks as leaders push for AI safeguards",
+  "hook": "Australia is probing a wave of major cyberattacks disrupting businesses over the Christmas shopping season, prompting calls for strict AI guardrails.",
+  "body": "Prime Minister Anthony Albanese announced a virtual meeting with state and federal leaders next week to address the recent digital breaches. Officials suspect criminal groups are behind the attacks, which have hit retailers, energy firms and banks. Canberra plans to introduce new legislation on artificial intelligence standards next year. Meanwhile, global leaders at the G20 summit have also warned about the risks linked to rapid technological advances.",
+  "take": "The rise in automated digital threats highlights the urgent need for robust international frameworks. As technology advances, governments face growing pressure to secure critical infrastructure while balancing innovation.",
+  "stat": "6 minutes",
+  "statLabel": "Estimated frequency of cyberattacks in Australia",
+  "label": "Why this matters",
+  "art": "laptop",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "australia-tackles-major-cyberattacks-as-leaders-push-2026-12-16",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797413387371
+ },
+ {
+  "tag": "Thailand · Royalty",
+  "title": "Thousands gather in Bangkok for Queen Mother Sirikit's funeral",
+  "hook": "Crowds dressed in black lined the streets of Bangkok on Wednesday to witness the elaborate royal cremation rites for Thailand's late Queen Mother Sirikit.",
+  "body": "King Vajiralongkorn guided mourners at the Grand Palace alongside Buddhist monks during the Wednesday ceremony. Citizens travelled from across the country to watch the procession, which featured a heavy gilded palanquin carrying the royal urn. Dignitaries from fifteen countries attended the solemn event at Sanam Luang. The former queen passed away at ninety-three years old following a lifetime of public service and cultural promotion.",
+  "take": "The ceremonies highlight the enduring central role of the monarchy in Thai society, where the royal institution remains deeply revered. Observers will watch how the palace manages its public standing amidst ongoing political shifts and strict laws protecting the royal family.",
+  "stat": "15",
+  "statLabel": "nations sending dignitaries to attend the royal funeral rites",
+  "label": "What this means next",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "politics",
+  "id": "thousands-gather-in-bangkok-for-queen-mother-2026-12-16",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797413327371
+ }
+]
