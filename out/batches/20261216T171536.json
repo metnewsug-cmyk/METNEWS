@@ -1,0 +1,48 @@
+[
+ {
+  "tag": "Syria · UN Peacekeepers",
+  "title": "Two UN peacekeepers killed in Israeli artillery strike in Syria",
+  "hook": "UN chief António Guterres reports that two Nepalese peacekeepers died and twelve others sustained injuries.",
+  "body": "Two Nepalese soldiers serving with the UN Disengagement Observer Force lost their lives during an artillery strike near Mount Hermon on Wednesday. Twelve additional peacekeepers from Nepal suffered injuries in the incident. Israel expressed regret to Nepal, characterising the artillery hit on the UN post as accidental. Meanwhile, Syrian authorities condemned the incident strongly as a deliberate assault following military movements into the buffer zone.",
+  "take": "The incident highlights the volatile security situation in the demilitarised buffer zone as military forces operate near UN observer positions. It raises urgent questions about the safety of international personnel monitoring the region since 1974.",
+  "stat": "12",
+  "statLabel": "Peacekeepers wounded in the strike",
+  "label": "Why this matters",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "two-un-peacekeepers-killed-in-israeli-artillery-2026-12-16",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797441336950
+ },
+ {
+  "tag": "Syria · UN Facility",
+  "title": "Israeli artillery shell inadvertently hits UN post in southern Syria",
+  "hook": "The Israeli military confirmed an artillery shell accidentally struck a United Nations position in southern Syria.",
+  "body": "The military stated its forces mistakenly fired on a facility used by the United Nations Disengagement Observer Force. United Nations personnel confirmed the strike hit the mission area. The incident resulted in two fatalities according to UN sources.",
+  "take": "Accidental strikes on international peacekeepers raise serious concerns about operational safety and military coordination in volatile border regions. Observers will watch for further investigations into how the artillery fire reached the UN compound.",
+  "stat": "2",
+  "statLabel": "People killed in the UN facility strike",
+  "label": "Why this matters",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "israeli-artillery-shell-inadvertently-hits-un-post-2026-12-16",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797441276950
+ }
+]
