@@ -1,0 +1,46 @@
+[
+ {
+  "tag": "Israel · Protests",
+  "title": "Israel PM vows action after racist attacks during protests",
+  "hook": "Prime Minister Gadi Eisenkot has promised a tough response following racist assaults on Arab citizens during recent demonstrations.",
+  "body": "Right-wing activists in Jerusalem targeted motorists and passers-by during a Tuesday night rally. Authorities reported that a bus driver was assaulted, a car window was smashed, and a motorcyclist crashed. Police arrested four individuals and formed a specialized team to pursue further suspects. Prime Minister Eisenkot stated that these actions crossed a red line and vowed to protect all citizens.",
+  "take": "The violence highlights deep political and social fractures following the formation of a new coalition government. Authorities face mounting pressure to contain civil unrest and address rising tensions between different communities.",
+  "stat": "4",
+  "statLabel": "people arrested by police following the demonstrations",
+  "label": "What this means next",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "politics",
+  "id": "israel-pm-vows-action-after-racist-attacks-2026-12-16",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797444624285
+ },
+ {
+  "tag": "Gaza · Health",
+  "title": "Palestinian conjoined twins die in Gaza amid severe medical shortages",
+  "hook": "Two newborn brothers pass away at al-Shifa hospital following urgent unheeded pleas for transfer abroad for specialist care.",
+  "body": "Palestinian conjoined twins Ayser and Ayham Dabban died at al-Shifa Medical Complex on Wednesday, just days after their birth. Hospital director Dr Muhammad Abu Salamiya stated that severe supply shortages and blockade restrictions prevented their evacuation for complex separation surgery. Medical teams across the territory face overwhelming conditions, with neonatal units lacking diagnostic tools and equipment. The Ministry of Health reported thousands of premature births over the past year amid ongoing military conflict.",
+  "take": "The tragic deaths highlight the collapse of local medical infrastructure and the severe difficulties in evacuating critical patients abroad. Ongoing supply restrictions and facility damage continue to threaten vulnerable newborns across the territory.",
+  "stat": "49,617",
+  "statLabel": "Total births recorded in Gaza in 2025 according to the Ministry of Health",
+  "label": "Why this matters",
+  "art": "health",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "palestinian-conjoined-twins-die-in-gaza-amid-2026-12-16",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797444564285
+ }
+]
