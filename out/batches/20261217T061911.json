@@ -1,0 +1,92 @@
+[
+ {
+  "tag": "UK · Economy",
+  "title": "UK food costs drive household strain as inflation stays steady",
+  "hook": "Families line up for support parcels in Coventry as grocery expenses climb faster than the wider inflation rate.",
+  "body": "Official data reveals national inflation held steady through November. However, grocery costs accelerated over the same period. Community support centres in Coventry report serving a growing number of working households. Clients pay a small weekly fee to receive boxes of fresh and tinned goods to help manage their budgets.",
+  "take": "Even when headline economic figures remain level, rising grocery bills hit household budgets directly. Community hubs stepping in to bridge the gap show how local networks respond when daily necessities drift out of reach.",
+  "stat": "1.5%",
+  "statLabel": "Annual rate of food inflation recorded up to November",
+  "label": "Why this matters",
+  "art": "globe",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "economy",
+  "id": "uk-food-costs-drive-household-strain-as-2026-12-17",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797488291690
+ },
+ {
+  "tag": "US · Epstein Files",
+  "title": "Trump vetoes bill requiring release of Epstein government files",
+  "hook": "US President Donald Trump rejected legislation to release more records concerning convicted sex offender Jeffrey Epstein.",
+  "body": "US President Donald Trump blocked a bill shortly before a midnight deadline on Wednesday. The legislation would have forced the Justice Department to disclose more files regarding Jeffrey Epstein. Trump claimed the measure was unconstitutional and threatened victim privacy. Lawmakers in both the Senate and the House of Representatives had passed the measure by a strong majority. The House planned to debate overriding the veto.",
+  "take": "Lawmakers are pushing back quickly against the presidential veto, setting up a high-stakes legislative showdown. How Congress handles the override vote will test the limits of executive power on transparency issues.",
+  "stat": "9am",
+  "statLabel": "Scheduled time for the House override debate on Thursday",
+  "label": "What to watch",
+  "art": "gavel",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "trump-vetoes-bill-requiring-release-of-epstein-2026-12-17",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797488351690
+ },
+ {
+  "tag": "Global · AI Debt",
+  "title": "Wall Street tightens lending rules for artificial intelligence expansion",
+  "hook": "Financial institutions are turning cautious over massive borrowing requirements for data center infrastructure.",
+  "body": "Morgan Stanley projects that credit markets could fund over half of roughly $3.8 trillion in tech spending from 2026 to 2028. Lenders now demand stricter controls as borrowing costs increase and debt volumes grow. Companies face higher yields and tighter terms for data center and chip financing projects.",
+  "take": "Investors are becoming selective about funding tech expansion. While capital remains accessible, higher borrowing expenses mean firms must prove their cash generation abilities to secure funds.",
+  "stat": "$3.8tn",
+  "statLabel": "Projected tech spending from 2026 through 2028",
+  "label": "Why this matters",
+  "art": "money",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "economy",
+  "id": "wall-street-tightens-lending-rules-for-artificial-2026-12-17",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+  "via": "wire",
+  "ts": 1797488171690
+ },
+ {
+  "tag": "Uganda · Corruption",
+  "title": "Uganda Orders Interdiction of 41 Omoro Officials Over Corruption",
+  "hook": "Local Government Minister Balaam Barugahara ordered the suspension of dozens of district workers and targeted land grabbers during a tour.",
+  "body": "During a nationwide tour on 16 Dec 2026, Minister Balaam Barugahara ordered the eviction of individuals occupying land belonging to the Gulu Regional Cancer Institute in Omoro District. He also directed the suspension of 41 local officials following complaints from residents about corruption, resource mismanagement and poor service delivery. The State House Anti-Corruption Unit will investigate multiple projects, including health centre upgrades and market constructions, while several officials face arrest over alleged financial irregularities.",
+  "take": "The crackdown highlights growing scrutiny over public resource management and infrastructural development in local governments across Uganda, signaling a firmer stance against graft.",
+  "stat": "41",
+  "statLabel": "Local government officials ordered for interdiction by the minister",
+  "label": "Why this matters",
+  "art": "gavel",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "east",
+  "c": "Uganda",
+  "sub": "politics",
+  "id": "uganda-orders-interdiction-of-41-omoro-officials-2026-12-17",
+  "src": "Nile Post",
+  "url": "https://nilepost.co.ug/news/395381/minister-balaam-orders-eviction-of-encroachers-on-gulu-cancer-institute-land-interdiction-of-41-omoro-officials",
+  "via": "wire",
+  "ts": 1797488231690
+ }
+]
