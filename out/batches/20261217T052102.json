@@ -1,0 +1,92 @@
+[
+ {
+  "tag": "US · AI Lawsuit",
+  "title": "US states sue major tech firms over high-risk artificial intelligence",
+  "hook": "Attorneys general from four US states have launched a federal lawsuit to halt the development of what they term ultrahazardous artificial intelligence.",
+  "body": "Four US states filed a joint federal complaint against major technology firms, asking a court to mandate independent safety oversight and strict liability. The lawsuit targets prominent US companies like Anthropic, Google, Meta, OpenAI and SpaceX, alongside several Chinese AI developers. State officials are pushing for at least 10% of computing power to be dedicated to safety research. Anthropic stated it agrees on the need for government oversight but disagrees with the claims.",
+  "take": "This legal challenge highlights growing tensions between rapid technological advancement and regulatory oversight. As artificial intelligence models become more powerful, courts may increasingly be asked to define liability and safety standards for the industry.",
+  "stat": "10%",
+  "statLabel": "Computing power requested for safety research",
+  "label": "What to watch",
+  "art": "robot",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "tech",
+  "id": "us-states-sue-major-tech-firms-over-2026-12-17",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797484802215
+ },
+ {
+  "tag": "Global · Business",
+  "title": "Small firms turn to prediction markets to guard against weather risks",
+  "hook": "Small business owners are using prediction markets to cushion weather-related losses, though limited trading volume can restrict protection.",
+  "body": "Small enterprises are turning to platforms like Kalshi to buy event contracts that pay out if weather events hurt their sales. An ice cream shop owner in Los Angeles used temperature contracts to offset slow days, while a San Francisco mountain bike tour operator hedged against winter rain. A Chicago landscaping firm bought snow contracts to protect against mild winter conditions. Analysts note that while these contracts offer an alternative to traditional insurance, thin trading and high costs in low-volume markets can limit their effectiveness.",
+  "take": "Prediction markets offer small enterprises a novel way to manage operational risks that standard insurance often misses. However, thin liquidity and high contract costs in less active markets remain hurdles for broader adoption.",
+  "stat": "500",
+  "statLabel": "business owners who used the platform to hedge in a six-week period",
+  "label": "Why this matters",
+  "art": "chart",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "economy",
+  "id": "small-firms-turn-to-prediction-markets-to-2026-12-17",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+  "via": "wire",
+  "ts": 1797484742215
+ },
+ {
+  "tag": "San Francisco · Tech",
+  "title": "Inside Higgsfield's rapid rise in generative artificial intelligence",
+  "hook": "The video generation startup has expanded at pace, drawing major interest from investors and creators alike.",
+  "body": "Headquartered in San Francisco with roots in Kazakhstan, Higgsfield builds tools for creators and businesses to produce professional video. Co-founder Yerzat Dulat skipped university to focus on machine learning before launching the firm with Alex Mashrabov. The startup shifted from consumer apps to desktop software focusing on camera control and creative workflows. It now faces competition from major tech firms and rivals while serving corporate clients and individual users.",
+  "take": "The firm's rapid growth shows how generative video tools are carving out a major market alongside coding assistants. As competition heats up with big tech players, bridging the gap between technical engineering and creative taste will shape the sector's next phase.",
+  "stat": "$333m",
+  "statLabel": "Annualized run rate achieved by the company in a year",
+  "label": "Why this matters",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "inside-higgsfield-s-rapid-rise-in-generative-2026-12-17",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+  "via": "wire",
+  "ts": 1797484682215
+ },
+ {
+  "tag": "New Zealand · Mayor",
+  "title": "Auckland mayor says sorry after threatening to kill journalist",
+  "hook": "Auckland leader Wayne Brown issued an apology after cursing at a reporter and making a threat over questions regarding China ties.",
+  "body": "Wayne Brown faced questions regarding his connections to China following a business trip to Guangzhou. He previously praised Beijing's system of governance and suggested democracy has concluded. Independent reporter Anna Fifield approached him at an event to ask about these matters. The municipal leader responded with profanities and a threat before offering his apology on Thursday.",
+  "take": "The incident highlights growing tensions around local leaders engaging with foreign powers and public accountability. Political figures face intense scrutiny over diplomatic remarks and media interactions.",
+  "stat": "2",
+  "statLabel": "Minutes reading time for the original report",
+  "label": "Why this matters",
+  "art": "megaphone",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "politics",
+  "id": "auckland-mayor-says-sorry-after-threatening-to-2026-12-17",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/asia/australasia/article/3378396/auckland-mayor-apologises-threat-kill-journalist-over-useful-idiot-jibe",
+  "via": "wire",
+  "ts": 1797484862215
+ }
+]
