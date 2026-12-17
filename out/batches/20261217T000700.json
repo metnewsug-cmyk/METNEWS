@@ -1,0 +1,114 @@
+[
+ {
+  "tag": "US · Tech Policy",
+  "title": "Nvidia Chief Admits More Encounters in Closed Hearing",
+  "hook": "Nvidia boss Jensen Huang revealed further personal relationships with foreign nationals during a classified congressional hearing.",
+  "body": "Jensen Huang spoke before the House Intelligence Committee in a closed session last week. Sources confirmed he acknowledged additional relationships with foreign nationals beyond previous disclosures. The hearing follows questions from lawmakers regarding his past contacts and inquiries into chip exports. Huang previously resigned in November before being reinstated to lead the artificial intelligence firm.",
+  "take": "The ongoing inquiries place intense pressure on Nvidia's leadership and draw sharp focus to how technology firms handle national security concerns and sensitive exports.",
+  "stat": "November",
+  "statLabel": "Month when Huang initially resigned following affair revelations",
+  "label": "Why this matters",
+  "art": "chip",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "nvidia-chief-admits-more-encounters-in-closed-2026-12-17",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797466020942
+ },
+ {
+  "tag": "England · Football",
+  "title": "Nyoni stars as young Liverpool reach Carabao Cup semis",
+  "hook": "Teenager Trey Nyoni scored a brilliant individual goal as Liverpool swept past Bournemouth into the Carabao Cup semi-finals.",
+  "body": "Nineteen-year-old Trey Nyoni dazzled supporters with a stunning goal during Liverpool's Carabao Cup victory over Bournemouth on Wednesday. Manager Andoni Iraola made seven changes to his starting lineup, handing opportunities to several young prospects. Victor Munoz netted twice, while James McConnell contributed his first goal and an assist for the Reds. The energetic performance secured a semi-final spot and delighted the Anfield crowd.",
+  "take": "The impressive display by the club's academy graduates provides manager Andoni Iraola with valuable squad depth. Rotating the team paid off as fringe players seized their chances ahead of a busy schedule.",
+  "stat": "19",
+  "statLabel": "Age of standout goalscorer Trey Nyoni",
+  "label": "Why this matters",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "wr": "europe",
+  "id": "nyoni-stars-as-young-liverpool-reach-carabao-2026-12-17",
+  "src": "BBC Sport",
+  "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797465960942
+ },
+ {
+  "tag": "Meta · AI Glasses",
+  "title": "Meta rolls out Muse AI assistant beta on smart glasses in the US",
+  "hook": "Meta is launching a beta version of Muse on its smart eyewear in the US, letting wearers interact with the assistant using voice commands.",
+  "body": "Users can activate the software on supported eyewear by saying its name. The assistant helps handle daily tasks such as scheduling calendar entries or setting reminders while shopping. People can also shift tasks between devices, moving from the eyewear to a mobile phone. This initial test phase includes a limited set of functions, while music integrations and navigation tools remain unavailable for now.",
+  "take": "This launch tests how well voice-driven agents handle everyday physical tasks. Observers will monitor how privacy concerns are managed as these assistants gain access to more personal data.",
+  "stat": "US",
+  "statLabel": "Region where the beta rollout is starting",
+  "label": "What to watch",
+  "art": "globe",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "meta-rolls-out-muse-ai-assistant-beta-2026-12-17",
+  "src": "The Verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+  "via": "wire",
+  "ts": 1797465900942
+ },
+ {
+  "tag": "Russia · Prisoners",
+  "title": "Russia and Ukraine trade 1,000 captives in massive swap",
+  "hook": "Moscow and Kyiv traded 1,000 detained fighters in the biggest exchange of the ongoing conflict.",
+  "body": "Both governments confirmed the transfer of 500 captives each on Tuesday. The exchange followed direct talks held in November and preceded a holiday truce agreed for Christmas and New Year. Russian and Ukrainian human rights officials met in Belarus to manage the transfer. Relieved leaders welcomed home service members, including wounded fighters who had been held since 2022.",
+  "take": "This major exchange marks a rare humanitarian breakthrough in a prolonged conflict. Observers will watch whether these diplomatic steps can pave the way for broader peace talks.",
+  "stat": "1,000",
+  "statLabel": "Total prisoners exchanged in the first part of the swap",
+  "label": "Why this matters",
+  "art": "dove",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "conflict",
+  "id": "russia-and-ukraine-trade-1-000-captives-2026-12-17",
+  "src": "Africanews",
+  "url": "http://www.africanews.com/2026/12/16/russia-and-ukraine-exchange-1000-prisoners-in-largest-swap-of-nearly-five-year-war/",
+  "via": "wire",
+  "ts": 1797465840942
+ },
+ {
+  "tag": "US · Immigration",
+  "title": "US ends legal status for Sudan despite ongoing conflict",
+  "hook": "The United States plans to cancel Temporary Protected Status for citizens of Sudan, ending nearly thirty years of immigration safeguards.",
+  "body": "The Department of Homeland Security announced the termination of legal protections that currently shield 2,018 Sudanese nationals from deportation. Officials stated that the designation no longer fits statutory requirements and argued the system was meant to be brief. Sudan has faced a devastating civil war since April 2023, leaving millions dealing with severe food shortages and violence. The safeguard expiration date is set for February 16, 2027.",
+  "take": "This policy change highlights the broader rollback of immigration protections under the current US administration. Critics warn that returning individuals to a nation gripped by armed conflict and a severe humanitarian emergency creates serious safety risks.",
+  "stat": "2,018",
+  "statLabel": "Sudanese beneficiaries affected by the cancellation",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "politics",
+  "id": "us-ends-legal-status-for-sudan-despite-2026-12-17",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797465780942
+ }
+]
