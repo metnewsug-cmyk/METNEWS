@@ -1,0 +1,48 @@
+[
+ {
+  "tag": "US · Auto Industry",
+  "title": "US Senate votes to block Chinese vehicles until 2042",
+  "hook": "Lawmakers cleared a bipartisan measure blocking Chinese car imports and manufacturing until at least 2042 to shield local firms.",
+  "body": "The Senate passed the Connected Vehicle Security Act on Wednesday night following a House vote last week. The legislation targets automotive firms with links to adversarial states like China. It revises foreign ownership limits to over 25 percent by Dec. 31, 2029, and over 20 percent by Jan. 1, 2030. Supporters argue the move safeguards domestic manufacturing, while critics warn it hinders open trade. The measure returns to the House for another vote.",
+  "take": "The legislation aims to shield domestic manufacturing from growing global competition. However, it still requires approval from the House and a decision from the president before taking effect.",
+  "stat": "2042",
+  "statLabel": "The year through which Chinese vehicles face a ban from the US market.",
+  "label": "What this means next",
+  "art": "car",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "economy",
+  "id": "us-senate-votes-to-block-chinese-vehicles-2026-12-17",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+  "via": "wire",
+  "ts": 1797473951223
+ },
+ {
+  "tag": "Africa · Gaming",
+  "title": "Chinese gaming studios hire young Africans as virtual gold farmers",
+  "hook": "Chinese entrepreneurs are setting up video game studios across Africa, employing local youths to grind for virtual gear and currency.",
+  "body": "Chinese-owned video game studios are expanding across African countries, recruiting young people to play games like Delta Force on behalf of clients in China. Busy players in China pay these operations, known as gold-farming studios, to collect in-game weapons and armor. Business owners state that labor expenses in African nations are significantly lower than inside China due to reduced living costs. While some young Africans welcome the income amid high local unemployment, researchers note that competitive pressures have also driven some overseas studios to post controversial social media content to attract clients.",
+  "take": "The trend highlights how global digital economies intersect with local labor markets, offering flexible income for some African youths while also drawing scrutiny over studio management and online marketing tactics.",
+  "stat": "30",
+  "statLabel": "Chinese gaming businesses established in 10 or more African countries",
+  "label": "Why this matters",
+  "art": "phone",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "pan",
+  "c": "Kenya · Nigeria · Madagascar",
+  "sub": "business",
+  "id": "chinese-gaming-studios-hire-young-africans-as-2026-12-17",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797474011223
+ }
+]
