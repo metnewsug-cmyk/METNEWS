@@ -1,0 +1,135 @@
+[
+ {
+  "tag": "US · Commerce",
+  "title": "US commerce chief faces resignation calls over chip smuggling",
+  "hook": "Commerce Secretary Howard Lutnick rejected blame for advanced AI chips reaching China during a tense congressional hearing.",
+  "body": "US Commerce Secretary Howard Lutnick defended his record before the Senate Banking Committee over the illicit transfer of advanced AI chips to China. Lawmakers questioned why his department waited until last month to blacklist Megaspeed, a Singaporean firm at the centre of the inquiry. Lutnick denied accusations of being weak on national security and dismissed claims that he delayed export controls to aid family business interests. Several senators from both parties criticised his response, with some pushing for his resignation.",
+  "take": "The fiery hearing highlights mounting bipartisan frustration over technology controls and enforcement gaps regarding sensitive exports. Lawmakers plan to question additional officials as scrutiny intensifies over how restricted hardware continues to reach foreign markets.",
+  "stat": "3",
+  "statLabel": "hours of testimony before the Senate Banking Committee",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "us-commerce-chief-faces-resignation-calls-over-2026-12-17",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797538160764
+ },
+ {
+  "tag": "UK · Politics",
+  "title": "UK plans to scrap House of Lords for elected regional senate",
+  "hook": "British leadership unveils a sweeping strategy to overhaul governance by dismantling the ancient upper chamber.",
+  "body": "Prime Minister Andy Burnham unveiled proposals on Thursday to eliminate the unelected House of Lords. A new regional senate chosen via ballots would substitute the historic chamber following the nation's next general vote due by 2029. Buckingham Palace voiced practical concerns regarding the preservation of legislative scrutiny shortly after the reveal. The major constitutional shift requires legislative approval from both houses before taking effect.",
+  "take": "This reform targets centuries of tradition by shifting toward a fully chosen parliament. Observers will monitor how the administration negotiates constitutional hurdles and royal concerns while pursuing decentralisation.",
+  "stat": "2029",
+  "statLabel": "Deadline for the next national vote when the new senate is planned",
+  "label": "What this means next",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "politics",
+  "id": "uk-plans-to-scrap-house-of-lords-2026-12-17",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797537920764
+ },
+ {
+  "tag": "US · Politics",
+  "title": "US Commerce Secretary faces bipartisan anger over AI chip smuggling",
+  "hook": "Lawmakers from both parties have sharply criticized Howard Lutnick over export controls and the Nvidia chip smuggling scandal.",
+  "body": "US Commerce Secretary Howard Lutnick faced intense questioning at a Senate Banking Committee hearing regarding suspected AI chip sales to China through Megaspeed. Lawmakers rejected his argument that relying on a corporate blacklist was equivalent to official trade restrictions. Mr Lutnick also pointed to fellow officials regarding the suspension of an affiliate rule, sparking further disputes. Meanwhile, lawmakers plan to introduce legislation to enforce the rule and question other trade team members.",
+  "take": "The high-profile hearing underscores deep concerns in Washington over enforcement gaps in tech export controls targeting China. As lawmakers push for stricter rules and accountability, tensions within the administration continue to surface.",
+  "stat": "2024",
+  "statLabel": "Year US authorities first suspected Megaspeed of violating export controls",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "us-commerce-secretary-faces-bipartisan-anger-over-2026-12-17",
+  "src": "ABC News Australia",
+  "url": "https://www.abc.net.au/news/2026-12-18/howard-lutnick-gives-evidence-at-nvidia-hearing-congress/107141342",
+  "via": "wire",
+  "ts": 1797538100764
+ },
+ {
+  "tag": "Global · Climate",
+  "title": "First nations approved for UN climate loss and damage fund",
+  "hook": "Five vulnerable nations will receive financial support from a newly operational global climate mechanism.",
+  "body": "A United Nations body approved almost $84m in grants for Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu. These proposals beat submissions from 119 countries seeking help for severe climate impacts. The financial vehicle was created in 2022 to assist communities facing destruction that goes beyond standard adaptation measures. A significant portion of the cash will target recovery from recent disasters like storms and floods.",
+  "take": "This milestone moves the initiative from planning to actual disbursements, though critics argue the available money falls drastically short of actual global needs. Further grants are scheduled for review in March 2027.",
+  "stat": "$84m",
+  "statLabel": "Total amount approved by the climate fund for the first five recipient countries",
+  "label": "Why this matters",
+  "art": "globe",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "climate",
+  "id": "first-nations-approved-for-un-climate-loss-2026-12-17",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797538040764
+ },
+ {
+  "tag": "Gulf · Shipping",
+  "title": "Iran hits record number of oil tankers in single-day strikes",
+  "hook": "Iran targeted eight oil tankers within twenty-four hours in the Gulf, marking a record single-day surge in maritime attacks.",
+  "body": "Maritime security sources report that six of the eight stricken vessels carried crude oil through the Gulf region. The strikes follow an ongoing US blockade targeting Iranian petroleum exports. Incidents occurred near Iraq, the United Arab Emirates, Saudi Arabia, and Djibouti. Iran aims to control vital waterways and counter the maritime restriction.",
+  "take": "The escalation around key shipping lanes threatens global energy supplies and maritime trade routes. Continued disruptions in these vital passages could drive up oil prices and increase security risks for commercial vessels worldwide.",
+  "stat": "8",
+  "statLabel": "Oil tankers hit by Iran over a 24-hour period",
+  "label": "Why this matters",
+  "art": "ship",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "iran-hits-record-number-of-oil-tankers-2026-12-17",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797537860764
+ },
+ {
+  "tag": "UK · Economy",
+  "title": "UK Central Bank Keeps Borrowing Costs Steady Amid Global Pressures",
+  "hook": "British financial officials have decided to keep borrowing costs unchanged at 4%, though further increases remain a possibility as global conflict pushes up inflation.",
+  "body": "The central bank opted to maintain its benchmark rate following a closely divided committee vote. Higher energy expenses, driven by ongoing tensions involving Iran, have pushed consumer price inflation above the 2% target to 3.6%. While tracker mortgage holders face immediate adjustments, the vast majority of homeowners are on fixed deals. Officials warn that upcoming domestic energy price increases could trigger further hikes early next year.",
+  "take": "Global supply disruptions and energy shocks continue to complicate central bank policies worldwide. With household bills set to climb further, consumer spending and borrowing costs will remain under intense pressure.",
+  "stat": "4%",
+  "statLabel": "The current benchmark interest rate maintained by the central bank",
+  "label": "Why this matters",
+  "art": "bank",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "economy",
+  "id": "uk-central-bank-keeps-borrowing-costs-steady-2026-12-17",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797537980764
+ }
+]
