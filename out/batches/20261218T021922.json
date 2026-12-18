@@ -1,0 +1,138 @@
+[
+ {
+  "tag": "Canada · Security",
+  "title": "Canada suggests possible Iranian link to Toronto shootings",
+  "hook": "Canada's intelligence chief says recent shootings in Toronto bear the hallmarks of Iranian tactics.",
+  "body": "Dan Rogers, head of the Canadian Security Intelligence Service, stated on Wednesday that multiple shootings targeting synagogues, businesses, and the US consulate in Toronto resemble Iranian methods. Prime Minister Mark Carney urged Tehran to halt any operations within Canada and vowed to hold perpetrators accountable. Officials provided limited details and did not publicly share evidence connecting Tehran directly to the incidents. Iranian authorities have previously denied involvement in similar overseas operations.",
+  "take": "Intelligence officials rarely point fingers at foreign states without substantial backing, signaling deep concern inside Ottawa. However, analysts question the strategic logic behind such attacks, keeping the focus on how law enforcement will substantiate these serious accusations.",
+  "stat": "Wednesday",
+  "statLabel": "Day the Canadian intelligence chief made the security remarks",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "conflict",
+  "id": "canada-suggests-possible-iranian-link-to-toronto-2026-12-18",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797560182725
+ },
+ {
+  "tag": "USA · AI Policy",
+  "title": "US lawmaker warns American tech giants need regulation like China",
+  "hook": "A US senator argues that domestic technology companies hold too much sway over policy choices.",
+  "body": "Senator Chris Van Hollen stated during a Thursday hearing that domestic artificial intelligence firms should not dictate national regulations. He told a Senate subcommittee that competition with Beijing is secondary to the growing power of local software developers. Lawmakers heard that corporate influence over new guard rails represents a deliberate policy risk.",
+  "take": "This debate highlights growing concerns over tech industry influence in western democracies. As nations grapple with artificial intelligence governance, balancing corporate innovation with public oversight remains a core challenge worldwide.",
+  "stat": "Thursday",
+  "statLabel": "Day of the Senate subcommittee hearing",
+  "label": "Why this matters",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "tech",
+  "id": "us-lawmaker-warns-american-tech-giants-need-2026-12-18",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3378544/us-lawmaker-warns-american-ai-giants-need-be-regulated-much-china",
+  "via": "wire",
+  "ts": 1797560242725
+ },
+ {
+  "tag": "Global · Crypto",
+  "title": "Crypto thefts surge past $9bn as hackers deploy new tools",
+  "hook": "Digital asset thefts have more than doubled to record levels this year, driven by massive heists and advanced cyber techniques.",
+  "body": "Cryptocurrency thefts surpassed $9bn in 2026, marking a historic peak for digital asset losses. Blockchain researchers note that cyber-attacks jumped by 210% compared to the previous year. A massive $6.3bn breach at the Binance exchange in October contributed heavily to the total sum. Investigators attribute nearly $8bn of the stolen funds to groups linked to North Korea, though Pyongyang has denied any involvement in these incidents.",
+  "take": "Digital currency markets face mounting pressure as criminals leverage emerging technologies to bypass security measures. The scale of these breaches highlights critical vulnerabilities in exchange infrastructure and online asset protection worldwide.",
+  "stat": "$9bn",
+  "statLabel": "Total value of cryptocurrency stolen globally in 2026",
+  "label": "Why this matters",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "crypto-thefts-surge-past-9bn-as-hackers-2026-12-18",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797560362725
+ },
+ {
+  "tag": "US · Legal Battle",
+  "title": "Maduro asks US court to dismiss criminal case, citing sovereign immunity",
+  "hook": "Lawyers for Nicolas Maduro argued in a New York court that the ousted leader retains sovereign immunity from foreign prosecution.",
+  "body": "US District Judge Analisa Torres heard arguments on Thursday regarding the criminal case against Maduro and his wife, Cilia Flores. The couple are detained in Brooklyn following their removal from Caracas by US forces on January 3. Maduro's defence maintains that Venezuela has not revoked his immunity status. US prosecutors argue that Caracas failed to formally request immunity for Maduro in these proceedings. A trial is scheduled to begin on June 14, 2027.",
+  "take": "The case centres on whether Washington's refusal to recognise Maduro as Venezuela's leader strips him of head-of-state protections. The court's ruling on sovereign immunity will set a significant legal precedent for how foreign leaders are prosecuted in US courts.",
+  "stat": "14 June",
+  "statLabel": "Scheduled trial date for Maduro and Flores",
+  "label": "What to watch",
+  "art": "gavel",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "maduro-asks-us-court-to-dismiss-criminal-2026-12-18",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797560122725
+ },
+ {
+  "tag": "Nigeria · Conflict",
+  "title": "Survivors tell of terror after deadly Plateau State attacks",
+  "hook": "Families in Nigeria's Plateau State recount the harrowing violence that left dozens dead and thousands displaced across multiple villages.",
+  "body": "Armed raids across ten villages in Barkin Ladi left numerous residents dead and thousands displaced between 3 and 5 December. Farming communities and Fulani herders both report losing relatives, homes and livelihoods in the violence. Plateau State Governor Caleb Mutfwang stated that an internal inquiry is underway to examine intelligence failures. Meanwhile, National Security Adviser Nuhu Ribadu announced that nine suspects have been detained.",
+  "take": "The recent violence highlights deep-rooted tensions over land and resources between farming and pastoralist groups in central Nigeria. Authorities face mounting pressure to secure affected areas and address the grievances of all communities to prevent further bloodshed.",
+  "stat": "10",
+  "statLabel": "Villages attacked in Barkin Ladi between 3 and 5 December",
+  "label": "What this means next",
+  "art": "globe",
+  "aud": [
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "west",
+  "c": "Nigeria",
+  "sub": "tragedy",
+  "id": "survivors-tell-of-terror-after-deadly-plateau-2026-12-18",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797560302725
+ },
+ {
+  "tag": "Music · Dispute",
+  "title": "Questions Raised Over Origins of Busta Rhymes Grammy-Nominated Track",
+  "hook": "Collaborators of the late D'Angelo dispute Busta Rhymes' account of finding a lost J Dilla collaboration.",
+  "body": "Busta Rhymes claimed he received an unreleased track featuring D'Angelo singing over a J Dilla beat via a direct message. He turned the audio into the single \"This Woman\" for his Grammy-nominated album Dillagence II. However, long-serving D'Angelo engineers Russ Elevado and Ben Kane state that J Dilla did not produce the song. They report the track was actually a solo recording intended for Lauryn Hill during the sessions for the album Voodoo. Producers believe the audio was sourced from a radio broadcast before being reworked by Busta Rhymes.",
+  "take": "The dispute highlights the care needed when handling unreleased archival material from late artists. While Busta Rhymes praised the estates for supporting the release, engineers argue the altered vocals and disputed production misrepresent the original intent of the creators.",
+  "stat": "2025",
+  "statLabel": "Year of the D'Angelo tribute show on The Lot Radio where the track was played",
+  "label": "Why this matters",
+  "art": "mic",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "music",
+  "wr": "global",
+  "g": "global",
+  "id": "questions-raised-over-origins-of-busta-rhymes-2026-12-18",
+  "src": "Pitchfork",
+  "url": "https://pitchfork.com/story/did-busta-rhymes-really-find-a-secret-j-dilla-and-dangelo-song/",
+  "via": "wire",
+  "ts": 1797560062725
+ }
+]
