@@ -1,0 +1,47 @@
+[
+ {
+  "tag": "Cyprus · Football",
+  "title": "Hearts secure landmark European win with victory in Cyprus",
+  "hook": "Wouter Vrancken's side secured a 2-0 victory against Pafos to reach the Conference League play-off.",
+  "body": "Hearts travelled to Cyprus knowing they needed a victory and favorable results elsewhere to advance. Claudio Braga opened the scoring with an early penalty before Rogers Mato sealed the win with an 86th-minute strike. The 2-0 result allowed Hearts to finish above Mjallby on goals scored. Head coach Wouter Vrancken praised his players for their resilience after navigating a demanding schedule of over 30 matches. Hearts will now face either Nordsjaelland or Copenhagen in a February tie.",
+  "take": "Reaching the knockout stages marks a major milestone for the Edinburgh club after a grueling European campaign that began back in July. The strong run also provides a welcome boost to Scotland's national coefficient ranking.",
+  "stat": "2-0",
+  "statLabel": "Final score against Pafos in Cyprus",
+  "label": "Why this matters",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "wr": "europe",
+  "id": "hearts-secure-landmark-european-win-with-victory-2026-12-18",
+  "src": "BBC Sport",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797552029371
+ },
+ {
+  "tag": "Canada · Cyber Security",
+  "title": "Canadian leader urges readiness for AI cyber threats",
+  "hook": "Prime Minister Mark Carney warns that growing artificial intelligence threats could lead to city-wide digital disruptions.",
+  "body": "Canadian Prime Minister Mark Carney defended new government guidance advising citizens to keep emergency cash and printed records on hand. Speaking in Ottawa during an onstage interview with journalist Lisa LaFlamme, Carney highlighted the rising risks posed by artificial intelligence technologies. He noted that malicious actors could potentially shut off urban networks and services. The remarks follow recent digital security breaches that compromised thousands of government files and affected thousands of individuals and entities.",
+  "take": "As artificial intelligence tools become more advanced, governments face growing pressure to secure public infrastructure against automated cyberattacks. Building resilience at both the individual and institutional level is becoming a core part of national preparedness strategies worldwide.",
+  "stat": "125,000",
+  "statLabel": "documents breached in recent government network attacks",
+  "label": "Why this matters",
+  "art": "laptop",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "tech",
+  "id": "canadian-leader-urges-readiness-for-ai-cyber-2026-12-18",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797551969371
+ }
+]
