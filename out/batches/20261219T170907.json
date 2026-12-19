@@ -1,0 +1,141 @@
+[
+ {
+  "tag": "US · AI Industry",
+  "title": "As AI models advance, public backlash and scrutiny grow",
+  "hook": "As artificial intelligence technology advanced and companies grew wealthier, public anger intensified over data centers, spending, and industry influence.",
+  "body": "In 2026, AI systems shifted from basic chatbots to advanced agents while public frustration mounted. Anthropic transitioned into a public company, and Nvidia leader Jensen Huang faced congressional questioning. Meanwhile, a newly empowered Democratic Congress pledged to increase accountability for the technology sector. Media outlets continue to field mixed feedback from audiences regarding their coverage balance.",
+  "take": "The expanding capabilities of artificial intelligence tools continue to spark intense debate between enthusiastic backers and fierce critics. As lawmakers prepare for fresh hearings, the scrutiny facing major technology firms is set to intensify.",
+  "stat": "2026",
+  "statLabel": "The year artificial intelligence models evolved and public backlash intensified",
+  "label": "What to watch",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "as-ai-models-advance-public-backlash-and-2026-12-19",
+  "src": "The Verge",
+  "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+  "via": "wire",
+  "ts": 1797699967158
+ },
+ {
+  "tag": "US · Court Case",
+  "title": "US soldier convicted of wire fraud over prediction market bets on Maduro",
+  "hook": "A US soldier who won more than $400,000 wagering on the abduction of Venezuela's president has been found guilty of wire fraud.",
+  "body": "Gannon Van Dyke faced a Manhattan federal court trial after using secret knowledge to place bets on Polymarket. A jury convicted the 38-year-old soldier of wire fraud on Friday while acquitting him of four other charges. Prosecutors stated he used classified briefings about the mission to place $32,000 in wagers before the operation. US District Judge Margaret Garnett scheduled sentencing for June 25, with wire fraud carrying a maximum sentence of 20 years in prison.",
+  "take": "This high-profile case highlights growing regulatory and legal scrutiny around prediction markets and the misuse of classified intelligence by state employees for financial gain.",
+  "stat": "$400,000",
+  "statLabel": "Amount won by the soldier on prediction markets",
+  "label": "Why this matters",
+  "art": "gavel",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "us-soldier-convicted-of-wire-fraud-over-2026-12-19-87e46",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797700147158
+ },
+ {
+  "tag": "Gaming · AI",
+  "title": "Gamers use artificial intelligence to build unofficial PC version of GTA VI",
+  "hook": "Following an Xbox code leak, developers relied on AI coding assistants to bring the hit console title to personal computers.",
+  "body": "Just weeks after the latest installment in the popular gaming franchise debuted on PlayStation and Xbox, fans managed to run an unofficial version on personal computers. Developers utilized artificial intelligence coding tools to adapt the leaked software for PC hardware. Publisher Take-Two Interactive responded by issuing copyright takedown notices to remove several of the bootleg projects from platforms like GitHub. Meanwhile, industry analysts anticipate that these unauthorized builds will have a minimal impact on eventual official sales.",
+  "take": "The project highlights how rapidly artificial intelligence tools can assist programmers in complex tasks, even in grey-area software development. Analysts note that mainstream fans will likely wait for an official release to access online multiplayer functions and updates.",
+  "stat": "$3.79bn",
+  "statLabel": "First-day retail sales for the official console release",
+  "label": "Why this matters",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "gamers-use-artificial-intelligence-to-build-unofficial-2026-12-19",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+  "via": "wire",
+  "ts": 1797699907158
+ },
+ {
+  "tag": "Nigeria · Sport",
+  "title": "Ex-Super Falcons star Desire Oparanozie opens up on surrogacy choices",
+  "hook": "Former Nigeria striker Desire Oparanozie has revealed why she chose surrogacy for her two children, pointing to family health fears.",
+  "body": "The former international football captain shared that a close relative nearly died during labour, which created deep worries about pregnancy. She welcomed her first child quietly while still active on the pitch and later announced a second arrival in November 2025. Oparanozie also discussed personal privacy and stereotypes surrounding female athletes during a recent podcast appearance.",
+  "take": "Personal choices made by high-profile sports figures often spark open conversations around family planning, personal privacy, and the pressures faced by female athletes across the continent.",
+  "stat": "33",
+  "statLabel": "Age of the former Nigerian football international",
+  "label": "Why this matters",
+  "art": "trophy",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "west",
+  "c": "Nigeria",
+  "sub": "politics",
+  "id": "ex-super-falcons-star-desire-oparanozie-opens-2026-12-19",
+  "src": "Premium Times",
+  "url": "https://www.premiumtimesng.com/news/headlines/933619-why-i-chose-surrogacy-for-my-two-children-former-super-falcons-star-oparanozie.html",
+  "via": "wire",
+  "ts": 1797700087158
+ },
+ {
+  "tag": "Global · AI Technology",
+  "title": "Why Artificial Intelligence Cannot Recreate Grand Theft Auto VI",
+  "hook": "Tech boosters claim artificial intelligence can easily replicate blockbuster video games and films, but industry experts argue they miss the essential human element.",
+  "body": "Epic Games executives recently claimed that artificial intelligence could soon handle the mechanical aspects of building a massive open-world game like Grand Theft Auto VI within months. Epic CEO Tim Sweeney noted that his company is fully embracing artificial intelligence across its development pipelines. However, critics point out that artificial intelligence lacks the human ingenuity, storytelling, and intricate design required to build cultural masterpieces. Past attempts to use artificial intelligence to replicate major artistic works have resulted in poorly received projects. Industry veterans emphasize that true artistic resonance comes from decades of human experience and creative dedication rather than automated efficiency.",
+  "take": "While technology companies push for automated efficiency in creative pipelines, the core of successful entertainment remains deeply human. Without genuine artistic intent and nuanced storytelling, automated tools produce hollow imitations rather than compelling culture.",
+  "stat": "2.5",
+  "statLabel": "Hours run time of a poorly received artificial intelligence film project",
+  "label": "Why this matters",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "why-artificial-intelligence-cannot-recreate-grand-theft-2026-12-19",
+  "src": "The Verge",
+  "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+  "via": "wire",
+  "ts": 1797699847158
+ },
+ {
+  "tag": "Uganda · Education",
+  "title": "Museveni Backs IUIU Law School Plan to Honour Moses Ali",
+  "hook": "President Museveni promised state backing for a new law school at the Islamic University in Uganda's Arua campus, paying tribute to the late Dr Moses Ali.",
+  "body": "The announcement came during the 35th graduation ceremony of the Islamic University in Uganda in Mbale City. Third Deputy Prime Minister Rukia Nakadama Isanga delivered the speech on behalf of the President. The planned faculty will honour the legacy of the late former Deputy Prime Minister. Over 3,000 students received degrees, diplomas and certificates at the weekend event.",
+  "take": "The new law school plan expands academic access in the region while celebrating past political leadership. It highlights the government's push to link higher education development with national growth strategies.",
+  "stat": "3,000",
+  "statLabel": "Students who graduated at the Mbale City ceremony",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "east",
+  "c": "Uganda",
+  "sub": "politics",
+  "id": "museveni-backs-iuiu-law-school-plan-to-2026-12-19",
+  "src": "Nile Post",
+  "url": "https://nilepost.co.ug/news/395904/museveni-pledges-support-for-iuiu-law-school-in-honour-of-late-moses-ali",
+  "via": "wire",
+  "ts": 1797700027158
+ }
+]
