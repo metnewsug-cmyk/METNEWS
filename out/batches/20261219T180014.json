@@ -1,0 +1,49 @@
+[
+ {
+  "tag": "Nigeria · Lagos",
+  "title": "Blast at Lagos fuel station leaves three injured and cars wrecked",
+  "hook": "A sudden explosion at a Lagos fuel station has injured three people and wrecked several nearby vehicles.",
+  "body": "A blast ripped through a NIPCO filling station in the Festac Town neighbourhood of Lagos on Saturday. The incident triggered a large fire that left three individuals hurt. The flames also wrecked dozens of cars parked at an adjacent lot.",
+  "take": "Fires at fuel facilities highlight urgent safety concerns surrounding urban infrastructure and local oversight. Authorities face growing pressure to enforce stricter preventive measures across commercial energy sites.",
+  "stat": "3",
+  "statLabel": "People reported injured following the blast",
+  "label": "Why this matters",
+  "art": "pump",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "west",
+  "c": "Nigeria",
+  "sub": "tragedy",
+  "id": "blast-at-lagos-fuel-station-leaves-three-2026-12-19",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797703214202
+ },
+ {
+  "tag": "Syria · Peacekeepers",
+  "title": "Nepal and Syria demand UN inquiry into peacekeeper deaths",
+  "hook": "Both nations are pressing for answers and an independent investigation following an Israeli strike.",
+  "body": "Nepal and Syria are demanding accountability after four Nepali peacekeepers died in an Israeli strike. The incident took place in southern Syria. Both governments want an independent inquiry led by the United Nations into the killings.",
+  "take": "This incident raises serious questions about the safety of international peacekeepers in active conflict zones. Ensuring accountability will be crucial for maintaining trust in UN missions in the region.",
+  "stat": "4",
+  "statLabel": "Nepali peacekeepers killed in the strike",
+  "label": "Why this matters",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "nepal-and-syria-demand-un-inquiry-into-2026-12-19",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797703154202
+ }
+]
