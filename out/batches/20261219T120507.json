@@ -1,0 +1,138 @@
+[
+ {
+  "tag": "Spain · Football",
+  "title": "Mourinho blocks Real Madrid exit for forward Endrick",
+  "hook": "Real Madrid manager Jose Mourinho has dismissed any chance of a winter departure for striker Endrick despite playing time concerns.",
+  "body": "Endrick recently voiced his desire for more regular minutes on the pitch after helping his side defeat Real Avila in the Copa del Rey. However, Mourinho shut down transfer talk on Saturday and criticised public comments made by the player's representative. The Brazilian youngster has found regular action difficult to secure with Kylian Mbappe leading the attack and new signing Carlos Espi also competing for selection. Real Madrid currently sit second in La Liga with 40 points ahead of their Sunday fixture against Deportivo A Coruna.",
+  "take": "Player management at elite football clubs often sparks intense public debate when top prospects struggle for regular minutes. How managers handle these squad tensions can shape a team's performance through the remainder of the domestic campaign.",
+  "stat": "40",
+  "statLabel": "Points secured by Real Madrid in La Liga this season",
+  "label": "Why this matters",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "wr": "europe",
+  "id": "mourinho-blocks-real-madrid-exit-for-forward-2026-12-19",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797681727236
+ },
+ {
+  "tag": "Disney · Media",
+  "title": "Disney Puts 'One Disney' Strategy to the Test With New Marvel Release",
+  "hook": "The cinematic debut of a major Marvel film is testing Disney's push to link its streaming app with various business units.",
+  "body": "Disney CEO Josh D'Amaro launched a plan to place the streaming platform at the centre of the century-old firm. The company integrated creator videos, ticket sales and wrestling content into the app. Analysts note that driving user engagement remains a key hurdle for the digital platform.",
+  "take": "The firm is attempting to bridge its physical parks, digital apps and retail merchandise into a single ecosystem. Boosting user engagement will determine if this integrated approach successfully offsets declines in traditional television revenue.",
+  "stat": "180M",
+  "statLabel": "Monthly active players reached by Disney's Avengers-related games",
+  "label": "Why this matters",
+  "art": "phone",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "disney-puts-one-disney-strategy-to-the-2026-12-19",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+  "via": "wire",
+  "ts": 1797681787236
+ },
+ {
+  "tag": "US · Refugees",
+  "title": "Thousands of Somali refugees face removal from United States",
+  "hook": "The US State Department has ordered that thousands of Somali refugees without permanent residence could face deportation over foreign policy concerns.",
+  "body": "Secretary of State Marco Rubio issued an order allowing the removal of Somali refugees admitted under humanitarian status who lack green cards. Officials cited security risks and alleged welfare fraud, while a resettlement group called the directive cruel and blamed a backlog in green card processing. More than 4,440 Somali nationals are impacted by the decision, according to the White House. Refugees admitted since October 2022 remain unaffected.",
+  "take": "The directive marks a significant escalation in US immigration enforcement targeting Somali nationals. It highlights tensions between national security claims and the administrative delays that prevent applicants from securing permanent status.",
+  "stat": "4,440",
+  "statLabel": "Somali nationals affected by the deportation order",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "thousands-of-somali-refugees-face-removal-from-2026-12-19",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797681907236
+ },
+ {
+  "tag": "Global · AI Chips",
+  "title": "Inside the global scramble and strict rules surrounding advanced AI chips",
+  "hook": "Advanced computer processors have turned into a high-stakes geopolitical battleground as nations restrict shipments across borders.",
+  "body": "Training a single artificial intelligence model requires thousands of powerful computer chips. In 2024, Meta utilised more than 16,000 Nvidia processors to train its Llama 3.1 system. Nvidia recently suspended several chip shipments to Chinese clients amid growing scrutiny over export controls and alleged smuggling networks. Washington first imposed export restrictions on advanced processors to China in October 2022, citing national security concerns.",
+  "take": "Governments are tightly controlling semiconductor supply chains because cutting-edge processors drive modern surveillance and military planning. As export rules tighten, companies and black markets continue to seek alternative ways to access computing power.",
+  "stat": "$107.6bn",
+  "statLabel": "Nvidia data centre revenue for the three months ending in October 2026",
+  "label": "Why this matters",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "inside-the-global-scramble-and-strict-rules-2026-12-19",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797681667236
+ },
+ {
+  "tag": "China · Film",
+  "title": "China scraps Dune 3 screenings over costume designer comments",
+  "hook": "Beijing halts early viewings of a major Hollywood release following remarks linking a character's wardrobe to the Dalai Lama.",
+  "body": "Authorities in Beijing called off upcoming promotional events and preview showings for the sci-fi sequel on Saturday. The abrupt halt follows an interview where the movie's costume designer mentioned that a character outfit drew inspiration from the Tibetan spiritual leader. China views the exiled monk as a political separatist, and regulators instructed cinemas to scrap the early slots. A full theatrical release remains planned for the end of the month, though studio representatives have not yet commented.",
+  "take": "Cultural products face strict boundaries in major markets when colliding with political sensitivities. International studios must navigate complex local rules carefully to protect box office revenues in key territories.",
+  "stat": "91",
+  "statLabel": "Age of the Dalai Lama, cited in reports regarding the controversy",
+  "label": "Why this matters",
+  "art": "clapper",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "politics",
+  "id": "china-scraps-dune-3-screenings-over-costume-2026-12-19",
+  "src": "The Straits Times",
+  "url": "https://www.straitstimes.com/asia/china-cancels-premiere-early-screenings-of-dune-part-three-over-reported-dalai-lama-link",
+  "via": "wire",
+  "ts": 1797681847236
+ },
+ {
+  "tag": "Jersey Zoo · Art Trail",
+  "title": "Artists wanted for wildlife public art trail in Jersey",
+  "hook": "Jersey Zoo invites creators to submit sculpture designs featuring bears and bees for an upcoming public art exhibition.",
+  "body": "Creators can send in their proposals until 30 January for a new outdoor art display celebrating wildlife. The exhibition will feature bear and bee sculptures to mark the return of Asiatic black bears and highlight global conservation. Organisers welcome ideas from both professional creators and newcomers based locally or outside the island. Sculptures will go on public display in July before heading to an auction at the end of the summer.",
+  "take": "Public art trails bring communities together while generating essential funds for wildlife protection projects. The auction proceeds will directly support the conservation work undertaken by the zoo and its parent trust.",
+  "stat": "30 January",
+  "statLabel": "Deadline for artists to submit sculpture proposals",
+  "label": "Why this matters",
+  "art": "palette",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "life",
+  "wr": "europe",
+  "id": "artists-wanted-for-wildlife-public-art-trail-2026-12-19",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797681607236
+ }
+]
