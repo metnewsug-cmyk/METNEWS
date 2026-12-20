@@ -1,0 +1,138 @@
+[
+ {
+  "tag": "England · Football",
+  "title": "Ipswich dismiss manager O'Neil following dismal run",
+  "hook": "Ipswich have dismissed head coach Gary O'Neil after a dismal run left the club 19th in the Premier League table.",
+  "body": "Gary O'Neil spent six months at the helm after arriving from Strasbourg in June. A heavy 4-0 defeat at Brighton proved decisive following a winless streak of 10 league matches. The club invested heavily in new talent during the summer transfer window, recruiting 14 players. Despite decent attacking output, defensive frailties left the team struggling near the foot of the standings.",
+  "take": "The dismissal highlights the immense pressure and financial stakes of the top flight, where heavy squad investment does not guarantee safety. Ipswich must quickly reset their defensive strategy to mount a credible survival bid.",
+  "stat": "19th",
+  "statLabel": "Ipswich league position after six months under O'Neil",
+  "label": "Why this matters",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "wr": "europe",
+  "id": "ipswich-dismiss-manager-o-neil-following-dismal-2026-12-20",
+  "src": "BBC Sport",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797797133597
+ },
+ {
+  "tag": "Dushanbe · Judo Masters",
+  "title": "Japan and Georgia shine on final day of Dushanbe World Judo Masters",
+  "hook": "The Dushanbe World Judo Masters concluded with thrilling final matches as fighters from Japan, Georgia, France, and Uzbekistan claimed gold.",
+  "body": "Goki Tajima and Mizuki Sugimura both secured gold medals for Japan on the final day of competition. Ilia Sulamanidze claimed another Masters title for his collection in a hard-fought contest. Celia Cancan defeated her opponent to take the top spot, while Muzaffarbek Turoboyev closed the event with a decisive ippon. Enthusiastic crowds packed the Dushanbe arena to watch the conclusion of the 2026 World Judo Tour.",
+  "take": "This event wrapped up the annual global judo circuit, showcasing peak athletic talent and setting the stage for next year's international tournaments as athletes aim for world dominance.",
+  "stat": "2026",
+  "statLabel": "The concluding year of the global judo tour season",
+  "label": "Why this matters",
+  "art": "racket",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "wr": "europe",
+  "id": "japan-and-georgia-shine-on-final-day-2026-12-20",
+  "src": "Euronews",
+  "url": "https://www.euronews.com/2026/12/20/dushanbe-world-judo-masters-delivers-a-spectacular-finale-to-2026",
+  "via": "wire",
+  "ts": 1797797073597
+ },
+ {
+  "tag": "US · Artificial Intelligence",
+  "title": "Timothée Chalamet issues artificial intelligence warning on television",
+  "hook": "Actor Timothée Chalamet used his closing moments hosting a comedy show to urge technology leaders to implement safety guardrails.",
+  "body": "During his fourth appearance hosting the television programme, the actor addressed the audience at the end of the broadcast. Without being part of a comedy sketch, he urged industry leaders to establish safety measures for artificial intelligence. Accompanied by fellow cast members promoting a forthcoming film, the star admitted he lacked expertise on the subject. However, he stressed that specialists in the field are calling for proper regulatory boundaries.",
+  "take": "This unexpected plea highlights how mainstream public discourse around technology safety has moved far beyond Silicon Valley tech hubs. As creative industries grapple with rapid advancements, prominent figures are increasingly using major platforms to echo concerns raised by industry researchers.",
+  "stat": "third",
+  "statLabel": "final film installment promoted on the programme",
+  "label": "Why this matters",
+  "art": "phone",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "tech",
+  "id": "timothee-chalamet-issues-artificial-intelligence-warning-on-2026-12-20",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+  "via": "wire",
+  "ts": 1797796893597
+ },
+ {
+  "tag": "DR Congo · Ebola",
+  "title": "WHO chief visits Ebola epicentre in DR Congo amid rising violence",
+  "hook": "The head of the World Health Organization has travelled to eastern DR Congo to push for humanitarian truces as health operations face severe disruption from renewed fighting.",
+  "body": "WHO leader Tedros Adhanom Ghebreyesus visited Mabalako in North Kivu on Sunday to address the worsening Ebola crisis. He warned that virus cases had doubled and deaths tripled following two attacks in November that displaced thousands and disrupted medical work. The outbreak began in May and has grown into the nation's largest on record, with over 13,300 confirmed cases and more than 6,700 deaths. UN human rights officials have also voiced deep concern over escalating clashes involving armed groups and government forces.",
+  "take": "The crisis highlights how ongoing conflict directly fuels health emergencies by crippling medical access and displacing vulnerable communities. Restoring stability is vital for containing outbreaks before they spiral further.",
+  "stat": "13,300",
+  "statLabel": "confirmed Ebola cases recorded in the country so far",
+  "label": "Why this matters",
+  "art": "health",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "central",
+  "c": "Democratic Republic of Congo",
+  "sub": "tragedy",
+  "id": "who-chief-visits-ebola-epicentre-in-dr-2026-12-20",
+  "src": "Euronews",
+  "url": "https://www.euronews.com/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces",
+  "via": "wire",
+  "ts": 1797796953597
+ },
+ {
+  "tag": "US · Autonomous Tech",
+  "title": "Kodiak removes safety driver in milestone for self-driving freight",
+  "hook": "Kodiak AI has reached a major industry milestone by pulling the human safety driver from its self-driving truck.",
+  "body": "Kodiak AI completed driverless commercial freight deliveries for Ikea this month without a human safety driver inside the cab. Founder and CEO Don Burnette noted that the achievement followed years of work on safety validation and scaling. Meanwhile, other funding rounds in the sector included $26.7 million for Candela and $80 million for Westmag. In policy news, the U.S. Congress passed the Connected Vehicle Security Act of 2026 to restrict Chinese vehicles.",
+  "take": "The removal of safety drivers from commercial freight routes marks a critical step forward for autonomous trucking technology. As firms navigate complex safety validation and market competition, the sector continues to attract major venture investments.",
+  "stat": "$26.7m",
+  "statLabel": "Raised by Swedish electric hydrofoil vessel startup Candela",
+  "label": "Why this matters",
+  "art": "globe",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "kodiak-removes-safety-driver-in-milestone-for-2026-12-20",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+  "via": "wire",
+  "ts": 1797796833597
+ },
+ {
+  "tag": "England · Football",
+  "title": "Arsenal restore six-point lead as Manchester United sink to bottom",
+  "hook": "Arsenal claimed a victory to extend their lead at the summit, while Manchester United face Christmas at the foot of the table.",
+  "body": "Christos Tzolis opened the scoring early on before Piero Hincapie added a second for the hosts with a diving header. Bruno Fernandes converted a penalty just before half-time after Gabriel fouled Harry Maguire in the box. Kai Havertz restored a two-goal cushion with a close-range volley. Fernandes scored again in the second half to narrow the deficit, but Arsenal held on to secure the points and sit six points clear at the top.",
+  "take": "The victory gives Arsenal breathing room at the summit despite a shaky second-half display. For Manchester United, defensive frailties and poor conversion rates leave them facing an uphill battle to avoid relegation.",
+  "stat": "90",
+  "statLabel": "years since Manchester United were last bottom at Christmas",
+  "label": "Why this matters",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "wr": "europe",
+  "id": "arsenal-restore-six-point-lead-as-manchester-2026-12-20",
+  "src": "Nile Post",
+  "url": "https://nilepost.co.ug/sports/396015/arsenal-restore-six-point-lead-at-top-and-leave-man-utd-bottom",
+  "via": "wire",
+  "ts": 1797797013597
+ }
+]
