@@ -1,0 +1,47 @@
+[
+ {
+  "tag": "Caribbean · US Strike",
+  "title": "US military strike on alleged drug boat in Caribbean leaves four dead",
+  "hook": "The US military has released footage showing a strike on a suspected drug smuggling boat in the Caribbean.",
+  "body": "The armed forces carried out an attack on a vessel suspected of drug trafficking in the Caribbean. Four individuals lost their lives in the operation. This incident forms part of a wider US military campaign directed at smuggling vessels across the Pacific and Caribbean regions. The footage was made public on 20 Dec 2026.",
+  "take": "This operation highlights the ongoing military involvement in counter-narcotics efforts across international waters. Observers will monitor how these kinetic actions shape regional security policies and maritime enforcement strategies moving forward.",
+  "stat": "four",
+  "statLabel": "People killed in the military strike",
+  "label": "Why this matters",
+  "art": "ship",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "conflict",
+  "id": "us-military-strike-on-alleged-drug-boat-2026-12-20",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797743559183
+ },
+ {
+  "tag": "India · Diplomacy",
+  "title": "Sri Lanka leader invited to India parade",
+  "hook": "Sri Lanka's president is set to attend India's Republic Day celebrations next month following a rare invitation.",
+  "body": "Anura Kumara Dissanayake plans to visit for the event on 26 January. Sri Lanka's foreign minister confirmed the acceptance of the invitation from the Indian prime minister. Only two prior Sri Lankan leaders have held the chief guest role at this annual parade.",
+  "take": "This rare diplomatic invite highlights shifting regional ties and a closer alignment between Colombo and New Delhi.",
+  "stat": "26 January",
+  "statLabel": "Date of the upcoming Republic Day parade in India",
+  "label": "Why this matters",
+  "art": "flagpole",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "politics",
+  "id": "sri-lanka-leader-invited-to-india-parade-2026-12-20",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/week-asia/politics/article/3378687/what-rare-parade-invite-reveals-about-india-sri-lanka-ties",
+  "via": "wire",
+  "ts": 1797743619183
+ }
+]
