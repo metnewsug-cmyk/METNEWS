@@ -1,0 +1,140 @@
+[
+ {
+  "tag": "US · Weather",
+  "title": "Severe weather threatens festive journeys across the US",
+  "hook": "A severe storm system is set to bring heavy rain and strong winds to parts of the United States just as holiday travel peaks.",
+  "body": "Weather systems will begin affecting the Deep South on Tuesday. Heavy rain and strong winds are forecast to persist across the southeast until Friday, which is Christmas day. Forecasters warn that these conditions will create significant disruption for people trying to reach their holiday destinations.",
+  "take": "Severe holiday weather highlights the vulnerability of transport networks during peak travel seasons. Delays and cancellations can quickly cascade, affecting millions of passengers trying to reach family gatherings.",
+  "stat": "Friday",
+  "statLabel": "Day until which storms are expected to affect the southeast",
+  "label": "What to watch",
+  "art": "suncloud",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "climate",
+  "id": "severe-weather-threatens-festive-journeys-across-the-2026-12-20",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797794370521
+ },
+ {
+  "tag": "Ukraine · Crimean Bridge",
+  "title": "New strikes sever transport across the strategic Crimean Bridge",
+  "hook": "Fresh Ukrainian attacks on the vital crossing linking Russia to occupied Crimea have completely halted all transport links, military officials say.",
+  "body": "Ukrainian forces launched over 20 strikes targeting the railway section of the Crimean Bridge, causing heavy damage. Kyiv stated that transport links are now fully cut following the operation, which follows earlier attacks that damaged the road bridge. Russian official Sergei Aksyonov confirmed the assault, noting that more than 200 drones and missiles were deployed. Ukrainian Defense Minister Yevhenii Khmara stated that the bridge belongs at the bottom of the Black Sea.",
+  "take": "The bridge serves as a vital supply route for Russian forces in the south, carrying weapons, energy and food. Continued attacks threaten to further disrupt logistics in the region as Moscow weighs its response.",
+  "stat": "19",
+  "statLabel": "Length of the Crimean Bridge in kilometres",
+  "label": "Why this matters",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "conflict",
+  "id": "new-strikes-sever-transport-across-the-strategic-2026-12-20",
+  "src": "DW",
+  "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
+  "via": "wire",
+  "ts": 1797794490521
+ },
+ {
+  "tag": "Thailand · Migration",
+  "title": "Thailand finds over 120 migrants on island in trafficking probe",
+  "hook": "Thai police have found 122 migrants from Bangladesh and Myanmar on an uninhabited island, launching a major human trafficking investigation.",
+  "body": "Authorities discovered 42 migrants on Saturday on a small island near Krabi, followed by 80 more people on Sunday. Officials traced the group after two Bangladeshi men escaped from a makeshift camp surrounded by barbed wire on a different island. Police report that the rescued individuals are undergoing health screenings to verify if they are victims of trafficking. Investigators are expanding their search to other islands while no suspects have been detained yet.",
+  "take": "The discovery exposes how regional smuggling networks continue to exploit isolated islands as holding hubs for vulnerable populations seeking passage to Malaysia.",
+  "stat": "122",
+  "statLabel": "migrants found on an uninhabited island off Thailand's coast",
+  "label": "Why this matters",
+  "art": "ship",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "politics",
+  "id": "thailand-finds-over-120-migrants-on-island-2026-12-20",
+  "src": "Euronews",
+  "url": "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens",
+  "via": "wire",
+  "ts": 1797794430521
+ },
+ {
+  "tag": "Australia · Oceans",
+  "title": "Volunteers use traffic cones to rebuild reefs in Australia",
+  "hook": "Conservationists in South Australia are using traffic cones as moulds for concrete shells to revive marine habitats hit by a severe algal bloom.",
+  "body": "Volunteers have crafted roughly 200 artificial replicas using sliced road markers and recycled shell fragments. These concrete structures are placed in waterways near Adelaide to replace vanished razorfish beds that once supported local crabs and fish. A harmful algal bloom first spotted in March 2025 wiped out vast numbers of marine creatures across the region. Researchers and community groups will track the artificial reefs over the coming months to see if marine life returns.",
+  "take": "The project shows how creative community efforts can step in when natural habitats collapse. Monitoring these artificial reefs will reveal if simple materials can successfully restart damaged marine ecosystems.",
+  "stat": "200",
+  "statLabel": "artificial replicas created by volunteers",
+  "label": "What to watch",
+  "art": "globe",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "climate",
+  "id": "volunteers-use-traffic-cones-to-rebuild-reefs-2026-12-20",
+  "src": "ABC News Australia",
+  "url": "https://www.abc.net.au/news/2026-12-21/ozfish-reef-revival-project-uses-road-cones-for-razorfish-shell/107497322",
+  "via": "wire",
+  "ts": 1797794190521
+ },
+ {
+  "tag": "Global · Tech",
+  "title": "Why internet radios are making a comeback in the digital age",
+  "hook": "Despite endless streaming apps and social media, internet radios offer a screen-free listening break.",
+  "body": "Internet radios connect via WiFi to stream global audio content while often keeping traditional FM tuners. Devices such as the Ocean Digital WR-393 and Choyong LC100 give users access to tens of thousands of channels worldwide. Models range from vintage-styled units with built-in AI assistants to compact bedside speakers with streaming integration.",
+  "take": "As screen fatigue grows, simple standalone hardware offers users a break from constant digital choices. These devices blend classic broadcast styles with modern web streams for everyday home listening.",
+  "stat": "26,000",
+  "statLabel": "Different radio stations available worldwide on Ocean Digital devices",
+  "label": "What this means next",
+  "art": "speaker",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "why-internet-radios-are-making-a-comeback-2026-12-20",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+  "via": "wire",
+  "ts": 1797794310521
+ },
+ {
+  "tag": "Nigeria · Diplomacy",
+  "title": "Nigeria clears plan for new US diplomatic offices in Houston and Chicago",
+  "hook": "President Bola Tinubu greenlights two new diplomatic posts in the United States following persistent calls from the diaspora.",
+  "body": "Bianca Odumegwu-Ojukwu shared the update after a diaspora gathering in Miami. The decision addresses years of requests from citizens living in the Mid-West and the southern regions. Senior figures such as Nuhu Ribadu and Kayode Are joined the talks on Thursday.",
+  "take": "Enhancing diplomatic reach helps diaspora communities access vital paperwork and support more easily, strengthening ties between citizens abroad and the homeland.",
+  "stat": "2",
+  "statLabel": "New consular offices approved for the United States",
+  "label": "Why this matters",
+  "art": "passport",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "west",
+  "c": "Nigeria",
+  "sub": "politics",
+  "id": "nigeria-clears-plan-for-new-us-diplomatic-2026-12-20",
+  "src": "Premium Times",
+  "url": "https://www.premiumtimesng.com/news/more-news/933796-tinubu-approves-new-nigerian-consulates-in-houston-chicago.html",
+  "via": "wire",
+  "ts": 1797794250521
+ }
+]
