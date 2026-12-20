@@ -1,0 +1,141 @@
+[
+ {
+  "tag": "Mexico · Protests",
+  "title": "Zapatista fighters join families to demand action over Mexico's missing",
+  "hook": "Thousands took to the streets in Mexico City as indigenous rebels united with grieving relatives to press authorities for answers regarding missing citizens.",
+  "body": "Over 1,500 fighters from the Zapatista National Liberation Army marched alongside search collectives in the capital on Saturday. Demonstrators moved from Zapata station to rally against state inaction amid a crisis where over 130,000 individuals remain unaccounted for. Activists and rebel leaders delivered speeches urging citizens to organise and locate their relatives. The movement first emerged in 1994, and its newer generation now focuses on nationwide solidarity campaigns.",
+  "take": "The union between indigenous rebels and search groups highlights the depth of Mexico's human rights challenges. While the government points to recent locates, families continue to demand systemic reform and accountability.",
+  "stat": "130,000",
+  "statLabel": "People officially listed as missing in Mexico",
+  "label": "Why this matters",
+  "art": "globe",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "zapatista-fighters-join-families-to-demand-action-2026-12-20",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797757823574
+ },
+ {
+  "tag": "Crimea · Ukraine War",
+  "title": "Fresh Ukrainian drone and missile strike halts Crimea bridge traffic",
+  "hook": "Moscow officials report a major barrage targeting the strategic crossing, halting train services for a second time.",
+  "body": "A fresh aerial assault struck the bridge connecting occupied Crimea to Russia on Sunday. Sergei Aksyonov stated that more than 200 drones and missiles were fired in the operation, forcing the suspension of rail transport. The crossing has seen repeated attacks, following previous strikes in November that halted road vehicles. Both nations continue exchanging long-range strikes while holiday ceasefires approach.",
+  "take": "The ongoing attacks highlight the persistent vulnerability of key transport links in the conflict. With temporary holiday truces agreed, attention turns to whether short pauses might lead to broader diplomatic breakthroughs.",
+  "stat": "200",
+  "statLabel": "Drones and missiles fired in the recent assault",
+  "label": "Why this matters",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "conflict",
+  "id": "fresh-ukrainian-drone-and-missile-strike-halts-2026-12-20",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece",
+  "via": "wire",
+  "ts": 1797758003574
+ },
+ {
+  "tag": "Uganda · Technology",
+  "title": "Uganda Deploys Digital Platform to Boost Trade and Investment",
+  "hook": "Uganda is rolling out a centralised digital system to link diplomatic missions abroad with domestic agencies and drive economic growth.",
+  "body": "The Ministry of Foreign Affairs conducted a training session in Kampala to onboard priority agencies onto the Integrated Foreign Affairs System. The initiative addresses past communication gaps that hindered follow-ups on foreign investment and trade leads. Officials aim to support an ambitious target to grow the economy significantly by 2040. The platform integrates strategic planning and performance reporting to improve institutional accountability.",
+  "take": "Better coordination between foreign missions and local institutions can turn global leads into real economic gains. This digital push helps local enterprises access new markets and supports employment growth.",
+  "stat": "137",
+  "statLabel": "Government institutions connected to the broader system on 7th December 2026",
+  "label": "Why this matters",
+  "art": "laptop",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "east",
+  "c": "Uganda",
+  "sub": "business",
+  "id": "uganda-deploys-digital-platform-to-boost-trade-2026-12-20",
+  "src": "Nile Post",
+  "url": "https://nilepost.co.ug/business/395951/uganda-rolls-out-digital-platform-to-unlock-trade-investment-and-tourism",
+  "via": "wire",
+  "ts": 1797757943574
+ },
+ {
+  "tag": "Ecuador · Weather",
+  "title": "Deadly mudslides strike Ecuador after torrential downpours",
+  "hook": "Emergency crews search for survivors following heavy rains that triggered destructive mudslides and floods in Ecuador.",
+  "body": "Rescue teams are searching for survivors after heavy downpours sparked destructive mudslides in Ecuador. Raging torrents swept through residential areas, destroying homes and roads. The severe weather has resulted in the deaths of at least 11 people, which includes a young five-year-old boy. Emergency services remain deployed in the affected zone to locate missing residents.",
+  "take": "Extreme weather events continue to pose severe threats to communities worldwide, destroying critical infrastructure and claiming lives. Observers will monitor rescue efforts and emergency relief as authorities assess the full extent of the damage.",
+  "stat": "11",
+  "statLabel": "People killed in the floods and mudslides",
+  "label": "What to watch",
+  "art": "suncloud",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "climate",
+  "id": "deadly-mudslides-strike-ecuador-after-torrential-downpours-2026-12-20",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797757763574
+ },
+ {
+  "tag": "Tech · TV Benchmarks",
+  "title": "Review Site Finds Test Code Inside TV Firmware",
+  "hook": "A product testing platform uncovered references to its own name inside the software of televisions from several major brands.",
+  "body": "Testing site Rtings discovered references to its measurements inside firmware from brands including Hisense, LG, Samsung, and TCL. Investigators decrypted TV software using reverse-engineering tools to check how specific functions operated. They found that an LG television used a brightness histogram to detect a test pattern and adjust its timing. LG stated the code names were used during technical development to incorporate improvements. LG later released a firmware update that resolved the playback issue.",
+  "take": "This discovery highlights how manufacturers interact with independent testing laboratories. While many firmware references were routine engineering notes, using specialized detection methods for tests raises questions about benchmark integrity.",
+  "stat": "43.22.38",
+  "statLabel": "LG firmware version released to fix the content playback issue",
+  "label": "Why this matters",
+  "art": "phone",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "review-site-finds-test-code-inside-tv-2026-12-20",
+  "src": "The Verge",
+  "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+  "via": "wire",
+  "ts": 1797757703574
+ },
+ {
+  "tag": "Kenya · Railway History",
+  "title": "When the Uganda Railway Hit Lake Victoria",
+  "hook": "On 20 Dec 1901, the historic railway line officially reached the eastern shores of Lake Victoria.",
+  "body": "British colonial authorities began building the transport route from Mombasa in 1896 to secure strategic interests and boost commerce. Spanning roughly 582 miles, the project faced heavy costs and engineering hurdles before finishing this phase at Port Florence, later known as Kisumu. Steamships on the lake carried travellers and cargo onward to Uganda, cutting reliance on slow porterage. The network later expanded further into Uganda, reaching Jinja in 1928 and Kampala in 1933.",
+  "take": "This transport milestone reshaped regional trade and sparked the growth of major urban hubs like Nairobi and Kisumu. Understanding this history sheds light on how modern East African transport corridors and commercial networks first took shape.",
+  "stat": "582 miles",
+  "statLabel": "Total length of the railway line when it reached Lake Victoria",
+  "label": "Why this matters",
+  "art": "train",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "east",
+  "c": "Kenya · Uganda",
+  "sub": "business",
+  "id": "when-the-uganda-railway-hit-lake-victoria-2026-12-20",
+  "src": "Nile Post",
+  "url": "https://nilepost.co.ug/today-in-history/395947/today-in-history-the-uganda-railway-reaches-lake-victoria",
+  "via": "wire",
+  "ts": 1797757883574
+ }
+]
