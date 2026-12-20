@@ -1,0 +1,140 @@
+[
+ {
+  "tag": "Iran · Football",
+  "title": "Young fan runs onto pitch to embrace favourite player",
+  "hook": "Spectators applauded as a teenager sprinted across a football field in Iran to embrace her top player.",
+  "body": "The young supporter dashed onto the grass to reach Jasir Asani, an Albanian winger for Esteghlal. Spectators in the stadium cheered the moment. Female fans in the country spent more than forty years campaigning for access to football stadiums. They can now enter matches under restricted conditions.",
+  "take": "This pitch invasion highlights the growing presence of female supporters in local stadiums after decades of exclusion. It shows how much access means to fans who fought long battles to watch live games.",
+  "stat": "13",
+  "statLabel": "Age of the fan who ran onto the pitch",
+  "label": "Why this matters",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "wr": "mideast",
+  "id": "young-fan-runs-onto-pitch-to-embrace-2026-12-20",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797732658565
+ },
+ {
+  "tag": "Global · Tech",
+  "title": "Millions turn to AI bots to make everyday phone calls",
+  "hook": "People are increasingly deploying artificial intelligence assistants to handle customer service calls and wait on hold on their behalf.",
+  "body": "Users type brief instructions into a chat interface, allowing an AI bot to dial businesses using a synthetic voice. Security firm Pindrop recorded more than 2.6 million automated calls to monitored US businesses since July. While some companies have adapted by routing automated callers to dedicated queues, others worry about security risks and identity verification.",
+  "take": "As automated callers become more common, banks and insurers are updating policies to make users fully responsible for bot actions. Companies face the challenge of accommodating efficient tech while protecting customer data and preventing system blockages.",
+  "stat": "2.6m",
+  "statLabel": "Automated calls made to monitored US businesses since July",
+  "label": "What this means next",
+  "art": "phone",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "millions-turn-to-ai-bots-to-make-2026-12-20",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797732718565
+ },
+ {
+  "tag": "Cinema · Dune Part III",
+  "title": "Denis Villeneuve completes sci-fi epic with Dune Part Three",
+  "hook": "Director Denis Villeneuve concludes the sweeping sci-fi trilogy with a film that adapts Dune: Messiah with a bold narrative leap.",
+  "body": "Director Denis Villeneuve split the original novel into two acclaimed films before turning to Dune: Messiah for the final installment. The new movie jumps roughly 17 years forward, showing Emperor Paul and his sister Alia dealing with the bloody aftermath of a holy war. A brewing rebellion features an assassination plot led by a shapeshifting character and rebel forces attempting to break the spice monopoly.",
+  "take": "This final chapter departs from the slower pace of the original text to deliver a tense cinematic conflict. Fans of the franchise can watch how the director resolves the complex political power struggles across the universe.",
+  "stat": "17",
+  "statLabel": "years of time jump between Part Two and Part Three",
+  "label": "Why this matters",
+  "art": "clapper",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "denis-villeneuve-completes-sci-fi-epic-with-2026-12-20",
+  "src": "Ars Technica",
+  "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+  "via": "wire",
+  "ts": 1797732538565
+ },
+ {
+  "tag": "Wakiso · Local Govt",
+  "title": "Wakiso Leaders Push for Funding Reform Amid Financial Strain",
+  "hook": "Leaders in Wakiso District want new rules forcing urban areas to pay for their own council representatives.",
+  "body": "Wakiso officials are asking the central ministry to create a rule forcing municipalities and town councils to fund their local representatives. The district currently supports 104 councillors, yet only 10 members come from the nine sub-counties that generate revenue. Leaders argue this setup strains local resources and slows down community development. Officials are also pushing for the region to gain city status to improve local income collection.",
+  "take": "This funding debate highlights the financial pressures facing fast-growing local authorities in Uganda. Resolving the revenue imbalance could free up funds for roads and healthcare.",
+  "stat": "3.41m",
+  "statLabel": "population of Wakiso District",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "east",
+  "c": "Uganda",
+  "sub": "politics",
+  "id": "wakiso-leaders-push-for-funding-reform-amid-2026-12-20",
+  "src": "Nile Post",
+  "url": "https://nilepost.co.ug/news/395914/wakiso-leaders-want-law-requiring-municipalities-to-fund-their-district-councillors",
+  "via": "wire",
+  "ts": 1797732478565
+ },
+ {
+  "tag": "Spain · Cyberattack",
+  "title": "Spanish rail company Renfe suffers data breach in cyberattack",
+  "hook": "Spain's state-owned railway network Renfe urges users to update login details following an unauthorised data breach.",
+  "body": "State-owned railway operator Renfe says a cyberattack compromised user details on its website after an intrusion detected early in the week. The incident began on 11 Dec, prompting the company to activate containment protocols and launch an active inquiry. Officials have not stated how many individuals are impacted, but they advise customers to update their access credentials immediately. The firm notes there is currently no indication that financial card details were compromised during the breach.",
+  "take": "This incident highlights growing digital vulnerabilities across critical European transport infrastructure. Organisations are increasingly urged to strengthen cyber defences as digital threats multiply.",
+  "stat": "11 Dec",
+  "statLabel": "Date the security breach is believed to have started",
+  "label": "What to watch",
+  "art": "laptop",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "tech",
+  "id": "spanish-rail-company-renfe-suffers-data-breach-2026-12-20",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797732598565
+ },
+ {
+  "tag": "Global · AI Research",
+  "title": "Anthropic sparks backlash over new AI research restrictions",
+  "hook": "Anthropic faces sharp criticism from tech figures and users after announcing plans to block certain AI research capabilities.",
+  "body": "Anthropic co-founder Sam McCandlish announced new limits on how the company's models can be used for AI research. The upcoming version of Opus will block research on pretraining to prevent the creation of dangerous models or the acceleration of uncontrolled AI development. Critics on social media and industry leaders accused the firm of anti-competitive behavior and hindering scientific freedom. McCandlish defended the move as a way to prevent compute multipliers that could make models far more powerful.",
+  "take": "The debate highlights tensions between AI safety claims and commercial dominance. Critics argue that safety justifications mask attempts to protect market advantages, raising questions about how frontier AI development will be governed globally.",
+  "stat": "374",
+  "statLabel": "responses tracked across social media platforms following the announcement",
+  "label": "Why this matters",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "anthropic-sparks-backlash-over-new-ai-research-2026-12-20",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+  "via": "wire",
+  "ts": 1797732418565
+ }
+]
