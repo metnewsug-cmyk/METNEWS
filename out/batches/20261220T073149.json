@@ -1,0 +1,71 @@
+[
+ {
+  "tag": "Israel · Protests",
+  "title": "Police injured as Tel Aviv rallies turn violent over new leadership",
+  "hook": "Demonstrations led by backers of the former prime minister in Tel Aviv resulted in clashes and motorway fires.",
+  "body": "More than two dozen law enforcement personnel sustained injuries in Tel Aviv during demonstrations organized by loyalists of ousted leader Benjamin Netanyahu. Authorities reported over 20 arrests after crowds hurled stones and launched pyrotechnics onto the Ayalon Highway. The unrest follows the formation of a new administration led by Gadi Eisenkot, which relies on support from the nation's Arab minority.",
+  "take": "The political friction highlights deep divisions over coalition politics and the inclusion of Arab legislators in governance. Observers will watch whether security forces can contain further street unrest while the administration attempts to stabilize the country.",
+  "stat": "29",
+  "statLabel": "police officers injured during the demonstrations in Tel Aviv",
+  "label": "What this means next",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "police-injured-as-tel-aviv-rallies-turn-2026-12-20",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece",
+  "via": "wire",
+  "ts": 1797751909554
+ },
+ {
+  "tag": "UK · Cost of Living",
+  "title": "Charities step up holiday support as living costs pinch families",
+  "hook": "Food banks and community groups across Northamptonshire report surging demand as festive expenses strain household budgets.",
+  "body": "Charities in the area are working to ease holiday stress by distributing hampers, gifts and essential items to struggling residents. Daventry Food Bank issued 115 festive hampers alongside numerous gift packages for children and elderly residents. Meanwhile, Kettering Foodbank delivered the equivalent of 66,485 meals, marking a 19% rise compared to the previous year. Towcester Community Larder also saw weekly visitor numbers reach about 600 people as high food and energy prices persist.",
+  "take": "Rising household expenses continue to place heavy pressure on working families during the festive season. Community groups rely heavily on local donations to meet the soaring need for basic provisions and holiday support.",
+  "stat": "19%",
+  "statLabel": "increase in meals distributed by Kettering Foodbank compared to last year",
+  "label": "Why this matters",
+  "art": "crate",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "economy",
+  "id": "charities-step-up-holiday-support-as-living-2026-12-20",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797751849554
+ },
+ {
+  "tag": "DRC · Mining",
+  "title": "In DRC's copper belt, artisanal miners lose out at the point of sale",
+  "hook": "Hand-dug copper sellers in Kolwezi receive a fraction of world market values, missing out on crucial income for family needs.",
+  "body": "Artisanal miners in Kolwezi carrying sacks of copper rock receive far below world market value at local buying shops. A study revealed that sellers of lower-grade rock kept just 52 cents for every dollar of copper value. Private buyers weigh and test the minerals while machines reportedly detect extra metals like cobalt without extra pay for the diggers. The government reopened the Musompo trading centre to improve fairness, though transparent pricing remains a challenge.",
+  "take": "Ensuring fair pay for artisanal producers is vital as global demand grows for minerals used in green technology. Without transparent pricing and accessible data at local buying points, communities miss out on basic economic benefits.",
+  "stat": "$37.58",
+  "statLabel": "Amount paid to a miner for a 100kg sack of copper worth $72 on the world market.",
+  "label": "Why this matters",
+  "art": "money",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "central",
+  "c": "Democratic Republic of the Congo",
+  "sub": "business",
+  "id": "in-drc-s-copper-belt-artisanal-miners-2026-12-20",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797751789554
+ }
+]
