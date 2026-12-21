@@ -1,0 +1,24 @@
+[
+ {
+  "tag": "USA · Tech",
+  "title": "US Senate approves strict chip export bills following Nvidia scandal",
+  "hook": "American lawmakers cleared three measures to tighten semiconductor exports, sparking trade friction concerns.",
+  "body": "Senators backed three pieces of legislation on 20 Dec 2026 to curb semiconductor shipments abroad following a security inquiry involving Nvidia. The measures now head to the House of Representatives for a vote expected on 21 Dec 2026 before the congressional session closes. The legislative push contrasts with the stance of President Donald Trump, who has defended the major chipmaker. Supporters argue the rules are vital to prevent advanced technology from reaching nations of concern.",
+  "take": "The legislative push highlights deep concerns in Washington over technology security and international supply chains. If enacted, the rules could strain trade relations with Beijing and key European allies whose firms supply crucial semiconductor equipment.",
+  "stat": "3",
+  "statLabel": "Number of export control bills passed by the US Senate",
+  "label": "Why this matters",
+  "art": "chip",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "tech",
+  "id": "us-senate-approves-strict-chip-export-bills-2026-12-21",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+  "via": "wire",
+  "ts": 1797818362843
+ }
+]
