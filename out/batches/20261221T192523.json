@@ -1,0 +1,71 @@
+[
+ {
+  "tag": "Gaza · Aid",
+  "title": "French foreign minister makes brief trip to Gaza with aid convoy",
+  "hook": "France's top diplomat travelled to Gaza alongside a fleet of supply lorries bringing support to families.",
+  "body": "French foreign minister Jean-Noel Barrot made a short trip to Gaza. He travelled with a convoy of 7 trucks carrying aid for Palestinian families. The official noted that access routes into the territory must remain open permanently.",
+  "take": "High-level diplomatic visits highlight the urgent humanitarian needs inside the enclave. Observers will watch whether diplomatic pressure can keep supply routes functioning.",
+  "stat": "7",
+  "statLabel": "trucks delivering aid to Palestinian families",
+  "label": "Why this matters",
+  "art": "ship",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "french-foreign-minister-makes-brief-trip-to-2026-12-21",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797881003307
+ },
+ {
+  "tag": "China · AI Chips",
+  "title": "China warns of strict steps as US weighs new chip export limits",
+  "hook": "Beijing threatens firm action as the US Congress prepares to vote on strict legislation aimed at curbing advanced technology shipments.",
+  "body": "US lawmakers are voting on three proposed bills designed to restrict artificial intelligence chip exports to China and various allies. Beijing warns it will take strong actions to protect its commercial and security interests if the measures pass into law. The legislative push follows a security controversy involving chipmaker Nvidia and its leadership. The bills require approval from the House of Representatives and the president before taking effect.",
+  "take": "The proposed export controls could significantly reshape global supply chains for advanced technology and test trade relations between the world's leading economic powers. Allies such as the Netherlands have raised concerns over how the rules might impact local semiconductor manufacturers.",
+  "stat": "3",
+  "statLabel": "Bills targeting chip exports awaiting consideration in the US House",
+  "label": "What this means next",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "tech",
+  "id": "china-warns-of-strict-steps-as-us-2026-12-21",
+  "src": "ABC News Australia",
+  "url": "https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340",
+  "via": "wire",
+  "ts": 1797881123307
+ },
+ {
+  "tag": "US · Travel",
+  "title": "Winter storms threaten holiday travel across the US and Canada",
+  "hook": "A powerful winter system is bringing heavy snow and dangerous winds, threatening widespread travel chaos over Christmas.",
+  "body": "Hundreds of thousands of residents lost power across California, Oregon, and Washington following severe weekend storms. Authorities in the US and Canada warn of major disruptions as the severe weather system moves toward the east coast. The storm is forecast to last until Christmas Day on Friday. Meanwhile, officials predict one of the busiest air travel periods in two decades, with up to 18 million passengers flying.",
+  "take": "Severe weather during peak holiday periods creates massive logistical challenges for transport networks and millions of passengers. Monitoring storm paths and airline updates remains crucial for anyone trying to reach their destination this week.",
+  "stat": "18 million",
+  "statLabel": "Passengers expected to travel by air during the busy holiday season",
+  "label": "What to watch",
+  "art": "plane",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "climate",
+  "id": "winter-storms-threaten-holiday-travel-across-the-2026-12-21",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797881063307
+ }
+]
