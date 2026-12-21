@@ -1,0 +1,48 @@
+[
+ {
+  "tag": "Middle East · Conflict",
+  "title": "Washington admits no quick end in sight as tankers face attacks in Hormuz",
+  "hook": "U.S. officials state a resolution remains distant amid ongoing maritime strikes.",
+  "body": "Secretary of State Marco Rubio admitted during a television interview that Washington lacks a quick fix for the ongoing regional conflict. Maritime monitors noted that vessel movements through the vital waterway have slowed down following recent escalations. Meanwhile, state media in Tehran reported that naval forces targeted multiple vessels over the weekend for using unauthorized paths. Energy markets responded to the maritime disruptions with a bump in crude valuations early in the week.",
+  "take": "Ongoing maritime disruptions highlight vulnerabilities in vital global trade routes. As crude valuations react to regional instability, energy importers worldwide face potential cost pressures.",
+  "stat": "100",
+  "statLabel": "Transits facilitated by the U.S. in the Strait of Hormuz over a recent 72-hour window",
+  "label": "Why this matters",
+  "art": "ship",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "washington-admits-no-quick-end-in-sight-2026-12-21",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+  "via": "wire",
+  "ts": 1797831380287
+ },
+ {
+  "tag": "India · Air India",
+  "title": "Air India reports employees to police over stolen aircraft components",
+  "hook": "Air India has lodged a police complaint against employees accused of stealing safety-critical aircraft components.",
+  "body": "The airline filed the complaint in New Delhi on Friday. An internal probe revealed that a criminal conspiracy had targeted engineering stores for roughly a year. The missing items were sold to external dealers, with some pushed to buyers across the Middle East and Asia-Pacific. The airline claims the scheme severely compromised flight safety and cost US$271,000 in losses.",
+  "take": "This security breach piles fresh pressure on the carrier's leadership as it works to turn around operations. Aviation regulators and passengers will watch closely to see how the airline tightens internal controls following the police report.",
+  "stat": "US$271,000",
+  "statLabel": "Estimated losses from the stolen aircraft components",
+  "label": "Why this matters",
+  "art": "plane",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "economy",
+  "id": "air-india-reports-employees-to-police-over-2026-12-21",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/asia/south-asia/article/3378815/air-india-reports-staff-police-over-theft-plane-parts",
+  "via": "wire",
+  "ts": 1797831440287
+ }
+]
