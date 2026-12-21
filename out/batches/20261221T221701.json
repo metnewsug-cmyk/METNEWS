@@ -1,0 +1,47 @@
+[
+ {
+  "tag": "UK · Court Case",
+  "title": "UK man jailed for life for drugging and raping ex-wife",
+  "hook": "A British court has handed a life sentence to a former local councillor for drugging and raping his former wife over many years.",
+  "body": "Philip Young received a life sentence with a minimum term of 24 years after admitting to 56 charges, including 11 counts of rape. The 50-year-old former Conservative councillor abused his then wife between 2010 and 2024, inviting other men online to assault her while she was drugged. Four other men received prison sentences ranging from nine to 14 years for their roles in the assaults, while a sixth defendant awaits sentencing. The victim, Joanne Young, waived her anonymity to encourage other survivors to seek justice and called for stronger laws on consent.",
+  "take": "The case highlights the severe dangers of online-facilitated abuse and parallels high-profile European trials where victims have broken anonymity. Survivors speaking out are increasingly driving demands for legal reform regarding consent across various jurisdictions.",
+  "stat": "24 years",
+  "statLabel": "Minimum prison term given to Philip Young",
+  "label": "Why this matters",
+  "art": "gavel",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "politics",
+  "id": "uk-man-jailed-for-life-for-drugging-2026-12-21",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797891361363
+ },
+ {
+  "tag": "SpaceX · Starship",
+  "title": "SpaceX catches Super Heavy booster after Starship rocket launch",
+  "hook": "SpaceX has launched a Super Heavy Starship rocket and successfully caught the booster on its return to Earth.",
+  "body": "The lift-off followed a one-day delay caused by propellant leaks at the launchpad on Sunday. Monday's manoeuvre marks the second successful booster catch achieved by SpaceX. The upper stage is scheduled to return approximately 22 hours later. A successful second catch would mark the first time the company completes a double rocket retrieval.",
+  "take": "Catching and reusing rocket stages is a major step towards lowering the cost of spaceflight. Observers will watch to see if the company achieves its goal of completing the first-ever double catch.",
+  "stat": "22",
+  "statLabel": "Hours until the upper stage is set to return",
+  "label": "Why this matters",
+  "art": "rocket",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "spacex-catches-super-heavy-booster-after-starship-2026-12-21",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797891421363
+ }
+]
