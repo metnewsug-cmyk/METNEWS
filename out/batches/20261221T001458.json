@@ -1,0 +1,24 @@
+[
+ {
+  "tag": "Global · Markets",
+  "title": "Market resilience shines through tech and banking turmoil",
+  "hook": "Financial and tech sectors face simultaneous bear markets amid cybersecurity fears and Federal Reserve interest rate concerns.",
+  "body": "The State Street S & P Bank ETF dropped 13.6% over twelve straight sessions through last Tuesday, entering a bear market. Meanwhile, Principal Financial Group faced a major disruption when its consumer pages went down and accounts were frozen on Dec. 3. Tech stocks also experienced a severe downturn, compounded by Federal Reserve statements on Dec. 9 pointing to potential interest rate increases. Despite these pressures, markets showed resilience as Oracle delivered a strong earnings report on Monday, Dec. 14, and recovered strongly by Tuesday, Dec. 15.",
+  "take": "Market watchers should look past pessimistic comparisons to past downturns and focus on fundamental data center demand and cybersecurity needs. Strong recoveries in key tech and financial equities suggest underlying strength despite intense pressure from rate hikes and digital security scares.",
+  "stat": "13.6%",
+  "statLabel": "Drop in the State Street S & P Bank ETF over 12 straight sessions",
+  "label": "What this means next",
+  "art": "chart",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "economy",
+  "id": "market-resilience-shines-through-tech-and-banking-2026-12-21",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+  "via": "wire",
+  "ts": 1797812098932
+ }
+]
