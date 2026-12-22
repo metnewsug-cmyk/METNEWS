@@ -1,0 +1,46 @@
+[
+ {
+  "tag": "UK · Football",
+  "title": "Manchester City appeal concludes after legal hearings in London",
+  "hook": "The legal challenge brought by Manchester City has finished, leaving the club waiting to learn its football fate.",
+  "body": "Manchester City concluded an appeal process following legal hearings held at a dispute resolution venue in the British capital. The club's legal team argued against a previous finding of numerous breaches relating to financial regulations set by the Premier League. An independent appeal board must now review the case and communicate its verdict within a window of 30 days. Possible outcomes range from a complete dismissal of the original findings to a partial win or a full retrial.",
+  "take": "The upcoming decision will shape the rest of the football season. If any penalties are confirmed, further hearings will determine the exact punishment before the campaign concludes.",
+  "stat": "115",
+  "statLabel": "Total charges related to Premier League financial rules",
+  "label": "What to watch",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "wr": "europe",
+  "id": "manchester-city-appeal-concludes-after-legal-hearings-2026-12-22",
+  "src": "BBC Sport",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797941914151
+ },
+ {
+  "tag": "US · Economy",
+  "title": "SpaceX shares deposited into millions of children's accounts",
+  "hook": "Elon Musk's aerospace firm has contributed millions of shares to government-backed investment funds set up for minors.",
+  "body": "SpaceX deposited two company shares into over nine million savings portfolios created for youngsters. The firm contributed one share per portfolio, while its chief executive matched the contribution. This pushed total deposits to $13bn since July. The investment vehicles are designed to assist minors in accumulating wealth before adulthood.",
+  "take": "The massive corporate donations highlight a new wave of philanthropic involvement in state-backed savings schemes. However, policy experts note that holding individual corporate shares stretches the original legislative intent of the investment vehicles.",
+  "stat": "$13bn",
+  "statLabel": "total deposits in Trump Accounts since July",
+  "label": "Why this matters",
+  "art": "money",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "economy",
+  "id": "spacex-shares-deposited-into-millions-of-children-2026-12-22",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1797941854151
+ }
+]
