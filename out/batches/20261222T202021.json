@@ -1,0 +1,69 @@
+[
+ {
+  "tag": "Peru · Weather",
+  "title": "Deadly Peruvian landslide sweeps vehicles into river",
+  "hook": "A powerful mudslide in southern Peru pushes vehicles into a riverbed, leaving at least 23 people dead following heavy rains.",
+  "body": "The disaster struck San Gaban in the southern Puno department on Monday. A wall of mud destroyed more than 200 metres of a highway linking Peru and Brazil. Officials confirmed that five children were among the dead, while roughly 100 individuals sustained injuries. This marks the second major mudslide to hit the nation within two weeks due to extreme weather.",
+  "take": "Extreme weather driven by the El Nino phenomenon continues to batter communities across South America, prompting a nationwide state of emergency. Experts warn that the economic toll and climate disruptions will likely persist well into the coming year.",
+  "stat": "23",
+  "statLabel": "people killed in the San Gaban mudslide",
+  "label": "What this means next",
+  "art": "suncloud",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "climate",
+  "id": "deadly-peruvian-landslide-sweeps-vehicles-into-river-2026-12-22",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797970821713
+ },
+ {
+  "tag": "UK · Legal Case",
+  "title": "Sixth man jailed in UK over drug-facilitated abuse case",
+  "hook": "A sixth man has been handed an eight-year prison sentence in southern England following a high-profile case involving a woman whose then-husband drugged her.",
+  "body": "Mohammed Hassan, 38, was convicted of sexual assault at Winchester Crown Court on Tuesday. His sentencing follows that of the victim's ex-husband, Philip Young, who received a life sentence with a minimum term of 24 years. Four additional men previously received jail terms ranging from nine to 14 years each for their involvement in the offences. Victim Joanne Young has waived her anonymity and urged the government to reform consent laws.",
+  "take": "The case has sparked intense debate regarding third-party consent and online safety. Prime Minister Andy Burnham has pledged to work with the victim on legal reforms, while officials highlighted challenges in recovering deleted app histories.",
+  "stat": "8",
+  "statLabel": "Years in prison handed to the sixth man convicted in the case",
+  "label": "Why this matters",
+  "art": "gavel",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "politics",
+  "id": "sixth-man-jailed-in-uk-over-drug-2026-12-22",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797970761713
+ },
+ {
+  "tag": "US · Red Cross",
+  "title": "US Red Cross challenges legal basis of $25m headquarters sale to Trump foundation",
+  "hook": "The American Red Cross is questioning a deal to sell its historic Washington complex to a Trump family foundation for $25m.",
+  "body": "The American Red Cross says it was never consulted on a plan to transfer its century-old Washington, DC headquarters to the Donald J Trump Presidential Library Foundation. The agreement carries a $25m price tag, which critics note is far below the property's $111.8m assessed value. The General Services Administration approved the off-market sale without a competitive bidding process, citing a 2005 legislative provision. However, Red Cross leaders argue the government lacks the authority to offload the site due to a 1913 congressional charter. Meanwhile, top Democrats have vowed to investigate and block the transaction when they take control of Congress in January.",
+  "take": "The dispute highlights fierce battles over federal property deals and executive authority in Washington. As incoming congressional leaders promise investigations, the transaction faces significant legislative and legal hurdles before its scheduled closure.",
+  "stat": "$25m",
+  "statLabel": "Price tag for the historic Red Cross headquarters property",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "us-red-cross-challenges-legal-basis-of-2026-12-22",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
+  "via": "wire",
+  "ts": 1797970701713
+ }
+]
