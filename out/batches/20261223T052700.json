@@ -1,0 +1,47 @@
+[
+ {
+  "tag": "Germany · Security",
+  "title": "Germany detains two Latvians over alleged arson plot",
+  "hook": "German police have arrested two Latvian men accused of plotting an arson attack on a factory making drone parts.",
+  "body": "Law enforcement officials detained the suspects, aged 26 and 34, on Sunday in the Breisgau-Hochschwarzwald area. Investigators discovered hidden incendiary materials and pyrotechnics intended for firebombs near the unnamed facility. A judge ordered both men into pre-trial custody on Monday on suspicion of preparing a violent act. Officials are currently investigating whether external actors ordered the operation.",
+  "take": "Intelligence agencies across the West remain on alert regarding alleged covert operations targeting supply chains linked to Ukraine. Moscow has repeatedly denied any involvement in these incidents.",
+  "stat": "2",
+  "statLabel": "Latvian men arrested by German police",
+  "label": "Why this matters",
+  "art": "globe",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "conflict",
+  "id": "germany-detains-two-latvians-over-alleged-arson-2026-12-23",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798003620870
+ },
+ {
+  "tag": "US · Immigration",
+  "title": "US orders thousands of Somali refugees to depart by February 15",
+  "hook": "Thousands of individuals holding legal refugee status face an urgent ultimatum to exit the country or risk forcible removal.",
+  "body": "Washington has directed upwards of four thousand Somali nationals to leave the United States voluntarily by February 15 or face imminent expulsion. The Department of Homeland Security announced the measure, offering departing individuals financial assistance and a plane ticket home. Officials cited foreign policy concerns and security assessments regarding Somalia. Advocacy organizations have initiated legal challenges in federal court to halt the directive.",
+  "take": "This policy shift highlights intensifying immigration restrictions in Washington and triggers deep concern among diaspora communities. Observers are monitoring ongoing court battles in Massachusetts that could determine the legality of the mass-expulsion directive.",
+  "stat": "4,440",
+  "statLabel": "Somali nationals set to be impacted by the US directive",
+  "label": "What to watch",
+  "art": "gavel",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "us-orders-thousands-of-somali-refugees-to-2026-12-23",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798003560870
+ }
+]
