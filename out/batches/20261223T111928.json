@@ -1,0 +1,70 @@
+[
+ {
+  "tag": "Lebanon · Protests",
+  "title": "Hezbollah supporters block Beirut roads in escalating protests",
+  "hook": "Demonstrators shut down bridges and major highways across the Lebanese capital, bringing traffic to a standstill over a disputed explosives case.",
+  "body": "Supporters of Hezbollah blocked several main roads in Beirut and the eastern Bekaa region on Wednesday. The coordinated demonstrations caused near-total traffic paralysis as protesters set fire to tyres and rubbish bins. The military deployed units to stop crowds from reaching central government zones and to reopen blocked routes. The unrest follows a cabinet vote to send a seized explosives case to the nation's highest security court.",
+  "take": "The protests highlight rising political friction in Lebanon as state authorities clash with the armed movement over judicial decisions. Observers will watch whether security forces can manage the ongoing demonstrations without further escalation.",
+  "stat": "Wednesday",
+  "statLabel": "Day of the latest reporting from Beirut as protests continued",
+  "label": "Why this matters",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "hezbollah-supporters-block-beirut-roads-in-escalating-2026-12-23",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798024768567
+ },
+ {
+  "tag": "US · Israel Talks",
+  "title": "Trump and Israel PM Eisenkot hold talks in Florida",
+  "hook": "US President Donald Trump met Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago to discuss Gaza, Syria and Iran.",
+  "body": "US President Donald Trump hosted Israeli Prime Minister Gadi Eisenkot for talks at his Florida estate on Tuesday. Trump stated he would support Israeli military action if Hamas failed to disarm. Eisenkot took office on December 10 and succeeded Benjamin Netanyahu. Trump also noted that annual US funding to Israel is likely to end. Furthermore, Trump stated he expects Israel to return territory to Syria.",
+  "take": "The high-level meeting highlights shifting political dynamics in Israel under its new leadership. Observers will monitor how the discussions impact regional security, US aid policies and diplomatic efforts regarding Gaza and Syria.",
+  "stat": "10 Dec",
+  "statLabel": "Date when Gadi Eisenkot took office as the new Israeli prime minister",
+  "label": "What this means next",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "politics",
+  "id": "trump-and-israel-pm-eisenkot-hold-talks-2026-12-23",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798024708567
+ },
+ {
+  "tag": "Gaza · Conflict",
+  "title": "Israeli strikes kill five in Gaza despite truce terms",
+  "hook": "Fresh military operations across the strip claim multiple lives as a US-brokered truce faces mounting pressure over disarmament demands.",
+  "body": "Military strikes hit several areas including Deir al-Balah, Khan Younis and Nuseirat on Wednesday, resulting in at least five deaths. Among the victims was Muhammed Fathi al-Hafi, who was preparing for an engagement ceremony, and Ministry of Health engineer Attiya Salem Abu Awwad. The Board of Peace recently called for Hamas to be disarmed, which officials from the group condemned as a breach of the ongoing ceasefire framework.",
+  "take": "The violence highlights the fragility of the US-brokered roadmap meant to halt hostilities and rebuild the enclave. With disarmament demands clashing with the existing terms, the future of the agreement remains deeply uncertain.",
+  "stat": "1,817",
+  "statLabel": "Palestinians killed since the ceasefire began",
+  "label": "Why this matters",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "israeli-strikes-kill-five-in-gaza-despite-2026-12-23",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798024648567
+ }
+]
