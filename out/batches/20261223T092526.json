@@ -1,0 +1,71 @@
+[
+ {
+  "tag": "Ukraine · Conflict",
+  "title": "Russian missile strikes kill 10 in Ukraine ahead of holiday truce",
+  "hook": "Ten people died in missile attacks across Ukraine just hours before a scheduled three-day holiday ceasefire.",
+  "body": "Missiles hit Kyiv and Zaporizhzhia, destroying homes and damaging essential power infrastructure as sub-zero temperatures approached. Rescue teams pulled victims from the rubble while emergency crews fought massive fires in the capital. Meanwhile, Russian defense officials reported intercepting numerous aerial drones inside their own borders. Both nations previously agreed to short ceasefires spanning Christmas and the New Year.",
+  "take": "The renewed escalation underscores the severe volatility of Europe's most intense ongoing conflict. Observers are watching whether the fragile holiday pauses can hold or if hostilities will immediately resume.",
+  "stat": "10",
+  "statLabel": "people killed in the latest missile strikes across Ukraine",
+  "label": "Why this matters",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "conflict",
+  "id": "russian-missile-strikes-kill-10-in-ukraine-2026-12-23",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
+  "via": "wire",
+  "ts": 1798017926877
+ },
+ {
+  "tag": "Gaza · Christmas",
+  "title": "Displaced Christians mark Christmas inside Gaza refuge amid war",
+  "hook": "Families taking shelter at the Holy Family Church in Gaza City craft makeshift decorations as they try to keep holiday traditions alive.",
+  "body": "Displaced families inside the Holy Family Church are preparing for Christmas amid ongoing conflict and severe shortages in Gaza. Musa Ayyad and his children craft paper ornaments for a small tree while taking shelter at the territory's sole Catholic church. Past military strikes damaged parts of the local Christian infrastructure, including an incident in July 2025 that killed three people. Parishes have cancelled outdoor festivities due to the ongoing hardship, but indoor services and children's activities continue.",
+  "take": "The struggle to observe Christmas inside a war zone highlights the deep toll on the ancient Christian community in Gaza. While large public celebrations remain impossible, community members continue to gather for indoor prayers and simple children's activities.",
+  "stat": "74,000",
+  "statLabel": "Palestinians killed in Gaza since October 2023",
+  "label": "Why this matters",
+  "art": "candle",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "displaced-christians-mark-christmas-inside-gaza-refuge-2026-12-23",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798017806877
+ },
+ {
+  "tag": "Thailand · Russia",
+  "title": "Thailand says nationals joined Russian forces voluntarily",
+  "hook": "Bangkok confirms 36 Thai nationals were recruited for the war in Ukraine, with one dead and one missing.",
+  "body": "Thailand stated that 36 of its citizens joined Russian military ranks, with some deceived while others chose to go freely. Foreign Minister Sihasak Phuangketkeow met with Russia’s ambassador Evgeny Tomikhin in Bangkok on 23 Dec to coordinate assistance. Thai authorities plan to use defence channels and tighter border checks to locate fighters and move them to safe areas. Moscow has received the roster of names to verify facts.",
+  "take": "Bangkok is working with Moscow through diplomatic and defence channels to locate its citizens and verify recruitment claims. The case highlights broader international recruitment patterns affecting nations across Asia, Africa and Latin America.",
+  "stat": "36",
+  "statLabel": "Thai nationals recruited to fight for Russia",
+  "label": "What this means next",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "conflict",
+  "id": "thailand-says-nationals-joined-russian-forces-voluntarily-2026-12-23",
+  "src": "The Straits Times",
+  "url": "https://www.straitstimes.com/asia/se-asia/some-thais-went-voluntarily-to-fight-for-russia-foreign-minister",
+  "via": "wire",
+  "ts": 1798017866877
+ }
+]
