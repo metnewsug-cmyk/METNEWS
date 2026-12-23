@@ -1,0 +1,25 @@
+[
+ {
+  "tag": "US · Congress",
+  "title": "US Congress passes ban on prediction bets concerning war and death",
+  "hook": "Lawmakers in Washington have approved bipartisan legislation to outlaw wagers on military conflicts and mortality.",
+  "body": "The House of Representatives passed the Death Bets Act on Monday, following a unanimous vote in the Senate last month. Federally regulated prediction platforms will now face prohibitions on listing contracts involving terrorism, war, assassination, or individual mortality. The legislation addresses concerns that such wagers compromise national security and invite insider trading. The measure now awaits the signature of President Donald Trump.",
+  "take": "This move draws a clear ethical line for the rapidly expanding prediction market industry. It highlights growing regulatory concern over the gamification of geopolitical crises and human tragedy.",
+  "stat": "Monday",
+  "statLabel": "Day the House of Representatives passed the bill",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "us-congress-passes-ban-on-prediction-bets-2026-12-23",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death",
+  "via": "wire",
+  "ts": 1797984528583
+ }
+]
