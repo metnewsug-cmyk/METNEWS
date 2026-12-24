@@ -1,0 +1,92 @@
+[
+ {
+  "tag": "Scotland · Space",
+  "title": "Final supermoon of 2026 shines brightly over Scotland",
+  "hook": "The year's biggest lunar display peaked during Christmas Eve morning, drawing gazes upward across the UK despite cloudy conditions.",
+  "body": "December brought the closest and most brilliant full lunar event of the year as the satellite drew nearest to our planet. Known seasonally as the Cold Moon, the orb reached its fullest point during the early hours of Christmas Eve. At a distance of roughly 221,830 miles from Earth, experts noted it was the largest appearance since 2018. Stargazers enjoyed the sight without equipment while winter solstice conditions kept the moon visible for extended periods.",
+  "take": "This event highlights public fascination with astronomy, offering an accessible celestial spectacle for observers everywhere. Such occurrences connect modern audiences with ancient cycles while marking the deepening of the winter season.",
+  "stat": "221,830",
+  "statLabel": "Miles distance from Earth during the peak event",
+  "label": "Why this matters",
+  "art": "rocket",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "climate",
+  "id": "final-supermoon-of-2026-shines-brightly-over-2026-12-24",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798114701595
+ },
+ {
+  "tag": "England · Football",
+  "title": "Norwich appoint Tomasson to lead team as Clement undergoes treatment",
+  "hook": "Norwich City have brought in Jon Dahl Tomasson as head coach for the rest of the campaign while Philippe Clement receives medical care.",
+  "body": "Clement returned to Belgium for treatment after a pancreatic cancer diagnosis earlier this month. Ryan Garry managed the previous four fixtures, but Tomasson now takes charge for the remainder of the season. The Danish manager previously led Blackburn Rovers and the Swedish national team. He arrives alongside assistant Remy Reynierse and coach Liam Holt to work with the existing staff.",
+  "take": "Tomasson steps into a sensitive situation with Norwich sitting ninth in the standings. The club hopes his previous experience in the division will maintain stability while Clement focuses on his health.",
+  "stat": "9th",
+  "statLabel": "Norwich league position in the Championship",
+  "label": "What to watch",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "wr": "europe",
+  "id": "norwich-appoint-tomasson-to-lead-team-as-2026-12-24",
+  "src": "BBC Sport",
+  "url": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798114641595
+ },
+ {
+  "tag": "London · Business",
+  "title": "Tobacco firm Imperial Brands weighs up £30bn foreign takeover",
+  "hook": "Imperial Brands is leaning towards accepting a multi-billion-pound bid from a US and Japanese consortium.",
+  "body": "The board of the tobacco maker stated it is inclined to support a £40 per share offer from Altria and Japan Tobacco after turning down four prior bids. A final decision will be reached by 15 January to permit more discussions. The proposed transaction values the business at £30bn and highlights a wider trend of large firms exiting the London stock exchange. The company employs roughly 25,000 workers worldwide, and its portfolio includes Davidoff cigarettes and Blu vapes.",
+  "take": "The possible departure of another major British firm highlights ongoing concerns over the strength of London's financial market. Analysts note that losing such established dividend-paying companies leaves a gap as the exchange fights to keep major global businesses.",
+  "stat": "£30bn",
+  "statLabel": "proposed takeover value for Imperial Brands",
+  "label": "Why this matters",
+  "art": "money",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "economy",
+  "id": "tobacco-firm-imperial-brands-weighs-up-30bn-2026-12-24",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798114581595
+ },
+ {
+  "tag": "Pakistan · Security",
+  "title": "Pakistan funeral blast leaves at least 27 dead",
+  "hook": "A suicide bomber detonated explosives during a funeral service in northwestern Pakistan, causing dozens of casualties.",
+  "body": "A suicide bomber targeted mourners in the village of Qambar Khel within Khyber Pakhtunkhwa province on Thursday. The blast left at least 27 people dead and roughly 20 others wounded. Emergency services stated that the death toll might increase further as several injured individuals remain in critical condition. Local hospitals declared an emergency to handle the victims, while the Pakistani Taliban denied responsibility for the attack.",
+  "take": "This rare and deadly attack highlights the ongoing security challenges in the border region. Observers will monitor how regional authorities respond to the rising threat levels.",
+  "stat": "27",
+  "statLabel": "People killed in the suicide bombing",
+  "label": "What to watch",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "conflict",
+  "id": "pakistan-funeral-blast-leaves-at-least-27-2026-12-24",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+  "via": "wire",
+  "ts": 1798114761595
+ }
+]
