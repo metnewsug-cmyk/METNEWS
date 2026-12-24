@@ -1,0 +1,139 @@
+[
+ {
+  "tag": "Netherlands · Meta",
+  "title": "Meta halted from selling smart glasses in the Netherlands",
+  "hook": "A Dutch court has banned Meta from selling its smart glasses in the Netherlands over strict privacy concerns.",
+  "body": "A judge in the Netherlands ruled that Meta must halt sales of its smart glasses because the device breaches European privacy rules. The court found that the eyewear allows users to record people without consent, posing an unacceptable risk. Meta must also stop processing video footage of Dutch residents and halt using recordings to train artificial intelligence models. The company faces a deadline of January 18th to comply with the ruling or risk daily fines reaching up to €10 million.",
+  "take": "This ruling sets a major precedent for wearable tech and privacy enforcement within Europe. It highlights mounting regulatory pressure on tech giants over data collection and surveillance capabilities in everyday consumer gadgets.",
+  "stat": "18th",
+  "statLabel": "Deadline for Meta to comply with the Dutch court ruling",
+  "label": "What this means next",
+  "art": "globe",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "tech",
+  "id": "meta-halted-from-selling-smart-glasses-in-2026-12-24",
+  "src": "The Verge",
+  "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+  "via": "wire",
+  "ts": 1798135986438
+ },
+ {
+  "tag": "Tech · AI Gadgets",
+  "title": "Rabbit R1 gets software overhaul with OS3 update",
+  "hook": "Rabbit has rolled out its OS3 software update for the R1, bringing improved battery life and a fresh approach to its AI hardware.",
+  "body": "The R1 launched in 2024 to mixed reviews and meager battery life. Founder and CEO Jesse Lyu has now introduced OS3, an agentic operating system designed to turn the device into a voice interface for a network of computers. The update also aims to fix power issues, lifting standby time significantly from its initial six hours. In addition, users can build native apps for the hardware using natural language prompts. Rabbit has no immediate plans to manufacture more R1 units as stock remains limited.",
+  "take": "The software update attempts to breathe new life into a struggling AI device by shifting its focus toward a connected ecosystem of computers. Whether users embrace the pivot will determine if future hardware follows.",
+  "stat": "20",
+  "statLabel": "Devices enabled per account under the new OS3 system",
+  "label": "What this means next",
+  "art": "phone",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "rabbit-r1-gets-software-overhaul-with-os3-2026-12-24",
+  "src": "The Verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "via": "wire",
+  "ts": 1798135866438
+ },
+ {
+  "tag": "Russia · Conflict",
+  "title": "Russia and Ukraine begin brief Christmas ceasefire",
+  "hook": "A temporary 48-hour festive truce takes effect after deadly aerial strikes hit Ukrainian regions.",
+  "body": "A short-lived Christmas ceasefire has started between Russia and Ukraine following recent missile and drone bombardments. The aerial strikes caused fatalities, harmed residential properties, and impacted power networks throughout Ukraine. This temporary halt is the initial phase of three planned festive truces. Observers remain cautious as past ceasefires faced mutual violations and failed to secure lasting peace talks.",
+  "take": "This brief pause offers a small window of relief for civilians caught in the crossfire. However, the lack of broader political progress means the underlying conflict remains deeply deadlocked.",
+  "stat": "48-hour",
+  "statLabel": "Duration of the temporary festive ceasefire",
+  "label": "What to watch",
+  "art": "helmet",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "conflict",
+  "id": "russia-and-ukraine-begin-brief-christmas-ceasefire-2026-12-24",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece",
+  "via": "wire",
+  "ts": 1798135746438
+ },
+ {
+  "tag": "Liverpool · Football",
+  "title": "Liverpool target Manu Fajardo as new technical director",
+  "hook": "Real Betis sporting director Manu Fajardo emerges as the leading candidate to join Liverpool ahead of the summer transfer window.",
+  "body": "The 41-year-old Spaniard is currently committed to his La Liga club through the January window. He has worked at Betis since 2023 alongside coach Manuel Pellegrini. Liverpool sporting director Julian Ward wants a technical director to bridge recruitment and first-team performance. This move follows several staff changes at the club and parent group Fenway Sports Group in recent months.",
+  "take": "Fajardo's potential arrival highlights an ongoing restructure behind the scenes at Anfield. Observers will watch how the new setup influences the club's player recruitment strategy.",
+  "stat": "41",
+  "statLabel": "Age of the incoming technical director candidate",
+  "label": "What this means next",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "wr": "europe",
+  "id": "liverpool-target-manu-fajardo-as-new-technical-2026-12-24",
+  "src": "BBC Sport",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798135806438
+ },
+ {
+  "tag": "Ethiopia · Nile Dispute",
+  "title": "Ethiopia Seeks Billions From Egypt Over Nile Project Blocks",
+  "hook": "Addis Ababa is demanding over $22 billion in compensation from Cairo, claiming Egypt blocked crucial financing for River Nile projects.",
+  "body": "Ethiopian officials claim Cairo used blackmail to stop lenders from funding local water and power developments, causing losses exceeding $22.5 billion. Water minister Habtamu Itefa stated that Addis Ababa will pursue compensation using legal and diplomatic avenues. Egypt maintains that the massive upstream dam threatens downstream water security, a point Ethiopia rejects. Regional security tensions have also worsened ties, as Ethiopia accuses Egypt of supporting rebel forces.",
+  "take": "This compensation claim marks a sharp escalation in the long-running Nile dispute between two major regional powers. How both nations handle these legal and diplomatic steps will shape future resource sharing and stability across the entire basin.",
+  "stat": "$22.5bn",
+  "statLabel": "Claimed economic losses from blocked projects",
+  "label": "Why this matters",
+  "art": "scales",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "east",
+  "c": "Ethiopia · Egypt",
+  "sub": "politics",
+  "id": "ethiopia-seeks-billions-from-egypt-over-nile-2026-12-24",
+  "src": "Africanews",
+  "url": "http://www.africanews.com/2026/12/24/ethiopia-wants-egypt-to-pay-billions-for-blocked-river-nile-projects/",
+  "via": "wire",
+  "ts": 1798135926438
+ },
+ {
+  "tag": "Hong Kong · Military",
+  "title": "Hong Kong PLA base opens for anniversary tours",
+  "hook": "The military garrison in Hong Kong will welcome thousands of daily guests as part of upcoming handover celebrations.",
+  "body": "The local military command plans to admit up to 4,000 people daily starting 1 Jan. Visitors can access naval ship tours, musical shows, and display galleries at the Ngong Shuen Chau base without charge. Entry will be available on weekends and public holidays between 9am and 5pm. Interested guests must secure bookings a week ahead, with slots distributed on a first-come basis.",
+  "take": "This public outreach initiative offers residents rare access to military grounds during a major milestone anniversary. Observers will monitor how smoothly the ticketing system handles the high demand for these weekend tours.",
+  "stat": "4,000",
+  "statLabel": "Daily visitors permitted at the garrison",
+  "label": "What to watch",
+  "art": "capitol",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "politics",
+  "id": "hong-kong-pla-base-opens-for-anniversary-2026-12-24",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/hong-kong/politics/article/3379290/pla-garrison-hong-kong-welcome-4000-visitors-day-handover-anniversary",
+  "via": "wire",
+  "ts": 1798135686438
+ }
+]
