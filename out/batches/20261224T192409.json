@@ -1,0 +1,70 @@
+[
+ {
+  "tag": "Canada · Banking",
+  "title": "Canadian banks reassure customers following spike in cash demand",
+  "hook": "Financial institutions in Canada work to manage higher demand for physical currency after a government emergency advisory.",
+  "body": "Citizens across Canada faced difficulties withdrawing funds after authorities advised keeping a modest amount of physical money available for potential digital outages. The central bank confirmed an increase in cash withdrawals, leading to shortages of certain small denominations at specific branches. Industry representatives stated that institutions routinely forecast liquidity needs and manage distribution fluctuations. Officials and financial leaders stressed that the situation stems from logistics rather than institutional solvency.",
+  "take": "The recent surge highlights the delicate balance between emergency preparedness and public panic management. As institutions restock machines, the focus turns to clearer official communication during digital security alerts.",
+  "stat": "2,000",
+  "statLabel": "Cash machines operated across Canada by RapidCash",
+  "label": "What this means next",
+  "art": "bank",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "economy",
+  "id": "canadian-banks-reassure-customers-following-spike-in-2026-12-24",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798140249999
+ },
+ {
+  "tag": "Wales · Housing",
+  "title": "Displaced couple ordered to move caravan outside flood-ruined house",
+  "hook": "A Welsh couple living in a caravan after a flood destroyed their home have been threatened with legal action unless they relocate.",
+  "body": "Mike Dowling and Lindsey Jenkins placed a caravan on public land near Cardiff after a quarry blast flooded their property in the summer. The local authority stated that the arrangement was only temporary and warned of legal steps if the vehicle stays. The couple, who stayed close to home to care for their pets and manage anxiety, expressed deep distress over the warning. Council officials noted they are trying to find a suitable alternative spot for the temporary accommodation.",
+  "take": "This situation highlights the immense strain displaced residents face when temporary housing solutions clash with local regulations. How the council balances public land use with humanitarian needs will set a key precedent for similar local disputes.",
+  "stat": "70",
+  "statLabel": "Age of Mike Dowling, who has been staying in the caravan alongside Lindsey Jenkins.",
+  "label": "What to watch",
+  "art": "car",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "economy",
+  "id": "displaced-couple-ordered-to-move-caravan-outside-2026-12-24",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798140189999
+ },
+ {
+  "tag": "Morocco · Conservation",
+  "title": "Morocco welcomes first-ever birth of endangered hyacinth macaw",
+  "hook": "A rare blue-feathered chick named Rio has hatched at a zoo in Morocco, marking a major milestone for conservation efforts in the country.",
+  "body": "Aïn Sebaâ Zoo in Morocco has celebrated the first-ever birth of an endangered hyacinth macaw in the country. The chick, named Rio, hatched through a collaborative breeding programme involving local facilities. Staff used specialised incubators after collecting the egg to ensure its survival. The species is known as the world's largest flying parrot and is native to South America. Breeding these birds in captivity is difficult due to strict dietary needs and long periods before reaching maturity.",
+  "take": "This successful birth highlights how managed breeding programmes in zoos can aid global conservation efforts for threatened species. For African wildlife parks, successful captive breeding offers a blueprint for protecting endangered exotic species.",
+  "stat": "7-8 years",
+  "statLabel": "Time required for hyacinth macaws to reach reproductive maturity",
+  "label": "Why this matters",
+  "art": "globe",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "north",
+  "c": "Morocco",
+  "sub": "startups",
+  "id": "morocco-welcomes-first-ever-birth-of-endangered-2026-12-24",
+  "src": "Africanews",
+  "url": "http://www.africanews.com/2026/12/24/morocco-zoo-celebrates-first-ever-birth-of-endangered-hyacinth-macaw/",
+  "via": "wire",
+  "ts": 1798140129999
+ }
+]
