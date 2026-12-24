@@ -1,0 +1,69 @@
+[
+ {
+  "tag": "Russia · Ukraine",
+  "title": "Russia and Ukraine launch Christmas truce after deadly strikes",
+  "hook": "A holiday ceasefire has started following heavy attacks, with both nations promising to respect the 48-hour pause.",
+  "body": "A holiday ceasefire between Russia and Ukraine started on Wednesday evening after nearly 24 hours of cross-border strikes. The pause is scheduled to last until the end of December 25, following mediation by the United States. Leaders from both sides pledged to maintain the silence while warning of retaliation for any breaches. This agreement marks the first of three planned holiday truces brokered to halt fighting temporarily. Despite the temporary break, broader diplomatic talks have yet to secure a lasting peace accord.",
+  "take": "The temporary halt offers a brief respite for civilians caught in Europe's most destructive conflict in decades. Observers will monitor whether this short pause can pave the way for subsequent holiday truces or meaningful peace talks.",
+  "stat": "48-hour",
+  "statLabel": "Duration of the Christmas ceasefire agreed by Russia and Ukraine",
+  "label": "What to watch",
+  "art": "dove",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "conflict",
+  "id": "russia-and-ukraine-launch-christmas-truce-after-2026-12-24",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798093504308
+ },
+ {
+  "tag": "Serbia · Government",
+  "title": "Serbia parliament invites former central bank chief to build new cabinet",
+  "hook": "Serbia's newly victorious student movement has tapped former central bank governor Dejan Soskic to serve as prime minister.",
+  "body": "The parliamentary speaker asked Soskic to assemble a government after the Student List won the October election. Soskic, a University of Belgrade economics professor, requires parliamentary backing from the 250-seat assembly, where his group holds 140 seats. The new leadership aims to tackle corruption and restore democratic institutions following years of protests.",
+  "take": "The transition marks a major political shift in Belgrade after more than a decade under previous leadership. The incoming administration faces immediate pressure to manage foreign relations, boost economic stability and investigate a recent deadly factory blast.",
+  "stat": "140",
+  "statLabel": "Seats held by the Student List in parliament",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "politics",
+  "id": "serbia-parliament-invites-former-central-bank-chief-2026-12-24",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798093384308
+ },
+ {
+  "tag": "South Korea · Business",
+  "title": "South Korea court ends high-profile divorce with huge payout",
+  "hook": "The country's top court has dismissed an appeal in a massive legal battle involving the boss of SK Group and his former wife.",
+  "body": "Chey Tae-won, chairman of SK Group, must pay 944bn won to Roh Soh-yeong following a final Supreme Court ruling. The high-profile split centered on shared wealth and corporate ownership after a legal saga that lasted years. Lawyers for the chairman stated he respects the decision and will fulfil his obligations regarding asset division. The case drew wide attention because Roh is the daughter of a former president and the business controls major semiconductor operations.",
+  "take": "The conclusion of this high-stakes legal battle removes a major distraction for one of the nation's most powerful corporate leaders. With the financial terms now settled, leadership can refocus on driving growth in the vital technology sector.",
+  "stat": "$706m",
+  "statLabel": "Total settlement amount ordered for the former wife",
+  "label": "Why this matters",
+  "art": "money",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "economy",
+  "id": "south-korea-court-ends-high-profile-divorce-2026-12-24",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798093444308
+ }
+]
