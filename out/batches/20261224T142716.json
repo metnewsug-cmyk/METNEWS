@@ -1,0 +1,92 @@
+[
+ {
+  "tag": "Ukraine · SpaceX",
+  "title": "SpaceX links Ukraine satellite limits to drone use",
+  "hook": "SpaceX stated that bandwidth restrictions on its satellite network in Ukraine stemmed from unauthorized drone usage.",
+  "body": "The Texas firm explained that terms of service do not allow civilian Starlink or military Starshield setups to power drone combat. Officials in Kyiv disputed this, maintaining that aerial platforms formed part of their agreement and no misuse warnings were given. Speed limits were initially applied in October, hampering local interception efforts against incoming aerial attacks. SpaceX later eased the limits outside regions controlled by Russian forces to block offensive maneuvers.",
+  "take": "The dispute highlights the heavy reliance of modern militaries on commercial satellite networks. Tensions between Washington, tech providers, and Kyiv underscore the fragile balance of private tech in geopolitical conflicts.",
+  "stat": "23 Dec",
+  "statLabel": "Date of SpaceX's detailed statement explaining the satellite speed limits.",
+  "label": "Why this matters",
+  "art": "satellite",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "conflict",
+  "id": "spacex-links-ukraine-satellite-limits-to-drone-2026-12-24",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
+  "via": "wire",
+  "ts": 1798122376259
+ },
+ {
+  "tag": "Bangladesh · Politics",
+  "title": "Sheikh Hasina's planned return divides Bangladesh amid execution threat",
+  "hook": "Former prime minister Sheikh Hasina plans to return to Bangladesh between 25-27 December, facing a death sentence and imminent arrest.",
+  "body": "Sheikh Hasina fled to India in August 2024 following a mass uprising against her government. A special tribunal in Dhaka sentenced her to death in absentia over a deadly crackdown on protesters. While authorities have warned she will be arrested immediately upon arrival, her supporters are demanding her safe return. The proposed homecoming has heightened security concerns and raised fears of widespread civil unrest.",
+  "take": "Hasina's return poses a major security test for the government and risks sparking fresh clashes between her loyal supporters and opponents. The standoff also strains diplomatic ties between Bangladesh and India, which faces extradition pressure.",
+  "stat": "79",
+  "statLabel": "Age of the former prime minister",
+  "label": "What to watch",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "politics",
+  "id": "sheikh-hasina-s-planned-return-divides-bangladesh-2026-12-24",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798122316259
+ },
+ {
+  "tag": "England · Football",
+  "title": "Sutton weighs up festive fixtures with guest drummer",
+  "hook": "Football expert Chris Sutton faces off against Everything Everything drummer Michael Spearman for the holiday Premier League predictions.",
+  "body": "Chris Sutton continues his weekly football predictions alongside various guests. For the festive fixtures, he is joined by musician Michael Spearman, who plays drums for Everything Everything and supports Newcastle United. Spearman draws parallels between playing drums at the back of a stage and minding the net as a goalkeeper. Meanwhile, Sutton discusses defensive struggles at Manchester United and examines upcoming matches for teams across the league.",
+  "take": "Festive football brings heavy fixtures and tight turnarounds for squads across the league. Pundits and fans will watch closely to see which struggling sides can turn their form around over the holiday schedule.",
+  "stat": "380",
+  "statLabel": "Total number of Premier League games Sutton is predicting this season.",
+  "label": "What to watch",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "wr": "europe",
+  "id": "sutton-weighs-up-festive-fixtures-with-guest-2026-12-24",
+  "src": "BBC Sport",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798122256259
+ },
+ {
+  "tag": "DR Congo · Conflict",
+  "title": "Santa's Village brings rare joy to children in conflict-hit Goma",
+  "hook": "An initiative named Santa's Village is offering recreational activities to youngsters in Goma, bringing moments of happiness to a city enduring armed conflict.",
+  "body": "Michel Beganya dressed as Father Christmas to visit children in Goma during an event held on 23 Dec and 24 Dec. The programme featured games, painting, performances and gifts to help youngsters cope with ongoing insecurity. Organisers hope the project will ease stress and build community spirit following the rebel takeover in January 2025. North Kivu province recorded 1.67 million displaced people by April 2026 due to regional fighting.",
+  "take": "This event highlights the psychological toll of protracted conflict on young people in eastern DR Congo. Bringing festive cheer into areas affected by armed rebellion offers a brief respite for families facing severe humanitarian challenges.",
+  "stat": "1.67m",
+  "statLabel": "Internally displaced people in North Kivu province by April 2026",
+  "label": "Why this matters",
+  "art": "candle",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "central",
+  "c": "Democratic Republic of Congo",
+  "sub": "tragedy",
+  "id": "santa-s-village-brings-rare-joy-to-2026-12-24",
+  "src": "Africanews",
+  "url": "http://www.africanews.com/2026/12/24/santas-village-brings-rare-smiles-to-children-in-war-hit-goma/",
+  "via": "wire",
+  "ts": 1798122436259
+ }
+]
