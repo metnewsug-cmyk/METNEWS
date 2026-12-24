@@ -1,0 +1,139 @@
+[
+ {
+  "tag": "Global · Nature",
+  "title": "Ryan Reynolds returns with new wildlife series Animal Oddballs",
+  "hook": "Actor Ryan Reynolds teams up with National Geographic once more for a compact nature docuseries focusing on eccentric wildlife.",
+  "body": "The three-part show named Animal Oddballs follows the success of the previous series Underdogs. Film crews spent over 700 days across five continents utilizing specialized gear like underwater drones and custom macro cameras. Viewers encounter various unusual animals across three themed episodes titled Daringly Different, Terrible Kids, and Scrappy Eaters.",
+  "take": "The show highlights bizarre animal behaviours and lesser-known creatures using cutting-edge filming technology. It blends scientific accuracy with comedy to appeal to families seeking entertainment.",
+  "stat": "3",
+  "statLabel": "Episodes in the new docuseries",
+  "label": "Why this matters",
+  "art": "camera",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "ryan-reynolds-returns-with-new-wildlife-series-2026-12-24",
+  "src": "Ars Technica",
+  "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+  "via": "wire",
+  "ts": 1798143144248
+ },
+ {
+  "tag": "Lebanon · Politics",
+  "title": "Hezbollah halts protests for Christmas as Lebanese PM demands action",
+  "hook": "Hezbollah pauses weeks of anti-government demonstrations for the holiday while the prime minister condemns rioting and burned trees.",
+  "body": "Hezbollah announced a temporary halt to its street protests for December 24 and 25 out of respect for citizens observing the holiday. The pause follows unrest that included the torching of a large Christmas tree in Beirut and coordinated roadblocks. Prime Minister Nawaf Salam condemned the destruction and called for stricter measures and firmer prosecution against rioters. Hezbollah has staged demonstrations since 1 December against a government decision regarding smuggled explosives.",
+  "take": "The temporary halt offers a brief calm in ongoing political friction between the government and Hezbollah. How authorities handle security and prosecutions after the holiday will shape the path of future demonstrations.",
+  "stat": "1 Dec",
+  "statLabel": "Date when Hezbollah began its weeks-long anti-government protests.",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "hezbollah-halts-protests-for-christmas-as-lebanese-2026-12-24",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798143384248
+ },
+ {
+  "tag": "Australia · Weather",
+  "title": "Sunshine for Queensland as tropical low approaches northern coast",
+  "hook": "While southern regions enjoy clear Christmas skies and mild heat, a developing system threatens rain and possible cyclone conditions up north.",
+  "body": "Queensland residents can expect fine weather for the holiday, though meteorologists monitor a weather disturbance tracking through the Gulf of Carpentaria. This system carries a moderate possibility of turning into a cyclone over the weekend before weakening inland next week. Brisbane anticipates a high of 29 degrees Celsius, while coastal areas face elevated tides reaching up to twenty centimetres above normal levels.",
+  "take": "Severe weather systems demand vigilance from coastal communities as holiday celebrations unfold. Monitoring official updates remains crucial for residents in the path of potential storms and coastal flooding.",
+  "stat": "29°C",
+  "statLabel": "Brisbane's forecast high temperature for Christmas Day",
+  "label": "What to watch",
+  "art": "suncloud",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "climate",
+  "id": "sunshine-for-queensland-as-tropical-low-approaches-2026-12-24",
+  "src": "ABC News Australia",
+  "url": "https://www.abc.net.au/news/2026-12-25/christmas-day-sunshine-qld-tropical-low-far-north/107534550",
+  "via": "wire",
+  "ts": 1798143204248
+ },
+ {
+  "tag": "Global · Pet Tech",
+  "title": "Maven Pet device tracks animal vitals and health data via collar sensor",
+  "hook": "A new wearable gadget aims to help owners monitor their dogs and cats by tracking vital signs and activity levels.",
+  "body": "Maven Pet offers a small collar sensor that records physical activity, breathing, and heart rate for animals. The device builds a baseline over seven days and then flags any unusual changes through a companion mobile application. It relies on a WiFi connection to upload stored information to the company servers rather than linking directly to a smartphone. Users pay $168 per year or $25 monthly for a six-month minimum to receive the sensor and software access.",
+  "take": "Wearable health technology continues to expand beyond humans into the pet care market, offering owners deeper insights into animal wellness. While features like AI chatbots still face bugs and limitations, remote tracking provides an extra layer of reassurance for owners of elderly animals.",
+  "stat": "$168",
+  "statLabel": "Annual subscription cost for the health tracker and app service",
+  "label": "What this means next",
+  "art": "phone",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "maven-pet-device-tracks-animal-vitals-and-2026-12-24",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+  "via": "wire",
+  "ts": 1798143084248
+ },
+ {
+  "tag": "West Bank · Christmas",
+  "title": "Bethlehem marks Christmas Eve with traditional scout bands and heavy policing",
+  "hook": "Locals and pilgrims filled Manger Square in the West Bank on Thursday 24 December 2026 to celebrate Christmas Eve.",
+  "body": "Residents and travellers gathered in Bethlehem to mark the holiday in the city associated with the birth of Jesus Christ. Palestinian Christian scout bands played bagpipes and drums as they marched toward the Church of the Nativity to greet the Latin Patriarch. Security was tightened as authorities deployed 600 officers across the area to protect worshippers and manage crowds.",
+  "take": "The celebrations reflected deep-rooted local traditions despite a lower turnout of international visitors. Security measures remained a prominent feature of the holiday proceedings.",
+  "stat": "600",
+  "statLabel": "police officers deployed across Bethlehem",
+  "label": "What to watch",
+  "art": "candle",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "politics",
+  "id": "bethlehem-marks-christmas-eve-with-traditional-scout-2026-12-24",
+  "src": "Africanews",
+  "url": "http://www.africanews.com/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life/",
+  "via": "wire",
+  "ts": 1798143264248
+ },
+ {
+  "tag": "Bolivia · Mining",
+  "title": "Twenty-six miners rescued from flooded gold mine in Bolivia",
+  "hook": "Twenty-six workers have been saved after being trapped inside a flooded gold mine in northern Bolivia since Monday night.",
+  "body": "Emergency crews pulled twenty-six miners from the San Lorenzo de Luriacani mine following severe flooding triggered by heavy rains. One worker died in the incident. Severe downpours linked to a record El Nino weather pattern have caused widespread flooding, resulting in at least seven deaths across the northern La Paz region.",
+  "take": "Extreme weather events continue to threaten industrial operations and communities globally. Climate-linked disruptions highlight the growing dangers faced by workers in remote resource sectors.",
+  "stat": "26",
+  "statLabel": "Miners rescued from the flooded site",
+  "label": "Why this matters",
+  "art": "pump",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "climate",
+  "id": "twenty-six-miners-rescued-from-flooded-gold-2026-12-24",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798143324248
+ }
+]
