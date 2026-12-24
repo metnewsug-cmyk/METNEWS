@@ -1,0 +1,137 @@
+[
+ {
+  "tag": "US · China Trade",
+  "title": "US extends trade truce with China as Beijing stays silent",
+  "hook": "Washington says a trade truce with Beijing has been extended for six months, keeping tariffs low on critical exports.",
+  "body": "American officials stated that the trade truce with Beijing has been prolonged for six months. This pact maintains lower tariffs and relaxes limits on vital exports like rare earth materials. The announcement follows a meeting between the American and Chinese leaders. However, authorities in Beijing have not yet issued confirmation of the extension.",
+  "take": "The extension helps avoid sudden economic disruptions while both nations navigate domestic political pressures and global technology competition. Observers note that while the move provides short-term stability, broader bilateral tensions over advanced technology remain.",
+  "stat": "six months",
+  "statLabel": "Length of the announced trade truce extension between the two economic powers",
+  "label": "Why this matters",
+  "art": "money",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "economy",
+  "id": "us-extends-trade-truce-with-china-as-2026-12-24",
+  "src": "ABC News Australia",
+  "url": "https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346",
+  "via": "wire",
+  "ts": 1798090063654
+ },
+ {
+  "tag": "Yemen · Conflict",
+  "title": "Saudi forces intercept missiles as Yemen conflict intensifies",
+  "hook": "Saudi air defences intercept drones and a ballistic missile while fighting escalates across Yemen.",
+  "body": "Saudi military forces shot down a ballistic missile and multiple drones launched by Houthi fighters. The Iran-backed group stated it targeted three energy sites, including locations in Riyadh and Yanbu. Meanwhile, intense battles and air strikes continued across several Yemeni regions, particularly in Taiz and the capital, Sanaa. The ongoing conflict has caused numerous casualties and worsened the humanitarian situation.",
+  "take": "The escalating clashes threaten regional stability and deepen the humanitarian emergency across the region.",
+  "stat": "13,000",
+  "statLabel": "people killed in Yemen this year according to monitoring groups",
+  "label": "What this means next",
+  "art": "helmet",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "saudi-forces-intercept-missiles-as-yemen-conflict-2026-12-24",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798089883654
+ },
+ {
+  "tag": "Bangladesh · Politics",
+  "title": "Ousted Bangladesh leader plans return from India amid rising tensions",
+  "hook": "Former Prime Minister Sheikh Hasina intends to cross the land border from India back into Bangladesh, facing potential arrest and political unrest.",
+  "body": "Sheikh Hasina fled to India following a mass uprising that removed her from power in August 2024. Now 79 years old, she plans to end her exile and return by December 26, 2026. Her aides stated she will travel without official travel papers, relying on citizenship rights to cross the frontier. The announcement has triggered unrest and violence resulting in at least 26 fatalities. Meanwhile, the current administration insists she will face legal action under an extradition treaty.",
+  "take": "This high-stakes homecoming risks deepening the political crisis in Bangladesh. Authorities intend to arrest her upon arrival, while her supporters prepare massive border demonstrations.",
+  "stat": "26",
+  "statLabel": "people killed in recent violence since the announcement of the homecoming",
+  "label": "What to watch",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "politics",
+  "id": "ousted-bangladesh-leader-plans-return-from-india-2026-12-24",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
+  "via": "wire",
+  "ts": 1798090003654
+ },
+ {
+  "tag": "Finland · Airspace",
+  "title": "Finland downs flying object near border in rare military action",
+  "hook": "Finnish fighter jets shoot down an unidentified aerial object after it crosses the border from the east.",
+  "body": "Military jets tracked the flying object for over 30 minutes before firing at 11:55am on Wednesday above Havukkamaki. Officials say no people were hurt in the incident, which is being probed as a suspected territorial violation. The Air Force commander notes this appears to be the first time Finland has fired on a hostile target inside its borders since World War II. Defence Minister Antti Hakkanen says investigations are continuing.",
+  "take": "The interception highlights rising security tensions along Europe's eastern borders as the conflict in Ukraine continues. Analysts note it tests NATO integration and air defence readiness in the Nordic region.",
+  "stat": "1,340km",
+  "statLabel": "Length of the eastern border shared between Finland and Russia",
+  "label": "Why this matters",
+  "art": "rocket",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "conflict",
+  "id": "finland-downs-flying-object-near-border-in-2026-12-24",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798089823654
+ },
+ {
+  "tag": "Uganda · Agriculture",
+  "title": "Uganda and Egypt Break Ground on New Vaccine Factory",
+  "hook": "Uganda and Egypt have broken ground on a new facility to manufacture foot and mouth disease vaccines locally.",
+  "body": "Uganda and Egypt have launched a new livestock vaccine manufacturing facility to curb import reliance. Egypt previously supplied 10 million vaccine doses during outbreaks between 2023 and 2024. Egyptian partners also donated specialised equipment valued at approximately $700,000 for the new plant. The project aims to boost food security, build technical skills and protect farmers' livelihoods.",
+  "take": "Local vaccine production helps East African nations respond faster to animal disease outbreaks without relying on lengthy foreign procurement.",
+  "stat": "$700,000",
+  "statLabel": "Value of specialised manufacturing equipment donated by Egypt",
+  "label": "Why this matters",
+  "art": "factory",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "east",
+  "c": "Uganda · Egypt",
+  "sub": "business",
+  "id": "uganda-and-egypt-break-ground-on-new-2026-12-24",
+  "src": "Nile Post",
+  "url": "https://nilepost.co.ug/health/396701/uganda-egypt-break-ground-on-local-foot-and-mouth-disease-vaccine-factory",
+  "via": "wire",
+  "ts": 1798089943654
+ },
+ {
+  "tag": "Bolivia · Weather",
+  "title": "Bolivia floods destroy homes as heavy rains lash region",
+  "hook": "Residents in Bolivia search through thick mud and debris after an overflowing river flattens local housing.",
+  "body": "People in the La Joya community of Bolivia are sifting through rubble following a severe river overflow. Heavy downpours driven by a powerful El Nino weather pattern have sparked sudden floods and mudslides across South America. The extreme weather event left numerous properties destroyed and displaced local families.",
+  "take": "Extreme climate events continue to threaten vulnerable communities across South America. Monitoring weather patterns remains vital for disaster preparedness.",
+  "stat": "24 Dec",
+  "statLabel": "Date of publication for the report",
+  "label": "Why this matters",
+  "art": "thermo",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "climate",
+  "id": "bolivia-floods-destroy-homes-as-heavy-rains-2026-12-24",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798089763654
+ }
+]
