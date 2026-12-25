@@ -1,0 +1,71 @@
+[
+ {
+  "tag": "Kinshasa · Floods",
+  "title": "Flooding in Kinshasa leaves dozens dead and thousands displaced",
+  "hook": "Severe downpours have triggered devastating floods and landslides in the capital of Congo, claiming many lives and displacing families.",
+  "body": "Heavy rainfall starting on Monday triggered severe floods across Kinshasa, killing at least 115 people by Thursday. Provincial health officials noted that most fatalities occurred between Wednesday and Thursday. Governor Daniel Bumba pointed to collapsing structures and overflowing waterways as primary drivers. At least 5,600 households suffered damage, while 12 individuals remain missing amid warnings of continued seasonal rains.",
+  "take": "Rapid urban growth and poor drainage continue to expose vulnerable communities near riverbanks to seasonal weather extremes. Authorities have announced national mourning as meteorologists warn that heavy precipitation will persist.",
+  "stat": "115",
+  "statLabel": "People killed during days of severe flooding",
+  "label": "What to watch",
+  "art": "umbrella",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "central",
+  "c": "Congo",
+  "sub": "tragedy",
+  "id": "flooding-in-kinshasa-leaves-dozens-dead-and-2026-12-25",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/congo-deaths-during-days-of-flooding-in-kinshasa/article71854619.ece",
+  "via": "wire",
+  "ts": 1798169123626
+ },
+ {
+  "tag": "Libya · Military",
+  "title": "Libya division fears grow as leadership shifts to Haftar family",
+  "hook": "A family leadership shift in eastern Libya highlights deep hurdles as foreign powers push to unite the fractured nation's armed forces.",
+  "body": "Saddam Haftar was appointed commander-in-chief of the eastern-based Libyan National Army following his father Khalifa Haftar's nomination. The move consolidates power within the Haftar family, raising questions over military loyalty and civilian accountability. Libya has remained split between rival eastern and western administrations since the 2011 uprising that removed Muammar Gaddafi. Washington is currently pressing for a phased military integration agreement involving international partners, but previous unification efforts have repeatedly stalled over command authority.",
+  "take": "The push for military integration aims to reduce confrontation risks, but analysts warn that deals between rival power holders fall short of building a true national army. Without progress on a lasting constitutional framework and credible elections, institutional dysfunction and public service struggles will likely persist.",
+  "stat": "75",
+  "statLabel": "years since Libya's independence",
+  "label": "What to watch",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "libya-division-fears-grow-as-leadership-shifts-2026-12-25",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798169003626
+ },
+ {
+  "tag": "China · Tencent AI",
+  "title": "Tencent reorganises AI unit as competition heats up",
+  "hook": "Tencent has reshuffled its Hunyuan artificial intelligence group to stay competitive against fast-moving rivals.",
+  "body": "Tencent Holdings adjusted its Hunyuan artificial intelligence division to improve its standing in the domestic and global technology race. The changes involved shifting employee roles rather than conducting large job cuts. An insider shared the details on Thursday, following online speculation about potential reductions.",
+  "take": "Technology firms face fierce pressure to advance artificial intelligence models rapidly. Keeping pace with domestic competitors remains a high-stakes challenge for major industry players.",
+  "stat": "40%",
+  "statLabel": "rumoured share of team members reportedly laid off on social media",
+  "label": "Why this matters",
+  "art": "robot",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "tech",
+  "id": "tencent-reorganises-ai-unit-as-competition-heats-2026-12-25",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+  "via": "wire",
+  "ts": 1798169063626
+ }
+]
