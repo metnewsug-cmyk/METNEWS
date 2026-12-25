@@ -1,0 +1,46 @@
+[
+ {
+  "tag": "Finland · Defence",
+  "title": "Finland says it likely intercepted armed Russian cruise missile",
+  "hook": "Finland's air force brought down an armed cruise missile in a remote forest, prompting Helsinki to summon the Russian ambassador for answers.",
+  "body": "The projectile was intercepted on Wednesday after spending about 35 minutes in Finnish airspace. President Alexander Stubb stated the device was highly likely a Russian Kh-101 cruise missile, though investigators found no sign of a deliberate attack. Officials in Helsinki confirmed that no injuries occurred during the operation. The Foreign Ministry summoned the Russian ambassador on Friday to demand a formal explanation from Moscow.",
+  "take": "This event marks a major escalation for the Nordic region, testing NATO's border vigilance and collective security responses as the war in Ukraine continues to reverberate across Europe.",
+  "stat": "35 minutes",
+  "statLabel": "Time the object remained inside Finnish airspace before being intercepted",
+  "label": "Why this matters",
+  "art": "rocket",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "conflict",
+  "id": "finland-says-it-likely-intercepted-armed-russian-2026-12-25",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798219010111
+ },
+ {
+  "tag": "Europe · Far Right",
+  "title": "How Europe's far right turned Christmas into a political badge",
+  "hook": "From carol concerts in London to nativity scenes in Spain, far-right groups across Europe claim they are protecting Christmas from outsiders.",
+  "body": "Far-right figures across Europe are increasingly using Christian symbols as political tools to push anti-immigration messages. Activist Tommy Robinson held carol events in central London, claiming festive traditions face erosion, despite pushback from church leaders. In Germany, the Alternative for Germany party debated the issue in the Bundestag, citing immigration and security concerns. Meanwhile, Spain's Vox party erected its own nativity display outside Barcelona's City Hall after local authorities placed the official one indoors. Analysts note that these campaigns rely on cultural identity and hostility toward Islam rather than strict religious devotion.",
+  "take": "Far-right groups are weaponising religious symbols to foster division and target minorities, while mainstream religious leaders increasingly distance themselves from these political agendas.",
+  "stat": "1,000",
+  "statLabel": "People who attended an outdoor carol concert held in central London in December 2025",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "politics",
+  "id": "how-europe-s-far-right-turned-christmas-2026-12-25",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798218950111
+ }
+]
