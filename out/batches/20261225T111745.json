@@ -1,0 +1,47 @@
+[
+ {
+  "tag": "South Korea · Cyber",
+  "title": "South Korea suspects AI breach exposed travel data for 860,000",
+  "hook": "A suspected artificial intelligence cyberattack hit South Korea's customs agency, potentially leaking personal records for hundreds of thousands of people.",
+  "body": "South Korea's customs agency announced on Friday that an online declaration system suffered a security breach. The incident potentially exposed names, dates of birth and partial passport numbers for an estimated 860,000 individuals. Authorities detected abnormal network access on Tuesday and immediately applied emergency security measures to block the activity. Officials are currently investigating the method and exact scale of the incident amid recent digital attacks targeting state bodies and financial firms.",
+  "take": "This incident highlights growing cybersecurity vulnerabilities as automated attacks increasingly target national infrastructure and government portals. As digital systems expand globally, safeguarding citizen data remains a critical challenge for state agencies everywhere.",
+  "stat": "860,000",
+  "statLabel": "Travellers whose personal data was potentially exposed in the breach",
+  "label": "Why this matters",
+  "art": "laptop",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "tech",
+  "id": "south-korea-suspects-ai-breach-exposed-travel-2026-12-25",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+  "via": "wire",
+  "ts": 1798197405282
+ },
+ {
+  "tag": "US · AI Chips",
+  "title": "US set to sign strict new controls on advanced tech exports",
+  "hook": "President Donald Trump plans to approve a sweeping export control overhaul targeting artificial intelligence hardware.",
+  "body": "The United States Congress passed the Export Controls Modernisation Act unanimously. The legislation requires advanced chips to feature tracking mechanisms and regular location checks. Penalties for violations increase significantly, and prosecution timelines double. Equipment makers globally must comply with the new rules, which aim to restrict advanced technology transfers to China.",
+  "take": "The legislation marks a major shift in global trade rules for advanced technology. While aimed at securing high-tech supply chains, it risks straining diplomatic ties with key allies in Europe and Asia and has drawn strong warnings of retaliation from Beijing.",
+  "stat": "$1.2m",
+  "statLabel": "New maximum penalty for export control violations under the bill",
+  "label": "Why this matters",
+  "art": "chip",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "us-set-to-sign-strict-new-controls-2026-12-25",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798197465282
+ }
+]
