@@ -1,0 +1,70 @@
+[
+ {
+  "tag": "New Zealand · Wildfire",
+  "title": "New Zealand wildfire destroys 16 homes and forces evacuations",
+  "hook": "A severe wildfire on New Zealand's South Island burns thousands of hectares, destroying homes and forcing hundreds to flee on Christmas Day.",
+  "body": "A fast-moving wildfire in West Melton burned over 2,900 hectares of land. At least 16 homes were destroyed and more than 600 people fled their properties on Christmas Day. Nearly 100 firefighters and several helicopters deployed to battle the flames, which prompted states of emergency in Christchurch and Selwyn. Authorities stated that containment lines were 70 percent secure, though officials warned that shifting winds could threaten more buildings.",
+  "take": "Extreme weather events continue to threaten communities and property globally, demanding robust emergency response systems. Understanding how local authorities manage sudden climate crises offers lessons for disaster preparedness worldwide.",
+  "stat": "16",
+  "statLabel": "homes destroyed by the blaze",
+  "label": "Why this matters",
+  "art": "flame",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "climate",
+  "id": "new-zealand-wildfire-destroys-16-homes-and-2026-12-26",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798262318095
+ },
+ {
+  "tag": "Israel · Politics",
+  "title": "Eisenkot plans regular briefings for opposition leader Netanyahu",
+  "hook": "Israeli Prime Minister Gadi Eisenkot aims to restart routine updates for his predecessor, Benjamin Netanyahu, amid ongoing political tensions.",
+  "body": "Israeli Prime Minister Gadi Eisenkot stated he will bring back regular briefings for opposition leader Benjamin Netanyahu. Israeli law mandates monthly updates, a schedule that lapsed when Netanyahu was in office. Eisenkot assumed power on 10 December after securing 58 votes in the Knesset. Meanwhile, Netanyahu has urged his supporters to maintain protests against the administration until it falls. Demonstrations have sparked clashes, leading to arrests and injuries among police officers.",
+  "take": "The revival of security briefings highlights an effort to adhere to statutory requirements despite deep political polarization. As right-wing demonstrations continue, the stability of the minority administration remains a central focus in regional politics.",
+  "stat": "58",
+  "statLabel": "Votes in the Knesset approving Eisenkot's government",
+  "label": "What this means next",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "politics",
+  "id": "eisenkot-plans-regular-briefings-for-opposition-leader-2026-12-26",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798262258095
+ },
+ {
+  "tag": "Europe · Tech",
+  "title": "Europe records dozens of new tech unicorns through 2026",
+  "hook": "A fresh report shows that European tech firms hit high-value status at a steady pace through the year, adding 57 new unicorns.",
+  "body": "The annual technology sector review highlights a steady climb in startup valuations across the region. Slush leadership noted that a fresh billion-dollar enterprise emerged nearly every single week of the period. The cohort spans multiple sectors including cybersecurity, artificial intelligence, robotics and defense technology. Several firms also established headquarters abroad while keeping strong operational ties to their European roots.",
+  "take": "The steady rise of billion-dollar startups highlights how venture capital and innovation continue to expand across European markets despite global economic shifts. While this growth centers on northern and western hubs, it demonstrates robust investor appetite for emerging tech sectors like AI and robotics.",
+  "stat": "57",
+  "statLabel": "New European tech unicorns counted in 2026",
+  "label": "Why this matters",
+  "art": "chart",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "economy",
+  "id": "europe-records-dozens-of-new-tech-unicorns-2026-12-26",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+  "via": "wire",
+  "ts": 1798262198095
+ }
+]
