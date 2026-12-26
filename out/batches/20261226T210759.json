@@ -1,0 +1,47 @@
+[
+ {
+  "tag": "Mexico · Drugs",
+  "title": "Mexican navy intercepts 1.2 tonnes of cocaine in Pacific",
+  "hook": "Authorities in Mexico intercepted a massive illicit drug shipment at sea on Christmas Day amid rising pressure from Washington.",
+  "body": "Mexico's federal security cabinet reported that naval teams captured nearly 40 packages of a substance resembling cocaine during Christmas patrols. The interdiction took place roughly 340 nautical miles southwest of Puerto Chiapas. Officials estimate the intercepted narcotics carry a value of nearly $16m. The operation unfolds as the US administration urges a militarised strategy against regional drug cartels.",
+  "take": "The high-seas raid highlights Mexico's ongoing efforts to demonstrate security resolve under pressure from northern neighbours. Critics warn that aggressive military tactics often escalate internal conflict without stopping the broader narcotics trade.",
+  "stat": "1.2",
+  "statLabel": "Tonnes of suspected cocaine seized by naval forces in the Pacific Ocean",
+  "label": "Why this matters",
+  "art": "ship",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "mexican-navy-intercepts-1-2-tonnes-of-2026-12-26",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798319279567
+ },
+ {
+  "tag": "Paraguay · Flooding",
+  "title": "Paraguay urges town evacuation as El Nino waters rise",
+  "hook": "Authorities in Paraguay have launched a voluntary evacuation for the entire town of Alberdi as rising river levels threaten to cut off access.",
+  "body": "The presidential office announced the preventive move as storms linked to the El Nino weather phenomenon cause the Paraguay River to rise. Officials are working alongside the armed forces and police to help residents leave before the single access road floods. The town of Alberdi sits about 150 kilometres south of Asuncion and is home to 7,500 people. Military officials stated they are operating within a 48-hour window to complete the evacuation safely.",
+  "take": "The UN warns that this exceptional El Nino weather cycle will peak in January before staying strong. The climate phenomenon has already forced the displacement of 50,000 residents nationwide following heavy downpours and severe flooding.",
+  "stat": "7,500",
+  "statLabel": "Residents facing evacuation in the town of Alberdi",
+  "label": "What to watch",
+  "art": "thermo",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "climate",
+  "id": "paraguay-urges-town-evacuation-as-el-nino-2026-12-26",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798319219567
+ }
+]
