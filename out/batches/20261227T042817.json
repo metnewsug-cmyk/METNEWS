@@ -1,0 +1,115 @@
+[
+ {
+  "tag": "Israel · Protests",
+  "title": "Israel PM warns against incitement as protests turn violent",
+  "hook": "Thousands of demonstrators took to the streets in Israel as rallies against the leadership escalated into clashes.",
+  "body": "Large crowds gathered in Israel for anti-government demonstrations on Saturday night. Protesters lit fires and threw bottles during the unrest, prompting a strong warning from the new prime minister, Gadi Eisenkot. Authorities deployed 2,000 police officers to secure the main protest in Tel Aviv. Police confirmed the arrests of at least two suspects accused of plotting murder and threatening elected officials.",
+  "take": "The escalation highlights deep political tensions in the country. Observers will watch how authorities manage ongoing dissent and security risks.",
+  "stat": "2,000",
+  "statLabel": "Police officers deployed for the main protest in Tel Aviv",
+  "label": "What this means next",
+  "art": "capitol",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "israel-pm-warns-against-incitement-as-protests-2026-12-27",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
+  "via": "wire",
+  "ts": 1798345637304
+ },
+ {
+  "tag": "US · Berkshire Hathaway",
+  "title": "Buffett's Estate Assumes Voting Control at Berkshire Hathaway",
+  "hook": "The estate of Warren E. Buffett holds nearly 30% of the voting power at Berkshire Hathaway following SEC filings.",
+  "body": "SEC filings disclose the estate holds 182,140 Class A shares and 1,162 Class B shares. The three children of Warren Buffett were appointed by a probate court to jointly administer the estate. These shares carry 29.6% of the aggregate voting power and are valued at $160.6 billion. Buffett previously stated he wants all of his Berkshire shares donated by the end of 2034.",
+  "take": "The transition puts the family in charge of voting power for now, but the massive cash pile and upcoming share distribution leave open questions about future activist pressure.",
+  "stat": "29.6%",
+  "statLabel": "of aggregate voting power controlled by the estate",
+  "label": "What to watch",
+  "art": "money",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "economy",
+  "id": "buffett-s-estate-assumes-voting-control-at-2026-12-27",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+  "via": "wire",
+  "ts": 1798345517304
+ },
+ {
+  "tag": "Nigeria · Tragedy",
+  "title": "Deadly stampede at Bauchi holiday gift event claims 21 lives",
+  "hook": "A tragic crush at a state government compound in northern Nigeria leaves dozens dead as thousands gather for holiday assistance.",
+  "body": "At least 21 people died and others sustained injuries during a chaotic surge at the Bauchi state government house on Saturday. Crowds had assembled at the venue to receive food supplies and holiday presents. Police commissioner Sani-Omolori Aliyu noted that individuals fell as the mass pushed forward, resulting in people being trampled. Authorities have launched a formal inquiry to determine the exact circumstances of the disaster. This tragedy follows similar deadly crushes in Calabar just a day prior.",
+  "take": "This disaster highlights the severe economic pressures facing many citizens amid surging food costs. Experts warn that public relief efforts require strict crowd control to prevent further loss of life.",
+  "stat": "21",
+  "statLabel": "People killed in the Bauchi state government house crowd crush",
+  "label": "Why this matters",
+  "art": "candle",
+  "aud": [
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "west",
+  "c": "Nigeria",
+  "sub": "tragedy",
+  "id": "deadly-stampede-at-bauchi-holiday-gift-event-2026-12-27",
+  "src": "Nile Post",
+  "url": "https://nilepost.co.ug/news/396998/crowd-crush-kills-21-people-waiting-for-food-and-christmas-gifts-in-nigeria",
+  "via": "wire",
+  "ts": 1798345697304
+ },
+ {
+  "tag": "Sudan · Conflict",
+  "title": "Sudan border skirmishes spark fears of a wider regional war",
+  "hook": "Recent fighting along the border between Sudan and Ethiopia raises concerns that the ongoing civil conflict could draw in neighbouring nations and regional powers.",
+  "body": "Forces from the Sudanese army and the Rapid Support Forces engaged in combat near the al-Qallabat frontier inside Gadarif state. The exchange of fire on December 25 follows accusations that paramilitary units launched operations from across the international boundary. Addis Ababa rejected these claims and urged an immediate halt to hostilities. Prime Minister Abiy Ahmed stated that his administration forbids the use of national territory for cross-border attacks.",
+  "take": "The expanding hostilities threaten to entangle external actors including Egypt, Eritrea and the UAE, alongside internal Ethiopian factions. For East Africa, any escalation risks destabilising fragile alliances and increasing pressure across neighbouring territories.",
+  "stat": "25 Dec",
+  "statLabel": "Date of the border skirmish near al-Qallabat in Gadarif state",
+  "label": "What to watch",
+  "art": "helmet",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "sudan-border-skirmishes-spark-fears-of-a-2026-12-27",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798345577304
+ },
+ {
+  "tag": "Pacific · Mining",
+  "title": "Firm Claims New U.S. Law Clears Path for Deep-Sea Mining",
+  "hook": "A mining firm argues that new infrastructure legislation will protect its deep-sea excavation plans, but legal experts remain unconvinced.",
+  "body": "The Metals Company received certification from the Trump administration for plans to mine a 65,000-square-kilometer area in the Pacific. The firm claims that recently passed infrastructure legislation will make future permits harder to reverse. However, legal experts question whether the new law provides such protection. The proposed project still faces environmental reviews and international opposition before any mining can begin.",
+  "take": "The attempt to bypass international bodies sets up a clash over deep-sea resources. How courts interpret the new permitting law will shape future commercial access to international waters and marine conservation efforts.",
+  "stat": "65,000",
+  "statLabel": "Square kilometers of the Pacific Ocean targeted for deep-sea mining",
+  "label": "What this means next",
+  "art": "ship",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "climate",
+  "id": "firm-claims-new-u-s-law-clears-2026-12-27",
+  "src": "The Verge",
+  "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+  "via": "wire",
+  "ts": 1798345457304
+ }
+]
