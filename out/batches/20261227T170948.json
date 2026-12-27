@@ -1,0 +1,69 @@
+[
+ {
+  "tag": "Israel · Protests",
+  "title": "Dozens hurt and 100 arrested in Tel Aviv anti-government riots",
+  "hook": "Clashes between demonstrators and security forces in Tel Aviv led to dozens of injuries and multiple arrests following a rally against the administration.",
+  "body": "Israeli authorities reported 100 arrests following unrest in Tel Aviv after a demonstration directed at the administration of Prime Minister Gadi Eisenkot. The Saturday protest resulted in 31 police officers sustaining injuries, while emergency services treated numerous individuals at the scene and in hospitals. Law enforcement deployed nearly 2,000 personnel, using water cannon and stun grenades to clear protesters who blocked a major highway for seven hours. Prime Minister Eisenkot condemned the violence during a cabinet meeting, while former premier Benjamin Netanyahu continued his criticism of the current administration.",
+  "take": "The ongoing demonstrations highlight deep political fractures over the current administration's coalition and its reliance on Arab-Israeli parties. Authorities face the challenge of balancing the right to peaceful assembly with maintaining public order as political tensions persist.",
+  "stat": "100",
+  "statLabel": "People arrested by police following the Tel Aviv demonstration and subsequent riots",
+  "label": "What this means next",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "politics",
+  "id": "dozens-hurt-and-100-arrested-in-tel-2026-12-27",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
+  "via": "wire",
+  "ts": 1798391328854
+ },
+ {
+  "tag": "South Africa · Cricket",
+  "title": "Gus Atkinson steers England through second Test in Centurion",
+  "hook": "An impressive innings from Gus Atkinson in Centurion helps England stay in contention against South Africa in the second Test.",
+  "body": "Gus Atkinson scored a notable 75 against South Africa in Centurion, lifting England to 267 all out after they had slipped to 128-6. The performance highlights his growing value as an all-rounder in the Test team. Commentator Jonathan Agnew praised his calm temperament under pressure with both bat and ball. Atkinson previously claimed 12 wickets on his Test debut at Lord's.",
+  "take": "Atkinson's steady development gives England's selectors solid options as they plan for future series and manage their pace bowling attack.",
+  "stat": "75",
+  "statLabel": "Runs scored by Gus Atkinson against South Africa in Centurion",
+  "label": "Why this matters",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "reg": "south",
+  "c": "South Africa",
+  "id": "gus-atkinson-steers-england-through-second-test-2026-12-27",
+  "src": "BBC Sport",
+  "url": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798391388854
+ },
+ {
+  "tag": "Middle East · Conflict",
+  "title": "Lebanon condemns Israeli strikes as regional tensions escalate",
+  "hook": "Lebanese authorities have hit out at a wave of Israeli air attacks, describing the military escalation as an unacceptable breach of sovereignty.",
+  "body": "Israeli jets launched multiple air strikes across eastern Lebanon, targeting locations the military identifies as Hezbollah infrastructure. The bombardments follow the killing of a senior Hezbollah commander south of Beirut under Israel's new leadership. Meanwhile, military operations in Gaza and southern Syria have also caused casualties and damaged local infrastructure. Israeli Prime Minister Gadi Eisenkot warned that military action will continue to neutralise security threats. Lebanese President Joseph Aoun condemned the strikes as a flagrant violation of international agreements.",
+  "take": "The expanding military actions across multiple fronts highlight the fragility of regional stability. As leaders signal further operations, diplomatic efforts face mounting pressure to prevent a wider conflict.",
+  "stat": "15,000",
+  "statLabel": "People left without drinking water after a Syrian facility was damaged.",
+  "label": "Why this matters",
+  "art": "helmet",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "lebanon-condemns-israeli-strikes-as-regional-tensions-2026-12-27",
+  "src": "ABC News Australia",
+  "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456",
+  "via": "wire",
+  "ts": 1798391268854
+ }
+]
