@@ -1,0 +1,140 @@
+[
+ {
+  "tag": "Cameroon · Tragedy",
+  "title": "Concert Crush in Yaoundé Leaves 21 Dead",
+  "hook": "A deadly crowd crush in Cameroon's capital has claimed the lives of 21 people ahead of a performance by French rapper Tiakola.",
+  "body": "The fatal incident took place on Saturday evening at the Ngoa-Ekelle Military Stadium in Yaoundé. Thousands of supporters had gathered for a tour stop by the artist before the tragedy unfolded. Officials reported that 31 people sustained injuries but are recovering after receiving hospital treatment. In response to the disaster, the musician's production team announced the cancellation of all remaining tour dates across Africa. Cameroon previously suffered another fatal stadium crush in 2022 during an African Cup of Nations football match.",
+  "take": "This disaster highlights ongoing crowd management challenges at large public venues across the region. Organisers and officials face increased scrutiny over security protocols for major entertainment events.",
+  "stat": "21",
+  "statLabel": "people died in the stampede",
+  "label": "What this means next",
+  "art": "candle",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "central",
+  "c": "Cameroon",
+  "sub": "tragedy",
+  "id": "concert-crush-in-yaounde-leaves-21-dead-2026-12-27",
+  "src": "ABC News Australia",
+  "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
+  "via": "wire",
+  "ts": 1798405777069
+ },
+ {
+  "tag": "USA · Somalia",
+  "title": "Trump plans executive order to halt cash transfers to Somalia",
+  "hook": "U.S. President Donald Trump announced plans to sign an executive order stopping money transfers from America to Somalia.",
+  "body": "Mr. Trump stated on social media that funds sent by Somali immigrants frequently benefit criminal and extremist networks. Rights organisations have accused the administration of unfairly targeting immigrant populations by using isolated cases. The president previously pointed to a 2020 fraud scandal involving a Minnesota child nutrition programme where several defendants were Somali Americans. Immigrant advocates have criticized the approach, noting past presidential pardons for convicted fraudsters.",
+  "take": "The proposed executive order highlights ongoing tensions over immigration policy and financial flows between the United States and East Africa. Observers will monitor how the implementation affects families who rely on funds sent from abroad.",
+  "stat": "2020",
+  "statLabel": "Year of the Minnesota nutrition programme fraud scandal",
+  "label": "What to watch",
+  "art": "money",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "trump-plans-executive-order-to-halt-cash-2026-12-27",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
+  "via": "wire",
+  "ts": 1798405717069
+ },
+ {
+  "tag": "US · Legal News",
+  "title": "Theranos founder Elizabeth Holmes switches legal teams",
+  "hook": "The disgraced founder of blood-testing start-up Theranos has brought on a new set of lawyers as she tries to overturn her conviction.",
+  "body": "Her longtime law firm stepped down from representing the convicted entrepreneur this week. A new legal team from Kasowitz will handle the post-conviction stage of her case. Holmes is currently serving an 11-year prison sentence after being found guilty of defrauding investors in 2022. Her new counsel argues that the government withheld vital evidence after authorities found data in a cloud storage account in January.",
+  "take": "This leadership change in her legal defence marks another chapter in the long-running Theranos saga. Observers will watch closely to see if the newly discovered data helps her bid to toss out the conviction.",
+  "stat": "11",
+  "statLabel": "Years in prison given to Holmes after her 2022 conviction",
+  "label": "What to watch",
+  "art": "gavel",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "theranos-founder-elizabeth-holmes-switches-legal-teams-2026-12-27",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+  "via": "wire",
+  "ts": 1798405537069
+ },
+ {
+  "tag": "Bangladesh · Security",
+  "title": "Bangladesh police officer shot dead ahead of political return",
+  "hook": "A police sub-inspector died in southwestern Bangladesh after attackers opened fire and threw crude bombs.",
+  "body": "Sub-Inspector Babla Das died and multiple people sustained injuries when unidentified attackers targeted police in Jashore on Sunday. The violence happened ahead of the planned return of ousted leader Sheikh Hasina through the nearby Benapole border. In a separate incident in Chattogram, another officer suffered a gunshot wound to the leg during an attack. Hasina left for India in August 2024 following student-led demonstrations that concluded her 15-year tenure.",
+  "take": "The violence highlights escalating security tensions and political instability in Bangladesh as factions clash over the former leader's anticipated arrival. Observers are closely watching how authorities will manage the security situation at the border.",
+  "stat": "79",
+  "statLabel": "Age of ousted leader Sheikh Hasina",
+  "label": "Why this matters",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "conflict",
+  "id": "bangladesh-police-officer-shot-dead-ahead-of-2026-12-27",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/police-officer-shot-dead-in-bangladesh-ahead-of-hasinas-planned-return/article71862933.ece",
+  "via": "wire",
+  "ts": 1798405657069
+ },
+ {
+  "tag": "Global · AI Security",
+  "title": "Google adds Gemini guardrails to protect online encryption",
+  "hook": "Google is updating its Gemini AI models to prevent them from undermining online cryptography and cybersecurity systems.",
+  "body": "Google announced new safety measures following discussions with cybersecurity defenders and the United States government. The firm is updating its AI policy to expressly forbid using its models to compromise widely used cryptography. Tech companies are responding to growing concerns and recent research about digital infrastructure vulnerabilities. Google stated that upcoming updates to models like Carbon and Neon will block attempts to weaken security foundations. The company insists the restrictions will only affect specific requests and will not disrupt defensive security work.",
+  "take": "Tech giants face a delicate balance between safety restrictions and open research access for developers. While tighter controls aim to protect internet infrastructure, overly strict limits often spark debate within the developer community.",
+  "stat": "Carbon",
+  "statLabel": "One of the Gemini models being updated by Google with new cryptographic guardrails",
+  "label": "What this means next",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "google-adds-gemini-guardrails-to-protect-online-2026-12-27",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "via": "wire",
+  "ts": 1798405477069
+ },
+ {
+  "tag": "Himalayas · Weather",
+  "title": "Record Himalayan snow and rain spark avalanche and landslide alerts",
+  "hook": "Unprecedented snow and rain in the western Himalayas have triggered deadly avalanches and landslides, halting travel across the region.",
+  "body": "Successive low-pressure systems and a strong El Nino have driven record winter precipitation across the western Himalayas, causing at least 12 deaths within 48 hours. Some areas in Indian-administered Kashmir received up to nine feet of snow, while three weather stations registered record rainfall. Cross-border regions in Pakistan have also suffered infrastructure damage and injuries from falling debris and snow.",
+  "take": "This extreme weather marks a sharp shift from recent dry winters, driven by unusual atmospheric patterns. Experts are monitoring whether these intensified systems will continue to disrupt travel and endanger communities across the mountain range.",
+  "stat": "12",
+  "statLabel": "Deaths reported from avalanches and landslides in the past 48 hours",
+  "label": "What to watch",
+  "art": "mountain",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "climate",
+  "id": "record-himalayan-snow-and-rain-spark-avalanche-2026-12-27",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798405597069
+ }
+]
