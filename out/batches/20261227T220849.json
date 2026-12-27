@@ -1,0 +1,141 @@
+[
+ {
+  "tag": "Serbia · Politics",
+  "title": "Students claim presidential poll victory for Radomir Saicic in Serbia",
+  "hook": "Serbia's student movement has declared chemistry professor Radomir Saicic winner of the presidential election.",
+  "body": "Student representatives announced on Sunday that Radomir Saicic secured 86.6 per cent of the votes in the presidential race. The 65-year-old Belgrade university professor ran in an election held two months after protests toppled former leader Aleksandar Vucic. Official results remain pending as students celebrate the outcome following 14 years of rule by the previous party.",
+  "take": "This election marks a major political shift as the student movement assumes state control after unseating long-ruling figures. Observers will watch how the new leadership manages governance following the transition.",
+  "stat": "86.6%",
+  "statLabel": "Vote share claimed by the student movement for Radomir Saicic",
+  "label": "What this means next",
+  "art": "ballot",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "politics",
+  "id": "students-claim-presidential-poll-victory-for-radomir-2026-12-27",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
+  "via": "wire",
+  "ts": 1798409269858
+ },
+ {
+  "tag": "Cameroon · Tragedy",
+  "title": "At least 21 dead in stampede at Cameroon rap concert",
+  "hook": "A tragic crush at a Yaounde concert featuring French-Congolese rapper Tiakola leaves dozens dead and injured.",
+  "body": "At least 21 people lost their lives during a stampede at a military stadium in Yaounde on Saturday. Thousands of supporters gathered to watch rapper Tiakola perform as part of his African tour. Eyewitnesses reported that attendees crammed through narrow entry gates before the situation turned deadly. Government officials confirmed that 31 individuals sustained injuries during the incident.",
+  "take": "Crowd safety at large entertainment events remains a major concern across the continent. Organisers and venue managers face mounting pressure to improve entry controls and security protocols.",
+  "stat": "21",
+  "statLabel": "people died in the stadium crush",
+  "label": "Why this matters",
+  "art": "mic",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "central",
+  "c": "Cameroon",
+  "sub": "tragedy",
+  "id": "at-least-21-dead-in-stampede-at-2026-12-27",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/several-dead-in-crowd-crush-at-rapper-concert-in-cameroon/article71863133.ece",
+  "via": "wire",
+  "ts": 1798409209858
+ },
+ {
+  "tag": "Space · ISS",
+  "title": "Astronauts tackle space station cooling fault",
+  "hook": "Two astronauts completed another spacewalk to fix a broken cooling system on the International Space Station, but a third trip is needed.",
+  "body": "Two crew members ventured outside the orbiting laboratory on Sunday for their second excursion following a pump failure on 21 December. The breakdown on one of the station's main cooling networks triggered urgent fixes lasting over 12 hours. Space agency officials confirmed that a final installation walk will happen no sooner than Tuesday.",
+  "take": "Maintaining aging infrastructure in orbit remains a complex challenge for space agencies. Ensuring the safety of life support systems is vital as crews conduct long-term research missions.",
+  "stat": "12 hours",
+  "statLabel": "Total time spent on spacewalks for repairs so far",
+  "label": "What to watch",
+  "art": "rocket",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "astronauts-tackle-space-station-cooling-fault-2026-12-27",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3379473/iss-astronauts-partially-repair-cooling-system-during-second-spacewalk",
+  "via": "wire",
+  "ts": 1798409149858
+ },
+ {
+  "tag": "US & China · Tech",
+  "title": "Trump refuses to sign China chip bill but lets it become law",
+  "hook": "US President Donald Trump stated he will decline to sign China-focused chip legislation, allowing it to proceed without his signature.",
+  "body": "Donald Trump announced on Sunday that he would not endorse the Export Controls Modernisation Act of 2026. In a social media post, he argued that the measure is unnecessary and could harm US-China ties. He claimed the text would damage American farmers more than previous legislation and stated existing authorities already protect advanced microchips.",
+  "take": "This move allows tech export controls to proceed while highlighting divisions over trade policy and agricultural impacts. Observers will monitor how Beijing reacts to the implementation of the new legislative framework.",
+  "stat": "2026",
+  "statLabel": "Year referenced in the Export Controls Modernisation Act",
+  "label": "What this means next",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "tech",
+  "id": "trump-refuses-to-sign-china-chip-bill-2026-12-27",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+  "via": "wire",
+  "ts": 1798409089858
+ },
+ {
+  "tag": "Global · Tech Apps",
+  "title": "Ten apps to help users break the habit of endless scrolling",
+  "hook": "Researchers warn that excessive social media browsing can drain your energy, but several mobile tools offer productive alternatives.",
+  "body": "Constant social media consumption can harm mental well-being and cause brain fatigue. A survey indicates that 64% of Americans engage in this excessive browsing habit. To help users replace mindless screen time, developers have created various mobile platforms focused on microlearning, reading, self-care pets, and creativity. Options range from interactive trivia tools to digital public library connections.",
+  "take": "Finding ways to reduce mindless digital habits can improve daily focus and mental wellness. Users looking to reclaim their spare time now have multiple alternatives to choose from.",
+  "stat": "64%",
+  "statLabel": "of Americans say they doomscroll",
+  "label": "Why this matters",
+  "art": "phone",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "life",
+  "wr": "global",
+  "id": "ten-apps-to-help-users-break-the-2026-12-27",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+  "via": "wire",
+  "ts": 1798409029858
+ },
+ {
+  "tag": "Cameroon · Tragedy",
+  "title": "Fatal stadium crush in Cameroon claims over twenty lives",
+  "hook": "A deadly crowd surge at a Yaoundé stadium ahead of a music performance leaves many dead and injured.",
+  "body": "At least 21 people died during a crowd crush outside a stadium in Yaoundé on Saturday. The incident took place at the Ngoa-Ekelle military stadium where French rapper Tiakola was scheduled to perform. Another 31 individuals sustained injuries and received medical treatment following the surge. Officials stated that crowds bypassed instructions to queue at the entrance gates around 19:00. The artist's record label subsequently cancelled the remaining dates of the continent-wide tour.",
+  "take": "Large-scale public events require robust crowd management systems to prevent surges at entry points. Organisers across the continent will face renewed scrutiny regarding venue safety protocols following this incident.",
+  "stat": "21",
+  "statLabel": "People who died in the crowd crush outside the stadium",
+  "label": "Why this matters",
+  "art": "stadium",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "central",
+  "c": "Cameroon",
+  "sub": "tragedy",
+  "id": "fatal-stadium-crush-in-cameroon-claims-over-2026-12-27",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798409329858
+ }
+]
