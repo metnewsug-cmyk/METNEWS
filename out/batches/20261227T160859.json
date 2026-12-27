@@ -1,0 +1,137 @@
+[
+ {
+  "tag": "South Africa · Cricket",
+  "title": "Atkinson revives England in thrilling second Test against South Africa",
+  "hook": "Gus Atkinson hit an aggressive 75 to secure a narrow first-innings lead for England on a gripping day two in Centurion.",
+  "body": "South Africa posted 247 in their first innings before restricting England to 128-6. Atkinson launched a spirited fightback with 75 runs from 85 balls, pushing the tourists to 267 and a 20-run lead. Jofra Archer then struck with his opening delivery to remove Aiden Markram. Captain Temba Bavuma and David Bedingham steadied the hosts, reaching 83-2 by stumps with a lead of 63 runs.",
+  "take": "The second Test hangs in the balance as South Africa fight to defend their proud home record. Morning conditions will dictate whether England can mount a successful chase or if the hosts will bat them out of the match.",
+  "stat": "63",
+  "statLabel": "South Africa's lead in runs at the end of the second day",
+  "label": "What to watch",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "reg": "south",
+  "c": "South Africa",
+  "id": "atkinson-revives-england-in-thrilling-second-test-2026-12-27",
+  "src": "BBC Sport",
+  "url": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798387679911
+ },
+ {
+  "tag": "Cameroon · Tragedy",
+  "title": "Crowd crush leaves 21 dead at Cameroon stadium",
+  "hook": "A deadly stampede outside a concert venue in Yaounde leaves dozens dead and injured before a scheduled performance.",
+  "body": "At least 21 people lost their lives during a crowd surge as attendees pushed into a military venue in the capital on Saturday. Another 31 individuals sustained injuries and received medical treatment following the incident. The prime minister's office confirmed that the victims were mostly young citizens. French artist Tiakola was scheduled to hold a concert at the location before the disaster occurred.",
+  "take": "This deadly incident highlights serious crowd control and safety concerns at large entertainment events in the region. Authorities will face mounting pressure to ensure better security measures at public gatherings.",
+  "stat": "21",
+  "statLabel": "People killed in the stadium crowd crush",
+  "label": "Why this matters",
+  "art": "stadium",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "central",
+  "c": "Cameroon",
+  "sub": "tragedy",
+  "id": "crowd-crush-leaves-21-dead-at-cameroon-2026-12-27",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
+  "via": "wire",
+  "ts": 1798387739911
+ },
+ {
+  "tag": "TechCrunch · Startups",
+  "title": "Top consumer and edtech startups showcased at Startup Battlefield",
+  "hook": "TechCrunch highlights twenty-one innovative consumer, edtech, and social impact startups from its annual pitch competition.",
+  "body": "The annual pitch contest draws thousands of applicants before narrowing them down to the top two hundred contenders. Selected companies span diverse categories such as artificial intelligence, education technology, and consumer goods. Among the featured enterprises is Nigeria-based Efiwe, which teaches coding through offline mobile challenges. Other showcased ventures range from AI skin care assessment tools to automated pet feeders.",
+  "take": "These emerging companies show how early-stage innovators apply artificial intelligence and specialized software to niche consumer and educational challenges globally.",
+  "stat": "$100,000",
+  "statLabel": "Cash prize awarded to the winner of the Startup Battlefield Cup",
+  "label": "What to watch",
+  "art": "bulb",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "top-consumer-and-edtech-startups-showcased-at-2026-12-27",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+  "via": "wire",
+  "ts": 1798387559911
+ },
+ {
+  "tag": "Tech · Gadgets",
+  "title": "Inside the latest Yoto Mini child-friendly music player",
+  "hook": "The fourth-generation Yoto Mini brings durable upgrades and NFC card playback to young music fans.",
+  "body": "The latest fourth-generation Yoto Mini launched in late September for $109.99. It functions as a music player that uses physical smart cards via NFC to stream audio through Wi-Fi or Bluetooth. The updated device features 64GB of internal storage compared to the previous 32GB version. It also includes IP67 dust and water resistance and supports Bluetooth 6.1 LE alongside Wi-Fi 6. Battery life is rated at 16 hours per charge, building upon earlier models.",
+  "take": "Parents investing in modern children's audio gear now get tougher hardware with better water resistance and extra storage. While the initial hardware cost adds up alongside separate card purchases, the device offers a lasting way for youngsters to enjoy curated songs and stories.",
+  "stat": "64GB",
+  "statLabel": "Internal storage capacity on the fourth-generation Yoto Mini model",
+  "label": "What this means next",
+  "art": "phone",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "inside-the-latest-yoto-mini-child-friendly-2026-12-27",
+  "src": "The Verge",
+  "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+  "via": "wire",
+  "ts": 1798387499911
+ },
+ {
+  "tag": "Iran · Nuclear",
+  "title": "Iran vows to press on with nuclear work despite facility damage",
+  "hook": "Tehran insists its atomic programme will continue at pace, ruling out any transfer of enriched uranium.",
+  "body": "Iran will push ahead with its atomic work with greater intensity, according to Mohammad Eslami, head of the nation's atomic agency. Recent U.S. and Israeli military strikes heavily damaged or destroyed three operational uranium-enrichment sites in the country. Officials state that discussions regarding moving enriched material abroad are completely off the table. The UN nuclear watchdog previously estimated Tehran held 440.9 kg of uranium enriched to 60% purity prior to the attacks.",
+  "take": "The standoff highlights persistent tensions over Tehran's atomic ambitions following significant military strikes on its infrastructure. Observers will monitor how the lack of talks regarding material transfers affects wider regional security and international diplomacy.",
+  "stat": "440.9 kg",
+  "statLabel": "Uranium enriched to 60% held prior to the attacks",
+  "label": "Why this matters",
+  "art": "atom",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "iran-vows-to-press-on-with-nuclear-2026-12-27",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/iran-says-it-will-continue-nuclear-activities-stronger-than-before/article71862352.ece",
+  "via": "wire",
+  "ts": 1798387619911
+ },
+ {
+  "tag": "USA · Dementia Care",
+  "title": "Dementia care gaps leave families facing severe psychiatric crises",
+  "hook": "Healthcare providers across regions report a rising number of dementia patients experiencing acute mental health episodes with few safe options available.",
+  "body": "Families and medical professionals note that Alzheimer's and other forms of memory loss can trigger intense hallucinations, paranoia, and suicidal thoughts. Mobile crisis teams and emergency departments report handling significantly more calls involving seniors, yet few specialised inpatient units exist to treat them. Gaps in long-term memory care facilities and staffing shortages mean patients often cycle repeatedly through emergency rooms. Some states have also restricted involuntary commitments for people with only a dementia diagnosis, leaving local communities scrambling for suitable placements.",
+  "take": "The strain on emergency services highlights a wider systemic failure to support aging populations and their caregivers. Without specialized stabilization units and proper community resources, vulnerable patients and their families will continue to fall through the cracks.",
+  "stat": "1 in 5",
+  "statLabel": "crisis calls that involve seniors in Flathead County, Montana",
+  "label": "Why this matters",
+  "art": "health",
+  "aud": [
+   "grown"
+  ],
+  "cat": "life",
+  "wr": "americas",
+  "id": "dementia-care-gaps-leave-families-facing-severe-2026-12-27",
+  "src": "NPR",
+  "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+  "via": "wire",
+  "ts": 1798387439911
+ }
+]
