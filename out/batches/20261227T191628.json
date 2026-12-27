@@ -1,0 +1,25 @@
+[
+ {
+  "tag": "Space · ISS",
+  "title": "Astronauts finish spacewalk to fix broken ISS pump",
+  "hook": "Two astronauts spent six hours outside the International Space Station to replace a broken cooling pump.",
+  "body": "Astronauts Anil Menon and Joshua Kutryk completed the repair after running into difficulties during a previous Christmas Eve excursion. The crew safely removed the broken hardware and connected electrical cables to a replacement unit. A third spacewalk is planned for no earlier than 29 December to finish fixing the station's cooling system.",
+  "take": "Routine maintenance is critical for keeping orbital outposts operational during long-term missions. Observers will monitor the upcoming spacewalk to ensure the cooling system functions correctly.",
+  "stat": "six-hour",
+  "statLabel": "Duration of the spacewalk mission outside the station",
+  "label": "What to watch",
+  "art": "rocket",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "astronauts-finish-spacewalk-to-fix-broken-iss-2026-12-27",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798398988054
+ }
+]
