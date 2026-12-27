@@ -1,0 +1,116 @@
+[
+ {
+  "tag": "Ukraine · Conflict",
+  "title": "Russian strikes claim 12 lives across Ukraine",
+  "hook": "Attacks hit multiple Ukrainian regions as nearby European countries report drone incursions.",
+  "body": "Russian military strikes across six Ukrainian regions resulted in 12 deaths on Sunday. Incidents included four fatalities in the Donetsk region, where strikes damaged several apartment blocks. Another four people died in the northeastern Kharkiv region, while single deaths were reported in Zaporizhzhia and Ivano-Frankivsk.",
+  "take": "The conflict continues to exact a heavy toll on civilians while raising regional security concerns as drones cross into neighbouring European airspace.",
+  "stat": "12",
+  "statLabel": "People killed in Sunday's attacks across Ukraine",
+  "label": "What to watch",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "conflict",
+  "id": "russian-strikes-claim-12-lives-across-ukraine-2026-12-27",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
+  "via": "wire",
+  "ts": 1798394656171
+ },
+ {
+  "tag": "US · Weather",
+  "title": "US northeast braces for powerful winter storm and heavy rain",
+  "hook": "A strong nor'easter threatens the US northeast and Canada with heavy snow, intense winds and flood alerts during holiday travel.",
+  "body": "A powerful winter storm is forecast to strike the northeastern United States and Canada late on Sunday, threatening holiday travel. Forecasters warn of winds reaching up to 60mph, potential power outages and heavy rainfall across major urban centers. Flood warnings are active for cities including New York and Washington DC as conditions are expected to deteriorate rapidly. Flight disruptions have already begun, with hundreds of cancellations and thousands of delays recorded by midday Sunday.",
+  "take": "Severe weather events during peak holiday periods highlight infrastructure vulnerabilities and disrupt millions of travellers. Monitoring rapid meteorological changes remains vital for emergency preparedness and public safety.",
+  "stat": "3,450",
+  "statLabel": "US flights delayed by midday Sunday",
+  "label": "Why this matters",
+  "art": "thermo",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "climate",
+  "id": "us-northeast-braces-for-powerful-winter-storm-2026-12-27",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798394716171
+ },
+ {
+  "tag": "South Africa · Cricket",
+  "title": "Proteas say sorry after stray bat hits fan in Test match",
+  "hook": "Cricket South Africa offered an apology after a thrown bat struck an England supporter during the second Test at Centurion Park.",
+  "body": "Opener Aiden Markram hurled his equipment following an early exit during the match. The flying item bounced over a barrier and struck spectator Tony Phillips, who escaped injury. Team management quickly conveyed regrets over the incident. The player may face scrutiny from match officials under rules governing equipment abuse.",
+  "take": "Unusual disciplinary issues can disrupt team focus during high-stakes series. Observers will watch if authorities take further action against the player.",
+  "stat": "17",
+  "statLabel": "Markram's score before his dismissal",
+  "label": "Why this matters",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "reg": "south",
+  "c": "South Africa",
+  "id": "proteas-say-sorry-after-stray-bat-hits-2026-12-27",
+  "src": "BBC Sport",
+  "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798394596171
+ },
+ {
+  "tag": "France · Business",
+  "title": "Historic Paris department store BHV shuts down after 170 years",
+  "hook": "The famous BHV Marais in Paris is shutting permanently on Sunday after serving shoppers for 170 years.",
+  "body": "The flagship store and its suburban branch in Le Chesnay-Rocquencourt are both shutting down. The business faced financial difficulties and entered restructuring proceedings in November. No rescue bids met the necessary conditions to keep the company afloat. Founded in 1856 by Xavier Ruel, the retailer grew from a hardware stall into a massive department store.",
+  "take": "The closure marks the end of an era for a famous Parisian retail landmark that survived over a century and a half of economic shifts. It highlights the growing pressures traditional high street stores face against modern retail trends.",
+  "stat": "170",
+  "statLabel": "years in business before closing its doors permanently",
+  "label": "Why this matters",
+  "art": "globe",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "economy",
+  "id": "historic-paris-department-store-bhv-shuts-down-2026-12-27",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798394476171
+ },
+ {
+  "tag": "Caribbean · US Cuba",
+  "title": "Caribbean bloc offers to mediate in rising US-Cuba tensions",
+  "hook": "Caricom leaders offer to broker talks between Washington and Havana as pressure mounts on the island nation.",
+  "body": "Caricom offered on Sunday to act as an intermediary to spark diplomatic talks and prevent military conflict. The regional trade bloc of 15 nations urged outside powers to avoid destabilising the area. Leaders also noted worries regarding Caribbean citizens residing in Cuba while admitting member states hold varying stances on the dispute.",
+  "take": "The diplomatic offer highlights regional anxiety over mounting pressure from Washington on Havana. Observers will watch if the proposed talks can ease geopolitical strains in the hemisphere.",
+  "stat": "15",
+  "statLabel": "Number of countries in the Caricom trade bloc",
+  "label": "What to watch",
+  "art": "globe",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "caribbean-bloc-offers-to-mediate-in-rising-2026-12-27",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
+  "via": "wire",
+  "ts": 1798394536171
+ }
+]
