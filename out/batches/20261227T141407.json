@@ -1,0 +1,46 @@
+[
+ {
+  "tag": "UK · Transport",
+  "title": "UK rail passengers told to stay home amid severe disruption",
+  "hook": "Train travellers in northern England face major disruption due to staff shortages, engineering works and industrial action.",
+  "body": "National Rail and London North Eastern Railway warned of exceptionally busy services on 27 December. Routes into Scotland and across northern England faced major delays, cancellations and full trains. The chaos compounded holiday travel as passengers moved between Christmas and New Year plans. Operators blamed a mix of industrial action, engineering projects and crew shortages.",
+  "take": "Holiday travel gridlock highlights the ongoing fragility of transport networks during peak festive seasons. Such disruptions remind planners of the heavy reliance on staff goodwill and overtime.",
+  "stat": "27 Dec",
+  "statLabel": "Date when severe rail disruption hit northern England and Scotland routes",
+  "label": "What to watch",
+  "art": "train",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "economy",
+  "id": "uk-rail-passengers-told-to-stay-home-2026-12-27",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798380787009
+ },
+ {
+  "tag": "USA · Cuba",
+  "title": "US Warship Moves Off Cuban Coast Amid Rising Tensions",
+  "hook": "A US naval vessel tracked near Cuba has sparked fresh concerns over possible military action as Washington maintains pressure on Havana.",
+  "body": "The USS Hershel 'Woody' Williams sailed along northern Cuban waters around 24 Dec and 25 Dec, following fresh threats from Washington. Satellite data and tourist footage helped confirm the identity of the military vessel near Camaguey. US officials stated the movements represent standard drills, though the deployment coincided with heightened rhetoric from Donald Trump. Meanwhile, Cuban authorities urged combat readiness across the island in response to the growing naval presence.",
+  "take": "The movements highlight escalating diplomatic strains and economic pressure between Washington and Havana. Observers are watching to see if the rhetoric leads to concrete military steps or if regional diplomacy can ease the standoff.",
+  "stat": "90km",
+  "statLabel": "Distance from Guantanamo Bay when tracking data stopped",
+  "label": "What this means next",
+  "art": "ship",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "conflict",
+  "id": "us-warship-moves-off-cuban-coast-amid-2026-12-27",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798380847009
+ }
+]
