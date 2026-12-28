@@ -1,0 +1,72 @@
+[
+ {
+  "tag": "South Africa · Cricket",
+  "title": "England recalls spinner Leach for final Test in Cape Town",
+  "hook": "Jack Leach flies back to South Africa to rejoin the England squad as cover ahead of the third Test.",
+  "body": "England brought spinner Jack Leach back into the squad for the final Test against South Africa in Cape Town starting on 3 January. The 35-year-old had only just returned to the United Kingdom with the England Lions last week before receiving a recall. Selectors opted to add Leach to the team following a string of injuries and illnesses among the touring party. He has claimed 142 wickets across 39 Tests during his career.",
+  "take": "Leach returns to the international fold after being left off central contracts in October. His inclusion provides crucial bowling depth for the tourists as they navigate fitness setbacks ahead of the deciding match.",
+  "stat": "39",
+  "statLabel": "Tests played by Jack Leach",
+  "label": "What to watch",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "reg": "south",
+  "c": "South Africa",
+  "id": "england-recalls-spinner-leach-for-final-test-2026-12-28",
+  "src": "BBC Sport",
+  "url": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798465364291
+ },
+ {
+  "tag": "Sudan · Border Clashes",
+  "title": "Sudan labels Ethiopia an aggressor state amid border fighting",
+  "hook": "Sudan accuses its neighbour of backing paramilitary cross-border attacks, forcing thousands of civilians to flee.",
+  "body": "Sudan declared Ethiopia an aggressor state following a security meeting led by army chief Abdel Fattah al-Burhan. The move comes after fighting broke out near Gallabat in Gedaref state, where drone strikes killed three people. Sudan alleges that Rapid Support Forces fighters crossed the border from Ethiopia to strike army posts. Ethiopia denied the claims, stating it stops its land from being used for attacks. The International Organization for Migration reported that nearly 5,000 residents escaped Gallabat on Friday.",
+  "take": "The escalating tension threatens to widen Sudan's long conflict into a wider regional crisis. It also puts tens of thousands of refugees and displaced individuals in Gedaref state at severe risk.",
+  "stat": "5,000",
+  "statLabel": "People who fled Gallabat on Friday",
+  "label": "Why this matters",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "east",
+  "c": "Sudan · Ethiopia",
+  "sub": "politics",
+  "id": "sudan-labels-ethiopia-an-aggressor-state-amid-2026-12-28",
+  "src": "Africanews",
+  "url": "http://www.africanews.com/2026/12/28/sudan-declares-ethiopia-an-aggressor-state-as-thousands-flee-border-clashes/",
+  "via": "wire",
+  "ts": 1798465424291
+ },
+ {
+  "tag": "Global · Tech",
+  "title": "Could artificial intelligence soon take over our cluttered email inboxes?",
+  "hook": "Managing daily messages feels like a chore, but new software tools might let artificial intelligence handle the chaos.",
+  "body": "Many users find sorting through daily messages frustrating and time-consuming. New artificial intelligence tools are stepping in to filter out junk and turn messy accounts into simple to-do lists. While privacy concerns remain, these systems can draft replies and highlight important notes that might otherwise get missed. Experts suggest that letting automated agents handle routine digital correspondence could change how people communicate online.",
+  "take": "As automated tools become more common in digital workplaces, users must weigh convenience against privacy risks. How these systems develop will shape future communication standards worldwide.",
+  "stat": "one",
+  "statLabel": "year of Gemini volunteering to answer questions about inboxes",
+  "label": "What this means next",
+  "art": "phone",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "could-artificial-intelligence-soon-take-over-our-2026-12-28",
+  "src": "The Verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+  "via": "wire",
+  "ts": 1798465304291
+ }
+]
