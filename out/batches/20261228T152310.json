@@ -1,0 +1,71 @@
+[
+ {
+  "tag": "Global · Startups",
+  "title": "TechCrunch unveils top security and legal startups from pitch contest",
+  "hook": "TechCrunch has highlighted 20 standout startups focused on cybersecurity, government, and legal tech from its Startup Battlefield event.",
+  "body": "The chosen ventures emerged from thousands of applicants that competed for a spot in the top 200 list. These selected companies build tools for fraud detection, AI security, legal compliance, and regulatory management. While the main competition awards a $100,000 cash prize and a trophy, the wider group showcases emerging technologies across multiple sectors.",
+  "take": "These emerging tools highlight how artificial intelligence continues to shape new software categories for security and compliance. Monitoring these early-stage companies offers a glimpse into future enterprise tech trends worldwide.",
+  "stat": "$100,000",
+  "statLabel": "Cash prize awarded to the overall winner of the Startup Battlefield pitch contest",
+  "label": "What this means next",
+  "art": "rocket",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "techcrunch-unveils-top-security-and-legal-startups-2026-12-28",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+  "via": "wire",
+  "ts": 1798471390328
+ },
+ {
+  "tag": "Space · Meteor Shower",
+  "title": "Fireball meteor shower to light up skies to start 2027",
+  "hook": "Sky watchers can look forward to a dazzling celestial display as the Quadrantid meteor shower peaks in early January 2027.",
+  "body": "The Quadrantid meteor shower will peak between 3 and 4 January, delivering up to 120 meteors per hour. These shooting stars come from dust left by an asteroid named 2003 EH1 that orbits the Sun every 5.5 years. The debris vaporises in Earth's atmosphere at speeds of up to 43 miles per second to create bright streaks. Observers do not need any special equipment and can view the display with the naked eye away from urban light pollution.",
+  "take": "Annual meteor events offer great opportunities for public engagement with astronomy. Observers should monitor local weather forecasts as cloud cover and low pressure systems can impact viewing conditions.",
+  "stat": "120",
+  "statLabel": "Peak meteor rate per hour during the display",
+  "label": "What to watch",
+  "art": "rocket",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "climate",
+  "id": "fireball-meteor-shower-to-light-up-skies-2026-12-28",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798471330328
+ },
+ {
+  "tag": "Global · Energy Storage",
+  "title": "Global energy storage expands rapidly as new battery tech emerges",
+  "hook": "Worldwide energy storage capacity is surging upwards, paving the way for alternative battery technologies to challenge lithium-ion dominance.",
+  "body": "Global installations are projected to reach nearly 500 gigawatt-hours this year, with expectations pointing toward nearly 640 gigawatt-hours next year. While lithium-ion systems currently hold over 90% of the market, alternative setups like sodium-ion and iron-air are beginning to attract significant investments and major commercial deals. These emerging systems aim to resolve a key limitation of standard batteries by providing power over extended periods stretching past eight hours.",
+  "take": "The rapid scale-up of diverse power storage technologies could transform modern electrical grids and expand renewable energy access. As manufacturing plants and data centers demand higher power loads, cost-competitive long-duration storage will play a central role in meeting global energy needs.",
+  "stat": "500",
+  "statLabel": "gigawatt-hours of energy storage expected globally this year",
+  "label": "Why this matters",
+  "art": "battery",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "global-energy-storage-expands-rapidly-as-new-2026-12-28",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+  "via": "wire",
+  "ts": 1798471270328
+ }
+]
