@@ -1,0 +1,46 @@
+[
+ {
+  "tag": "Thailand · Politics",
+  "title": "Thailand Supreme Court Suspends 25 Senators Over Vote-Rigging Claims",
+  "hook": "Thailand's top court has barred 25 sitting senators from office following allegations of ballot manipulation during the 2024 upper house elections.",
+  "body": "The Supreme Court agreed to hear a petition brought by the Election Commission against 77 individuals linked to the 2024 Senate election. The 25 suspended members are barred from attending sessions or voting until the court delivers a final ruling. Investigators previously claimed a network tied to the ruling Bhumjaithai Party coordinated candidates to secure specific seats. Prime Minister Anutin Charnvirakul has denied any personal involvement in the alleged scheme. If found guilty, the accused lawmakers face up to 10 years in prison, heavy fines, and a 10-year political ban.",
+  "take": "This legal action shakes up Thai politics as the upper house holds key powers to review legislation and appoint independent bodies. Observers will watch how the court proceedings unfold and whether the case impacts the stability of the current administration.",
+  "stat": "25",
+  "statLabel": "sitting senators suspended by Thailand's Supreme Court",
+  "label": "Why this matters",
+  "art": "gavel",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "politics",
+  "id": "thailand-supreme-court-suspends-25-senators-over-2026-12-28",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798496161088
+ },
+ {
+  "tag": "Finland · Russia",
+  "title": "Putin calls Russian missile crossing into Finland unintentional",
+  "hook": "Moscow admits a cruise missile breached Finnish airspace last week due to a technical glitch, sparking regional concerns.",
+  "body": "Russian President Vladimir Putin acknowledged that a cruise missile drifted into Finland following a phone call with his Finnish counterpart, Alexander Stubb. Finnish fighter jets intercepted and shot down the Kh-101 weapon over a wooded area after it crossed the border. The Russian leader stated that Moscow will probe the event and prevent future occurrences. Finland previously entered the NATO alliance following decades of military neutrality.",
+  "take": "The incident highlights heightened regional tensions along the alliance's eastern flank. Observers will monitor how military planners adjust air defence protocols to handle stray munitions and technical failures near international borders.",
+  "stat": "1,340",
+  "statLabel": "Kilometre border shared between Finland and Russia",
+  "label": "What to watch",
+  "art": "helmet",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "conflict",
+  "id": "putin-calls-russian-missile-crossing-into-finland-2026-12-28",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece",
+  "via": "wire",
+  "ts": 1798496101088
+ }
+]
