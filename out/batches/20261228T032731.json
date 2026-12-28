@@ -1,0 +1,93 @@
+[
+ {
+  "tag": "Singapore · Nvidia",
+  "title": "Singapore charges tech firm Megaspeed in Nvidia chip scandal",
+  "hook": "Singapore has filed criminal charges against tech firm Megaspeed amid investigations into a high-profile Nvidia semiconductor controversy.",
+  "body": "Megaspeed faces two charges under anti-money laundering regulations following an investigation that began in early 2025. The firm is suspected of moving criminal proceeds and allegedly helping divert advanced chips to China in possible violation of US export controls. Prosecutors agreed to an eight-week court adjournment after defense lawyers requested time to review the details. If convicted, the company could face severe financial penalties.",
+  "take": "This case highlights the growing global scrutiny over semiconductor supply chains and export rules. As advanced chips fuel the artificial intelligence race between major powers, firms caught in the middle face heavy legal risks.",
+  "stat": "1 million",
+  "statLabel": "Maximum fine in Singapore dollars a convicted company can face",
+  "label": "Why this matters",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "tech",
+  "id": "singapore-charges-tech-firm-megaspeed-in-nvidia-2026-12-28",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798428451918
+ },
+ {
+  "tag": "Consumer · Rights",
+  "title": "Know your consumer rights when returning unwanted Christmas gifts",
+  "hook": "Got a holiday present that does not fit or just is not your style? Here is what you need to know about your rights.",
+  "body": "Consumer protections generally depend on the location and method of purchase. Items that are broken, damaged, or not as described must be accepted back by stores. Shoppers have a legal right to a full refund within 30 days of purchase for faulty items. For unwanted items bought online, buyers typically get a 14-day window to return them. While receipts are not strictly required, having proof of purchase makes the process much simpler.",
+  "take": "Understanding consumer laws helps shoppers navigate awkward post-holiday returns. Knowing these legal baselines stops buyers from getting pushed away by retailers.",
+  "stat": "30",
+  "statLabel": "days to claim a full refund for faulty goods",
+  "label": "Why this matters",
+  "art": "card",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "life",
+  "wr": "global",
+  "id": "know-your-consumer-rights-when-returning-unwanted-2026-12-28",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798428391918
+ },
+ {
+  "tag": "USA · Federal Reserve",
+  "title": "Trump labels Federal Reserve the nation's biggest enemy in renewed rate cut push",
+  "hook": "U.S. President Donald Trump has lashed out at the Federal Reserve, demanding immediate interest rate reductions and calling the central bank a major threat.",
+  "body": "U.S. President Donald Trump claimed on social media that the Federal Reserve poses a greater threat to the nation than foreign rivals. He argued that borrowing costs are undermining the domestic economy and accused officials of stalling growth. The attack follows a quarter-point rate hike that set the federal funds rate between 4.00% and 4.25% in December 2026. Central bank leaders defended the move by pointing to persistent inflation running above their target.",
+  "take": "This ongoing feud highlights the tension between political leaders seeking cheap borrowing and central bankers tasked with cooling inflation. Observers will watch how monetary policy evolves as government debt servicing costs continue to mount.",
+  "stat": "4.00%",
+  "statLabel": "Federal Funds rate lower bound following the December 2026 hike",
+  "label": "Why this matters",
+  "art": "bank",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "economy",
+  "id": "trump-labels-federal-reserve-the-nation-s-2026-12-28",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+  "via": "wire",
+  "ts": 1798428331918
+ },
+ {
+  "tag": "Bolivia · Weather",
+  "title": "Extreme heat and floods claim lives across Bolivia",
+  "hook": "A severe heatwave and severe downpours have caused multiple deaths and widespread damage across different regions of Bolivia.",
+  "body": "Thirteen people died in the southern Tarija area due to scorching heat, with readings climbing to 40C recently. Meanwhile, heavy downpours in La Paz triggered severe flooding that claimed nine lives and impacted roughly 2,000 families. State authorities declared a disaster state as swollen rivers damaged crops, homes and transport links. Officials are also directing relief efforts and searching for a missing toddler following the disaster.",
+  "take": "This event highlights how global climate phenomena can simultaneously trigger contrasting weather crises within the same nation. It demonstrates the growing vulnerability of communities to extreme shifts in temperature and rainfall.",
+  "stat": "13",
+  "statLabel": "people killed by the extreme heatwave in southern Bolivia",
+  "label": "Why this matters",
+  "art": "thermo",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "climate",
+  "id": "extreme-heat-and-floods-claim-lives-across-2026-12-28",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798428271918
+ }
+]
