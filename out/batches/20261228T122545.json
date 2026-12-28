@@ -1,0 +1,92 @@
+[
+ {
+  "tag": "England · Premier League",
+  "title": "Arsenal Lead Premier League at Half-Term as Drama Unfolds",
+  "hook": "The English Premier League reaches its halfway stage with Arsenal holding the top spot, while Brighton and Hull City surprise.",
+  "body": "Reigning champions Arsenal lead the Premier League standings as the season approaches its halfway point. Unai Emery has guided Aston Villa to fifth place, while Brighton and Hove Albion sit third after impressive performances. Meanwhile, struggles continue for teams like Everton, who have managed only four wins in 24 matches, and Crystal Palace, who turned to Thomas Frank after Pierre Sage's departure.",
+  "take": "The first half of the season highlights unpredictable shifts across the table, from title contenders to relegation battles. The second half will test squad depth and managerial changes.",
+  "stat": "4",
+  "statLabel": "Wins for Everton in 24 Premier League games",
+  "label": "What to watch",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "wr": "europe",
+  "id": "arsenal-lead-premier-league-at-half-term-2026-12-28",
+  "src": "BBC Sport",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798460685720
+ },
+ {
+  "tag": "Google · Pixel Tag",
+  "title": "Google enters the smart tracker market with the new Pixel Tag",
+  "hook": "Google has launched its first smart tracker, offering Bluetooth Channel Sounding and Find Hub network support.",
+  "body": "Google has introduced the Pixel Tag for $29.99, featuring a slim design and a replaceable battery that lasts for over a year. The device supports Bluetooth 6.0 Channel Sounding and ultra wideband to help locate missing items via the Find Hub network. Unlike some rivals, it lacks a built-in keyring hole and relies on a standard CR2032 coin cell power source.",
+  "take": "The Pixel Tag gives Android users a dedicated Google hardware option that works across different phone brands. While competitors like the Moto Tag 2 hold slight advantages, Google's device offers a solid alternative for everyday tracking needs.",
+  "stat": "$29.99",
+  "statLabel": "Retail price of the new Google Pixel Tag",
+  "label": "Why this matters",
+  "art": "phone",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "google-enters-the-smart-tracker-market-with-2026-12-28",
+  "src": "The Verge",
+  "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+  "via": "wire",
+  "ts": 1798460625720
+ },
+ {
+  "tag": "Global · AI",
+  "title": "The rushed global race to build artificial intelligence",
+  "hook": "The global push to develop advanced artificial intelligence is often framed as a single urgent contest, but it actually consists of many overlapping races.",
+  "body": "Major tech firms are releasing new classes of models while racing toward artificial general intelligence. Leaders disagree on when that milestone will arrive or how to define it properly. Meanwhile, fears of falling behind geopolitical rivals like China help drive development in the United States despite safety concerns.",
+  "take": "The rush to deploy powerful new systems shows little sign of slowing down as companies chase various commercial and strategic goals. This fragmented competition makes it difficult to measure true progress or manage potential risks.",
+  "stat": "2026",
+  "statLabel": "The year when industry debates over artificial general intelligence intensified",
+  "label": "What this means next",
+  "art": "robot",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "the-rushed-global-race-to-build-artificial-2026-12-28",
+  "src": "The Verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+  "via": "wire",
+  "ts": 1798460565720
+ },
+ {
+  "tag": "Serbia · Election",
+  "title": "Radomir Saičić secures landslide victory in Serbia presidential vote",
+  "hook": "Chemistry professor Radomir Saičić has won the Serbian presidency with 84.75 percent of the vote, building on the student-led movement's recent political gains.",
+  "body": "Political newcomer Radomir Saičić claimed victory on Sunday in a presidential race featuring three candidates. The electoral commission reported that Saičić secured 84.75 percent of the vote from nearly 98 percent of polling stations. His main rival, Ivica Dacic, received 8.5 percent, while businessman Bogoljub Karic won 4.19 percent. Voter turnout reached roughly 33 percent following a subdued campaign period.",
+  "take": "The election marks a significant shift in Serbian politics following the departure of long-ruling nationalists. Observers will watch how the new administration handles democratic reforms, independent institutions and the aftermath of the recent factory blast.",
+  "stat": "84.75%",
+  "statLabel": "Share of the vote won by presidential candidate Radomir Saičić",
+  "label": "What this means next",
+  "art": "ballot",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "politics",
+  "id": "radomir-saicic-secures-landslide-victory-in-serbia-2026-12-28",
+  "src": "Africanews",
+  "url": "http://www.africanews.com/2026/12/28/serbias-student-list-candidate-radomir-saicic-wins-presidential-election/",
+  "via": "wire",
+  "ts": 1798460745720
+ }
+]
