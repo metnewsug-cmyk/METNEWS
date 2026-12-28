@@ -1,0 +1,24 @@
+[
+ {
+  "tag": "Singapore · Crime",
+  "title": "Singapore charges Megaspeed over server transfers",
+  "hook": "Singapore authorities have filed criminal charges against Megaspeed, alleging the firm conspired to transfer servers linked to fraud.",
+  "body": "Prosecutors accused Megaspeed of conspiring with Aperia International in 2024 to transfer hundreds of servers. The first charge involves 512 Dell servers worth $142.8 million, while the second covers 64 Asus servers valued at $19.04 million. Authorities allege the hardware represented proceeds of criminal conduct. Megaspeed faces steep financial penalties if convicted on the charges.",
+  "take": "The case highlights growing scrutiny over high-performance tech hardware supply chains and cross-border transfers. Investigators continue to examine the corporate networks and compliance measures surrounding advanced computing components.",
+  "stat": "$161.84m",
+  "statLabel": "Total value of the servers involved in the charges",
+  "label": "What this means next",
+  "art": "gavel",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "economy",
+  "id": "singapore-charges-megaspeed-over-server-transfers-2026-12-28",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+  "via": "wire",
+  "ts": 1798432951267
+ }
+]
