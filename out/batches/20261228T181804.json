@@ -1,0 +1,49 @@
+[
+ {
+  "tag": "USA · Cuba Strike",
+  "title": "U.S. launches military strike on Cuba, citing homeland threat",
+  "hook": "President Donald Trump announced a precision strike on Cuba's missile and drone program, marking a major escalation between Washington and Havana.",
+  "body": "U.S. forces carried out overnight airstrikes targeting Cuba's unmanned weapons programme after leaders claimed the island nation posed a direct danger. President Trump stated that fighter jets successfully destroyed a naval shipyard in Havana without meeting resistance. Cuban President Miguel Diaz-Canel strongly condemned the military action as completely unjustified and false, while Havana cut diplomatic ties with Washington. Lawmakers in Congress reported receiving no prior notice about the operation.",
+  "take": "The sudden military action marks a sharp deterioration in diplomatic relations in the region, bringing tensions between Washington and Havana to a dangerous new high. Observers are closely watching to see whether the window for potential talks will remain open or lead to further conflict.",
+  "stat": "1:57 a.m.",
+  "statLabel": "Time the military strike took place against targets in Cuba",
+  "label": "Why this matters",
+  "art": "plane",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "conflict",
+  "id": "u-s-launches-military-strike-on-cuba-2026-12-28",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+  "via": "wire",
+  "ts": 1798481884457
+ },
+ {
+  "tag": "Hoima · Cycling",
+  "title": "Hoima Hosts Cycling Event to Build Momentum for AFCON 2027",
+  "hook": "Cyclists raced through Hoima in a special preview event designed to prepare the city for the upcoming Africa Cup of Nations.",
+  "body": "Competitors gathered for a 50-kilometre contest starting and finishing at the Bunyoro Kitara Kingdom Gardens. Organised by Cycling Tour de Uganda and the Uganda Cycling Association, the fixture aimed to find local talent and boost tourism readiness. Enabel provided Shs40 million to back the activation, which targeted 100 participants and offered cash rewards. Hussein Kigenyi secured first place in the open category, claiming Shs600,000 for the victory.",
+  "take": "This activation event helps ready local communities for the influx of visitors expected during the continental football tournament. Organisers plan to support top local riders and may hold more preparatory races before the main competition in May 2027.",
+  "stat": "Shs40m",
+  "statLabel": "financial backing provided by Enabel for the cycling activation race",
+  "label": "What this means next",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "east",
+  "c": "Uganda",
+  "sub": "business",
+  "id": "hoima-hosts-cycling-event-to-build-momentum-2026-12-28",
+  "src": "Nile Post",
+  "url": "https://nilepost.co.ug/sports/397158/hoima-cycling-race-attracts-riders-ahead-of-2027-afcon",
+  "via": "wire",
+  "ts": 1798481824457
+ }
+]
