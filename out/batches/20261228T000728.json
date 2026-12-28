@@ -1,0 +1,139 @@
+[
+ {
+  "tag": "Asia · Review",
+  "title": "Asia's 2026: Farmers face worst year while tech and pop stars surge",
+  "hook": "From soaring fertilizer costs and climate disasters to K-pop triumphs and rising tiger numbers, Asia experienced a sharply divided year in 2026.",
+  "body": "As 2026 comes to a close, economic and cultural shifts highlight stark contrasts across the continent. Farmers faced severe struggles due to high fuel costs and weather patterns, while cross-border floods in the Himalayas killed thousands and left recovery costs estimated around $4.8 billion. Meanwhile, technology-focused economies and regional pop stars enjoyed major breakthroughs. Wild tiger populations also showed notable gains, increasing to roughly 5,700 today according to conservation figures.",
+  "take": "The widening gap between advanced technology sectors and traditional industries highlights ongoing economic inequality across the region. Observers will watch how nations address these disparities as global pressures continue into the coming year.",
+  "stat": "5,700",
+  "statLabel": "estimated wild tiger population across Asia today",
+  "label": "What this means next",
+  "art": "globe",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "economy",
+  "id": "asia-s-2026-farmers-face-worst-year-2026-12-28",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+  "via": "wire",
+  "ts": 1798416328124
+ },
+ {
+  "tag": "Serbia · Election",
+  "title": "Student-backed chemistry professor projected to win Serbia presidency",
+  "hook": "Radomir Saicic is on course to secure a decisive victory in Serbia's presidential election, according to polling data.",
+  "body": "Chemistry professor Radomir Saicic is projected to win the presidential vote with 83.7 percent, surpassing the threshold required to avoid a run-off. He competed against former Interior Minister Ivica Dacic and businessman Bogoljub Karic. Campaigning was suspended following deadly factory blasts in Baric on 12 December. A new government is expected to take office in January.",
+  "take": "The projected win marks a major milestone for the student-led movement following previous political shifts. Observers will watch how the incoming administration manages foreign ties and domestic security inquiries moving forward.",
+  "stat": "83.7%",
+  "statLabel": "Projected vote share for Radomir Saicic",
+  "label": "What this means next",
+  "art": "ballot",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "politics",
+  "id": "student-backed-chemistry-professor-projected-to-win-2026-12-28",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798416448124
+ },
+ {
+  "tag": "USA · AI Chips",
+  "title": "Trump to let US export-control bill become law without signing it",
+  "hook": "President Donald Trump announced he will permit the export control legislation on advanced AI chips to become law without his signature.",
+  "body": "Trump stated on social media that he will not sign the bipartisan export-control legislation because it harms ties with China and is unnecessary. The measure passed swiftly through Congress following concerns regarding semiconductor shipments. Under the rules, if the president does not sign or veto the text within 10 days, it automatically becomes law. The legislation mandates location tracking on exported hardware, bans advanced Blackwell chip sales to China, and increases penalties for violations.",
+  "take": "The move allows the strict semiconductor regulations to take effect despite presidential opposition, potentially impacting global tech supply chains and trade relations with Beijing.",
+  "stat": "10 days",
+  "statLabel": "Time frame for a bill to automatically become law without a signature",
+  "label": "Why this matters",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "tech",
+  "id": "trump-to-let-us-export-control-bill-2026-12-28",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+  "via": "wire",
+  "ts": 1798416268124
+ },
+ {
+  "tag": "Australia · Tourism",
+  "title": "Palm Island weighs tourism push to boost local jobs",
+  "hook": "An Indigenous Australian community on the Great Barrier Reef is eyeing a new tourism push, but residents remain divided over the plans.",
+  "body": "Palm Island is home to 2,300 people and has just one motel. State officials and local economic groups have marked the island as a future cultural tourism hub. Planning is underway for walking trails funded by a $5 million state grant. The island has an unemployment rate of 9.8 per cent, according to the 2021 census. While some residents argue tourism will create vital jobs for young people, others worry about outside intrusion and existing social challenges.",
+  "take": "The debate highlights the tension between economic development and community preservation in remote Indigenous regions. How local leaders balance job creation with protecting cultural spaces will shape the island's future.",
+  "stat": "2,300",
+  "statLabel": "People living in the Indigenous island community of Palm Island",
+  "label": "What this means next",
+  "art": "globe",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "economy",
+  "id": "palm-island-weighs-tourism-push-to-boost-2026-12-28",
+  "src": "ABC News Australia",
+  "url": "https://www.abc.net.au/news/2026-12-28/tourism-palm-island-walking-tracks-divisive/107382984",
+  "via": "wire",
+  "ts": 1798416148124
+ },
+ {
+  "tag": "USA · Cuba Tensions",
+  "title": "U.S. Lawmakers Push Back Against Potential Conflict With Cuba",
+  "hook": "Lawmakers from both major American political parties are speaking out against possible military action targeting Cuba as threats mount.",
+  "body": "President Donald Trump has repeatedly floated military action against the Caribbean nation, sparking speculation about a possible assault. Trump stated in a recent interview that an operation could happen soon and claimed the government is producing drones and missiles. Members of Congress from both parties have raised concerns, arguing that any preemptive attack requires congressional approval without an immediate threat. Reports indicate the administration is weighing options including strikes on military defenses or targeting senior political figures.",
+  "take": "The mounting friction between the White House and Capitol Hill highlights deep divisions over foreign military interventions. Observers will monitor whether lawmakers can successfully constrain executive war powers as leadership shifts in Congress.",
+  "stat": "Sunday",
+  "statLabel": "Day Trump escalated rhetoric regarding potential action",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "conflict",
+  "id": "u-s-lawmakers-push-back-against-potential-2026-12-28",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+  "via": "wire",
+  "ts": 1798416208124
+ },
+ {
+  "tag": "US · Somalia Policy",
+  "title": "Trump Threatens Remittance Ban Amid Crackdown on Somali Community",
+  "hook": "US President Donald Trump has threatened to block money transfers to Somalia, escalating pressure on the Somali American community.",
+  "body": "Trump stated on social media that he would issue an executive order to stop remittances from the United States to Somalia. He accused Somali immigrants of misusing welfare funds and sending money to armed groups abroad. The move follows recent administration efforts to revoke refugee statuses and push for mass expulsions. Somalia relies heavily on these financial transfers from relatives overseas to sustain basic livelihoods.",
+  "take": "The proposed remittance ban threatens a vital lifeline for millions in Somalia, where a significant share of households depend on funds from abroad. As legal battles unfold in US courts over refugee expulsions, the policy shift highlights mounting economic and political pressures on the diaspora.",
+  "stat": "4,400",
+  "statLabel": "Somalis whose refugee status was targeted for revocation",
+  "label": "Why this matters",
+  "art": "money",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "trump-threatens-remittance-ban-amid-crackdown-on-2026-12-28",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798416388124
+ }
+]
