@@ -1,0 +1,141 @@
+[
+ {
+  "tag": "Global · Investments",
+  "title": "World's super rich adjust tech bets and look to developed markets for 2027",
+  "hook": "Global billionaires are reshaping their portfolios to stay exposed to artificial intelligence while pulling back from crowded tech trades.",
+  "body": "A recent survey published on 3 Dec by UBS shows that developed market equities remain the top choice for wealthy investors heading into 2027. Many family offices and wealth managers are growing more selective with artificial intelligence assets, balancing enthusiasm for long-term tech with caution over private credit and software. While some fortunes are turning toward infrastructure and corporate bonds, others plan to cut exposure to rate-sensitive sectors.",
+  "take": "Wealthy investors dictate major trends across international capital markets. Their shifting focus toward traditional sectors and defensive assets highlights a broader reassessment of risk in the face of persistent interest rates.",
+  "stat": "3 Dec",
+  "statLabel": "Date of the latest annual Billionaire Ambitions survey by UBS",
+  "label": "Why this matters",
+  "art": "money",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "economy",
+  "id": "world-s-super-rich-adjust-tech-bets-2026-12-28",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+  "via": "wire",
+  "ts": 1798439269087
+ },
+ {
+  "tag": "South Korea · AI",
+  "title": "From stock booms to K-pop avatars: How AI reshaped South Korea",
+  "hook": "Artificial intelligence drove market rallies, labour disputes and entertainment innovations across South Korea throughout 2026.",
+  "body": "South Korea experienced a widespread artificial intelligence boom in 2026 that touched financial markets, workplaces and pop culture. The benchmark Kospi index experienced a historic rally before tumbling into a bear market by December. Meanwhile, major chipmakers faced high-stakes wage disputes over bonuses tied to memory chip demand. Universities saw surging competition for semiconductor degree courses linked to tech firms. The government also introduced free public AI services to expand domestic technological capabilities.",
+  "take": "The rapid expansion of artificial intelligence across South Korea highlights the profound economic and cultural shifts driven by emerging technologies. Observers will watch how market corrections and wage pressures influence the technology sector moving forward.",
+  "stat": "9,114.55",
+  "statLabel": "Kospi record close reached on June 22",
+  "label": "What this means next",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "tech",
+  "id": "from-stock-booms-to-k-pop-avatars-2026-12-28",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+  "via": "wire",
+  "ts": 1798439209087
+ },
+ {
+  "tag": "UK · Cyberattack",
+  "title": "Vodafone confirms customer data exposed in December cyberattack",
+  "hook": "A security breach at mobile operator Vodafone exposed limited personal details belonging to a small fraction of its subscriber base.",
+  "body": "Telecommunications giant Vodafone revealed that an unauthorised party infiltrated its systems on 22 Dec. The security breach impacted fewer than 25,000 subscribers on the company's network. Representatives stated that the firm reached out directly to all impacted individuals and alerted relevant regulators and law enforcement agencies. Officials added that monitoring systems have flagged no further unusual activity since the initial incident.",
+  "take": "Digital security remains a critical concern as networks face mounting threats. Monitoring how companies protect consumer data will shape future regulatory responses across the sector.",
+  "stat": "25,000",
+  "statLabel": "Subscribers impacted by the December security breach",
+  "label": "What this means next",
+  "art": "phone",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "tech",
+  "id": "vodafone-confirms-customer-data-exposed-in-december-2026-12-28",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+  "via": "wire",
+  "ts": 1798439149087
+ },
+ {
+  "tag": "Lebanon · Conflict",
+  "title": "Beirut holds funeral for slain Hezbollah military chief",
+  "hook": "Thousands gathered in Lebanon's capital for the burial of a senior Hezbollah commander killed by an Israeli air strike.",
+  "body": "Mourners gathered in Beirut to bury Bilal Abu Issa, the top military commander for Hezbollah who died in a strike near the Lebanese capital. The Israel Defense Forces stated the raid targeted a hideout to remove an immediate threat. Lebanese leaders condemned the operation as a violation of ceasefire terms, while Israeli officials vowed to keep acting against perceived security threats. The killing follows earlier clashes and comes amid rising regional tensions involving armed groups across the Middle East.",
+  "take": "The assassination escalates regional friction and tests fragile ceasefire arrangements. Analysts note that reactions from regional actors could shape security dynamics across the wider Middle East.",
+  "stat": "4,390",
+  "statLabel": "People killed in Lebanon by Israeli attacks since March",
+  "label": "Why this matters",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "beirut-holds-funeral-for-slain-hezbollah-military-2026-12-28",
+  "src": "Nile Post",
+  "url": "https://nilepost.co.ug/news/397100/funeral-held-for-hezbollah-commander-killed-in-israeli-strike",
+  "via": "wire",
+  "ts": 1798439389087
+ },
+ {
+  "tag": "Asia · Cyberattacks",
+  "title": "Asia-Pacific faces wave of AI-linked cyberattacks",
+  "hook": "Multiple nations across the Asia-Pacific region report major cybersecurity breaches during the festive period.",
+  "body": "Over 50 third-party payment companies in China faced AI-assisted cyberattacks during Christmas week, resulting in heavy financial losses for at least one enterprise. Similar digital security incidents emerged in Japan, South Korea, Singapore, and Australia, affecting government platforms, banks, and healthcare providers. Hackers targeted enterprise resource planning software and banking connections to initiate unauthorized fund transfers and access personal records. Authorities across the region are responding to mounting concerns over sophisticated automated threats targeting critical infrastructure and financial networks.",
+  "take": "The wave of sophisticated digital breaches highlights vulnerabilities in enterprise software and financial connections across multiple jurisdictions. Authorities are urging tighter security safeguards as automated threats target vital public and private systems.",
+  "stat": "300,000",
+  "statLabel": "People potentially exposed in Japan's digital portal breach",
+  "label": "What this means next",
+  "art": "laptop",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "tech",
+  "id": "asia-pacific-faces-wave-of-ai-linked-2026-12-28",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+  "via": "wire",
+  "ts": 1798439089087
+ },
+ {
+  "tag": "Cameroon · Tragedy",
+  "title": "Concert organisers detained after 21 die in Yaoundé stadium crush",
+  "hook": "Authorities in Cameroon have arrested event organisers following a deadly crowd surge at a music concert in Yaoundé.",
+  "body": "Event promoters face police questioning after a crowd crush at the Ngoa-Ekelle military stadium left 21 people dead and 31 injured. Officials reported that attendance vastly exceeded the venue limit of 5,000 due to unofficial ticketing. The tragedy occurred on Saturday evening as fans arrived for a performance by French rapper Tiakola. In response to the disaster, the artist's management team cancelled the remainder of his scheduled African tour.",
+  "take": "The incident highlights critical safety issues at large public gatherings across the region, prompting calls for stricter crowd management. Investigators will now determine accountability for the capacity breaches.",
+  "stat": "21",
+  "statLabel": "people died in the stadium crowd crush",
+  "label": "What this means next",
+  "art": "candle",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "central",
+  "c": "Cameroon",
+  "sub": "tragedy",
+  "id": "concert-organisers-detained-after-21-die-in-2026-12-28",
+  "src": "Nile Post",
+  "url": "https://nilepost.co.ug/news/397097/organisers-detained-after-21-die-at-tiakola-concert-crush-in-cameroon",
+  "via": "wire",
+  "ts": 1798439329087
+ }
+]
