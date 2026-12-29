@@ -1,0 +1,71 @@
+[
+ {
+  "tag": "Strait of Hormuz · LNG",
+  "title": "Qatari LNG vessel hit by unknown objects in Strait of Hormuz",
+  "hook": "A vessel carrying liquefied natural gas from Qatar suffered a strike while moving through a vital shipping lane.",
+  "body": "Operators at Nakilat confirmed that multiple unknown projectiles struck the Bu Samra gas carrier on Monday. No workers onboard sustained injuries during the event. The firm is currently assessing the ship for potential environmental hazards and coordinating directly with its management team. This event marks the fourth strike on a Qatari vessel within the region over the current month.",
+  "take": "Security incidents along this crucial trade corridor raise risks for global energy transit and maritime safety. Observers will monitor how international bodies and regional leaders respond to these repeated maritime disruptions.",
+  "stat": "4",
+  "statLabel": "Number of incidents involving Qatari gas carriers this month",
+  "label": "What to watch",
+  "art": "ship",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "qatari-lng-vessel-hit-by-unknown-objects-2026-12-29",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798527175511
+ },
+ {
+  "tag": "Global · Climate",
+  "title": "Climate change drove most extreme weather events in 2026, report shows",
+  "hook": "A new global study reveals climate change worsened 19 of 24 major weather events analysed in 2026.",
+  "body": "A report by World Weather Attribution found that human-induced climate change made the vast majority of studied weather events more severe or likely. The year is tracking as the warmest or second-warmest on record, with global temperatures temporarily passing key thresholds. Researchers noted that natural phenomena like El Nino only partially explained the patterns, acting upon a planet already heated by fossil fuel emissions. Extreme heatwaves, severe floods and destructive fires impacted multiple continents throughout the period.",
+  "take": "The findings show that rising global temperatures are supercharging natural weather cycles into severe crises. While better local planning can reduce risks, experts warn that only cutting emissions will stop hazards from outpacing human adaptation.",
+  "stat": "19",
+  "statLabel": "Out of 24 extreme weather events linked to climate change in a recent study",
+  "label": "What to watch",
+  "art": "thermo",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "climate",
+  "id": "climate-change-drove-most-extreme-weather-events-2026-12-29",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798527115511
+ },
+ {
+  "tag": "Cuba · Protests",
+  "title": "Thousands march in Havana against US military strikes",
+  "hook": "Thousands of Cubans have taken to the streets alongside President Miguel Díaz-Canel to protest US attacks.",
+  "body": "Crowds gathered in the capital to speak out against recent US military actions. President Miguel Díaz-Canel joined the demonstration and stated that the nation would protect itself against any future hostility. The march took place on 29 Dec 2026.",
+  "take": "Demonstrations like this highlight ongoing diplomatic tensions and local resistance to foreign intervention. Observers will watch how regional relations develop following these security escalations.",
+  "stat": "29 Dec",
+  "statLabel": "Date of the demonstration in Havana",
+  "label": "Why this matters",
+  "art": "flagpole",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "conflict",
+  "id": "thousands-march-in-havana-against-us-military-2026-12-29",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798527055511
+ }
+]
