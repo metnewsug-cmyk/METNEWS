@@ -1,0 +1,137 @@
+[
+ {
+  "tag": "Spain · Migration",
+  "title": "Over 5,700 deaths recorded by rights group along Spanish migration routes",
+  "hook": "A migration rights group reports that more than 5,700 people have died attempting to reach Spain this year.",
+  "body": "Caminando Fronteras documented 5,735 deaths through 15 December, noting that most occurred on the dangerous Atlantic route to the Canary Islands. The report highlights a dramatic rise in fatalities among departures from The Gambia. Meanwhile, data from Spain's Interior Ministry shows 29,081 arrivals on the Canary Islands between January and November.",
+  "take": "The high death toll highlights the severe risks of Atlantic migration corridors as European nations tighten border controls. Authorities face mounting political pressure to address the arrivals while managing new asylum rules.",
+  "stat": "5,735",
+  "statLabel": "Total migrant deaths documented by Caminando Fronteras through 15 December",
+  "label": "What this means next",
+  "art": "ship",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "politics",
+  "id": "over-5-700-deaths-recorded-by-rights-2026-12-29",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798582428412
+ },
+ {
+  "tag": "South Sudan · Aid",
+  "title": "MSF halts South Sudan clinics following armed staff attacks",
+  "hook": "Doctors Without Borders pauses services at two South Sudan facilities for six weeks after armed threats against staff.",
+  "body": "Doctors Without Borders paused work at two southeastern clinics after staff members faced armed threats and harassment. The French humanitarian organisation condemned two separate incidents that took place on 28 November and 18 December. Operations will remain on hold for a minimum of six weeks while leaders seek credible security guarantees from local authorities. Ongoing clashes between government troops and opposition fighters have heavily disrupted aid delivery and medical services across the region.",
+  "take": "The suspension leaves vulnerable communities without vital healthcare as the nation grapples with widespread conflict and severe hunger crises. It highlights the growing dangers faced by humanitarian workers in volatile regions across East Africa.",
+  "stat": "six weeks",
+  "statLabel": "Duration of the clinic suspension announced by MSF",
+  "label": "Why this matters",
+  "art": "health",
+  "aud": [
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "east",
+  "c": "South Sudan",
+  "sub": "tragedy",
+  "id": "msf-halts-south-sudan-clinics-following-armed-2026-12-29",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798582308412
+ },
+ {
+  "tag": "Cuba · Military",
+  "title": "Cuba's civil defence doctrine revived following US strikes",
+  "hook": "Following American airstrikes on Havana, Cuban leaders have placed renewed emphasis on a historic military strategy that enlists every citizen in national defence.",
+  "body": "After American warplanes struck the capital, authorities urged the public to stay alert while maintaining regular work schedules. President Miguel Diaz-Canel previously visited local defence zones to review combat readiness under the historic War of the Whole People strategy. The framework relies on decentralized neighbourhood networks and militias designed to resist foreign intervention. Meanwhile, Washington has indicated that further military actions remain possible against the Caribbean island.",
+  "take": "The revival of this nationwide civil defence strategy highlights deepening tensions between Washington and Havana. Analysts note that while the island faces severe economic strains, the state's deeply entrenched mobilisation structures aim to complicate any potential foreign military campaign.",
+  "stat": "60,000",
+  "statLabel": "Active personnel in Cuba's armed forces following previous downsizing.",
+  "label": "Why this matters",
+  "art": "helmet",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "conflict",
+  "id": "cuba-s-civil-defence-doctrine-revived-following-2026-12-29",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798582248412
+ },
+ {
+  "tag": "Kashmir · Avalanche",
+  "title": "Driver pulled alive from snow after four days in Kashmir",
+  "hook": "A motorist has been found breathing beneath an avalanche in Drass following a four-day search.",
+  "body": "Emergency crews pulled the driver from the snow after four days trapped beneath avalanche debris in Indian-administered Drass. Severe blizzards and avalanches have claimed 23 lives across Jammu and Kashmir. Meanwhile, large numbers of visitors are still stranded in the area.",
+  "take": "Extreme weather events continue to threaten remote mountain communities and travellers alike. Infrastructure resilience and rapid emergency response remain critical during heavy winter storms.",
+  "stat": "23",
+  "statLabel": "People killed by heavy snowfall and avalanches across Jammu and Kashmir",
+  "label": "Why this matters",
+  "art": "mountain",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "climate",
+  "id": "driver-pulled-alive-from-snow-after-four-2026-12-29",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798582188412
+ },
+ {
+  "tag": "US · Severe Weather",
+  "title": "Four dead as winter storm pummels US East Coast",
+  "hook": "Four people have died and over 600,000 customers lost power after a powerful bomb cyclone struck the United States East Coast.",
+  "body": "Three people died in Virginia and West Virginia after falling trees struck them, including a highway worker. A fourth person died near New York City when a tree crashed onto a vehicle. The storm dumped feet of snow in some areas, closing major highways and stranding travellers. Meanwhile, the West Coast is bracing for more severe weather and heavy rainfall as the year ends.",
+  "take": "Extreme weather continues to cause severe travel disruption and power outages across North America. Forecasters warn that the West Coast now faces prolonged heavy rainfall and potential flooding.",
+  "stat": "600,000",
+  "statLabel": "Customers without power in the region",
+  "label": "What to watch",
+  "art": "thermo",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "climate",
+  "id": "four-dead-as-winter-storm-pummels-us-2026-12-29",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798582368412
+ },
+ {
+  "tag": "Argentina · Economy",
+  "title": "Argentina raises price of investor citizenship scheme",
+  "hook": "Buenos Aires has increased the cost of its investment-for-citizenship scheme and introduced new residency rules.",
+  "body": "The South American government has lifted the price of its golden passport scheme from $350,000 to $500,000. Officials outlined the changes in a bulletin, adding fresh legal residency demands for applicants. Investors can gain citizenship either by paying the increased treasury fee or by purchasing $1m in zero-interest seven-year government bonds. President Javier Milei aims to draw foreign capital into the nation through business-friendly policies.",
+  "take": "The adjustment highlights efforts by the administration to court wealthy backers and boost foreign funding. Similar residency-by-investment models remain a subject of global debate regarding wealth migration and national security.",
+  "stat": "$500,000",
+  "statLabel": "New cost of the investment-for-citizenship scheme",
+  "label": "Why this matters",
+  "art": "passport",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "economy",
+  "id": "argentina-raises-price-of-investor-citizenship-scheme-2026-12-29",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798582128412
+ }
+]
