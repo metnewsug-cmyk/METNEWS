@@ -1,0 +1,139 @@
+[
+ {
+  "tag": "Germany · Disaster",
+  "title": "Two dead and several missing after building collapses in western Germany",
+  "hook": "A residential building collapse in Leverkusen leaves two people dead and several others missing as rescue teams search the rubble.",
+  "body": "A four-storey residential block collapsed in the Alkenrath district of Leverkusen early on Monday. Emergency services pulled three people alive from the debris, while a fourth person escaped unaided. Authorities estimate that 16 people were inside the structure when it came down. Roughly 300 rescue workers deployed to the site, where teams established verbal contact with some of those trapped. Police and investigators have launched an inquiry to determine the cause of the disaster.",
+  "take": "The incident highlights the dangers of sudden structural failures in urban residential areas. Investigators are examining whether external factors or technical issues caused the blast and subsequent collapse.",
+  "stat": "300",
+  "statLabel": "Emergency workers deployed to the collapse site",
+  "label": "What to watch",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "conflict",
+  "id": "two-dead-and-several-missing-after-building-2026-12-29",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798522362478
+ },
+ {
+  "tag": "US · Storms",
+  "title": "Severe storm claims three lives and strands drivers on US East Coast",
+  "hook": "A powerful weather system brought heavy snow and fallen trees to the US East Coast, leaving three people dead and disrupting post-holiday travel.",
+  "body": "A severe storm knocked down power lines and trees across the US East Coast after the Christmas holiday. Falling trees killed two people in rural Virginia and another man in a New York suburb when a tree struck his vehicle. Heavy snowfall caused massive traffic jams, trapping motorists for hours on highways in western Virginia. Meanwhile, authorities declared a state of emergency across New Jersey due to rising flood risks from heavy rains.",
+  "take": "Extreme weather events continue to disrupt infrastructure and travel across North America, driven in part by strong seasonal climate patterns. Communities in the path of the next expected Pacific system face further heavy snowfall and potential blizzard conditions.",
+  "stat": "three",
+  "statLabel": "people killed by falling trees during the severe weather",
+  "label": "What this means next",
+  "art": "thermo",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "climate",
+  "id": "severe-storm-claims-three-lives-and-strands-2026-12-29",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798522302478
+ },
+ {
+  "tag": "Malaysia · Politics",
+  "title": "Malaysia's PM Anwar reshuffles cabinet, offers Zahid new post",
+  "hook": "Malaysian Prime Minister Anwar Ibrahim has removed Ahmad Zahid Hamidi as deputy prime minister in a bid to stabilise his administration following political turmoil.",
+  "body": "Prime Minister Anwar Ibrahim announced a cabinet reshuffle on Tuesday after a week of political tension sparked by Barisan Nasional withdrawing support. Anwar offered Ahmad Zahid the role of Minister in the prime minister's department while keeping Fadillah Yusof as the sole deputy prime minister. The restructuring also increased the cabinet presence of parties from Sarawak state on Borneo. Appointees have until Thursday to accept their new positions.",
+  "take": "The cabinet shake-up tests the fragile alliances keeping Malaysia's government afloat. Observers note that while the move could appease regional parties from Borneo, it risks deepening friction with UMNO.",
+  "stat": "29 Dec",
+  "statLabel": "Date of the cabinet reshuffle announcement in Kuala Lumpur",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "politics",
+  "id": "malaysia-s-pm-anwar-reshuffles-cabinet-offers-2026-12-29",
+  "src": "The Straits Times",
+  "url": "https://www.straitstimes.com/asia/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role",
+  "via": "wire",
+  "ts": 1798522422478
+ },
+ {
+  "tag": "Imo · Plane Crash",
+  "title": "Four die in plane crash near Owerri airport in Nigeria",
+  "hook": "An Embraer 145 aircraft travelling from Abuja to Owerri went down near the airport, leaving four people dead and one survivor.",
+  "body": "Four people lost their lives and one person survived when an XE Jet aircraft crashed outside Sam Mbakwe International Cargo Airport in Imo State. The Embraer 145, carrying five people on board, lost communication with air traffic control while approaching the runway on Monday night. The Federal Airports Authority of Nigeria deployed rescue teams to the site at the Logara axis and sent the survivor to the Air Force Hospital. Authorities have not yet established the identities of the deceased and are investigating the incident.",
+  "take": "Tragic air accidents highlight the constant need for strict aviation safety enforcement and swift emergency response protocols across the region.",
+  "stat": "4",
+  "statLabel": "People who died in the crash near Owerri",
+  "label": "What to watch",
+  "art": "plane",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "west",
+  "c": "Nigeria",
+  "sub": "tragedy",
+  "id": "four-die-in-plane-crash-near-owerri-2026-12-29",
+  "src": "Premium Times",
+  "url": "https://www.premiumtimesng.com/business/business-news/935370-four-dead-one-injured-as-aircraft-crashes-in-imo.html",
+  "via": "wire",
+  "ts": 1798522242478
+ },
+ {
+  "tag": "Asia · Markets",
+  "title": "Asian stock markets advance despite US military actions targeting Cuba",
+  "hook": "Equities across major Asian exchanges moved higher in morning trading, overlooking recent US military strikes in the Caribbean.",
+  "body": "Key stock exchanges in Asia advanced during morning sessions following negative closes on Wall Street. Taiwan led regional gains with its benchmark rising up to 2.1 percent, while South Korea saw an increase of 1.6 percent. Japanese equities also moved upward by as much as 1.1 percent. Meanwhile, indexes in Hong Kong and Shanghai opened with modest gains.",
+  "take": "Traders viewed the geopolitical escalation as separate from vital energy supply routes, allowing risk assets to recover. However, ongoing uncertainty surrounding foreign policy continues to create caution for investors heading into the new year.",
+  "stat": "2.1%",
+  "statLabel": "Gain seen on Taiwan's Taiex index during morning trading on Tuesday",
+  "label": "Why this matters",
+  "art": "chart",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "economy",
+  "id": "asian-stock-markets-advance-despite-us-military-2026-12-29",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798522122478
+ },
+ {
+  "tag": "Ogun · Road Safety",
+  "title": "Ogun Governor Orders Probe And Speed Bumps After Sagamu Crash",
+  "hook": "Ogun State Governor Dapo Abiodun has ordered a probe into a fatal crash in Sagamu and directed the building of speed bumps.",
+  "body": "Governor Dapo Abiodun reacted to a deadly road crash in Sagamu by setting up an investigative panel. He instructed the Ministry of Works to build speed bumps along Oba Erinwole Road to slow down drivers. He also stated that approval is secured to build a flyover at the Sagamu-Benin Expressway intersection to ease traffic and boost safety.",
+  "take": "The new infrastructure steps aim to curb reckless driving and reduce accidents on busy Ogun State routes. Better road planning helps protect both pedestrians and motorists as officials push for stricter traffic compliance.",
+  "stat": "Sagamu",
+  "statLabel": "Location of the fatal road accident and planned safety upgrades",
+  "label": "What this means next",
+  "art": "car",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "west",
+  "c": "Nigeria",
+  "sub": "tragedy",
+  "id": "ogun-governor-orders-probe-and-speed-bumps-2026-12-29",
+  "src": "Premium Times",
+  "url": "https://www.premiumtimesng.com/promoted/935367-abiodun-orders-probe-into-sagamu-fatal-accident-directs-construction-of-speed-breakers.html",
+  "via": "wire",
+  "ts": 1798522182478
+ }
+]
