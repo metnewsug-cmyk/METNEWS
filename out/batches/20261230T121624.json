@@ -1,0 +1,49 @@
+[
+ {
+  "tag": "UAE · Hijacking Trial",
+  "title": "UAE orders trial for flydubai co-pilot over hijacking plot",
+  "hook": "A flydubai co-pilot faces trial in the UAE for allegedly attempting to crash a passenger jet into Israel.",
+  "body": "The United Arab Emirates attorney general ordered the criminal trial on Wednesday. Prosecutors claim the unnamed co-pilot tried to kill civilians by hijacking a Dubai to Tel Aviv flight in September. He allegedly attacked the captain with an axe, causing the aircraft to plunge 4,900 metres before passengers and crew subdued him. Investigators also recovered videos allegedly created to promote al-Qaeda.",
+  "take": "The case highlights aviation security risks and deep political ties in the region. Authorities will now present their evidence in court as legal proceedings move forward.",
+  "stat": "4,900",
+  "statLabel": "metres the aircraft plunged during the cockpit struggle",
+  "label": "What this means next",
+  "art": "plane",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "uae-orders-trial-for-flydubai-co-pilot-2026-12-30",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798632984210
+ },
+ {
+  "tag": "Mogadishu · Football",
+  "title": "Match in Mogadishu halted after violent clashes lead to player death",
+  "hook": "A football match in Mogadishu was abandoned following fan clashes and police intervention, resulting in a player's death.",
+  "body": "Young Somali footballer Ahmed Zakariye died following fan violence during a match in Mogadishu. Supporters threw stones at the stadium, prompting police to deploy tear gas. Officials abandoned the fixture during stoppage time. The precise circumstances surrounding the fatality remain unclear.",
+  "take": "Tragic incidents at sporting events highlight critical security challenges for local leagues. Ensuring fan safety remains a vital priority for stadium organisers across the region.",
+  "stat": "30 Dec",
+  "statLabel": "Date the incident and match report were published",
+  "label": "Why this matters",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "east",
+  "c": "Somalia",
+  "sub": "tragedy",
+  "id": "match-in-mogadishu-halted-after-violent-clashes-2026-12-30",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798632924210
+ }
+]
