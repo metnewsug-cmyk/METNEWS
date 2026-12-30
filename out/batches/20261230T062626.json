@@ -1,0 +1,73 @@
+[
+ {
+  "tag": "Arizona · Aviation",
+  "title": "Two F-16 fighter jets collide on Arizona airport tarmac",
+  "hook": "Two fighter jets crashed into each other on an airport ground in the United States, sparking fires that emergency crews quickly put out.",
+  "body": "The incident took place at Tucson International airport in Arizona after one aircraft struck the tail of another while taxiing. Both pilots managed to escape without visible injuries, and emergency teams rushed to extinguish the resulting fires. Officials stated that the planes belonged to a pilot training unit based at the airport. The Federal Aviation Administration announced plans to investigate the collision.",
+  "take": "Airport operations faced disruptions following the collision, with airlines warning passengers about potential delays and cancellations. Investigators will examine air traffic control instructions to determine the exact cause of the runway accident.",
+  "stat": "1pm",
+  "statLabel": "Local time when the tarmac collision occurred",
+  "label": "What to watch",
+  "art": "plane",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "tech",
+  "id": "two-f-16-fighter-jets-collide-on-2026-12-30",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798611986906
+ },
+ {
+  "tag": "Nigeria · Accident",
+  "title": "Over Forty Dead in Central Nigeria Truck Crash",
+  "hook": "A devastating truck crash in central Nigeria leaves dozens dead and many more injured after the vehicle overturns.",
+  "body": "At least 41 people lost their lives when a truck crashed in Niger state. The vehicle carried livestock, cargo, and more than 100 passengers at the time of the incident. Initial investigations suggest excessive speed and a loss of driver control caused the crash on Monday. Over 70 survivors sustained injuries and received medical attention following the disaster.",
+  "take": "Tragically high passenger tolls on commercial transport vehicles highlight ongoing safety challenges on regional roads. Such incidents underline the urgent need for stricter enforcement of transport regulations to protect travellers across the continent.",
+  "stat": "41",
+  "statLabel": "People killed in the Niger state truck crash",
+  "label": "Why this matters",
+  "art": "globe",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "west",
+  "c": "Nigeria",
+  "sub": "tragedy",
+  "id": "over-forty-dead-in-central-nigeria-truck-2026-12-30",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798611926906
+ },
+ {
+  "tag": "Sudan · Conflict",
+  "title": "Sudan conflict causes massive displacement and severe hunger",
+  "hook": "A UN report details the heavy toll of Sudan's ongoing war, highlighting soaring drone casualties and widespread food shortages.",
+  "body": "The conflict between Sudan's military and the Rapid Support Forces has driven a severe humanitarian crisis. Drone attacks caused more than 1,630 civilian deaths from January to October. Nearly 8.7 million people remain displaced within the country. Food costs have risen sharply, and 33.7 million people require aid.",
+  "take": "The ongoing crisis threatens regional stability and tests international aid efforts as millions face acute food shortages.",
+  "stat": "33.7m",
+  "statLabel": "People requiring humanitarian assistance in Sudan",
+  "label": "Why this matters",
+  "art": "shield",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "east",
+  "c": "Sudan",
+  "sub": "tragedy",
+  "id": "sudan-conflict-causes-massive-displacement-and-severe-2026-12-30",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798611866906
+ }
+]
