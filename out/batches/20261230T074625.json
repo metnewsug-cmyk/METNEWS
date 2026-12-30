@@ -1,0 +1,138 @@
+[
+ {
+  "tag": "US · Cuba Strikes",
+  "title": "US talks with Cuba daily after strikes draw global backlash",
+  "hook": "Washington maintains regular contact with Cuban officials following a controversial military strike in Havana that sparked widespread international condemnation.",
+  "body": "President Donald Trump revealed that Secretary of State Marco Rubio is holding frequent talks with Cuban figures following Monday's bombing of a shipyard in Havana. Washington defended the raid as a necessary defense of US territory against potential drone threats, though critics and international leaders questioned the justification. Russia, China, and UN Secretary General António Guterres condemned the operation as a violation of international law. European allies including France, Germany, and the UK also voiced concern over the military action.",
+  "take": "The military action exposes deep divisions between Washington and its traditional European allies over international rules. How the ongoing diplomatic contacts between the US and Cuba develop will shape regional stability and future security pressures in the hemisphere.",
+  "stat": "Monday",
+  "statLabel": "Day of the US precision strike on a shipyard in Havana",
+  "label": "What to watch",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "conflict",
+  "id": "us-talks-with-cuba-daily-after-strikes-2026-12-30",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798616785884
+ },
+ {
+  "tag": "Florida · Arrest",
+  "title": "US Mother Arrested After Leaving Baby in Running Car",
+  "hook": "A mother faces arrest in Florida after authorities rescue an infant left alone inside a locked vehicle.",
+  "body": "Emergency responders rescued a one-year-old child from a locked and running vehicle in Florida after a bystander notified police. The infant remained unattended for more than 40 minutes while the parent went shopping. Officers later arrested the mother, who stated she had only stepped away for 20 minutes.",
+  "take": "Incidents involving children left unattended in vehicles draw intense scrutiny over public safety and child welfare laws. Authorities continue to urge vigilance regarding the severe risks of leaving young children alone in cars.",
+  "stat": "40",
+  "statLabel": "Minutes the infant was left alone inside the locked vehicle",
+  "label": "Why this matters",
+  "art": "car",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "us-mother-arrested-after-leaving-baby-in-2026-12-30",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798616725884
+ },
+ {
+  "tag": "Nevis · Economy",
+  "title": "Nevis debates massive crypto-backed luxury development project",
+  "hook": "A Belgian investor's plan to build a futuristic coastal enclave on Nevis triggers intense debate among residents and landowners.",
+  "body": "Belgian crypto investor Olivier Janssens aims to build a luxury development called Destiny on the south coast of Nevis. The project would operate as a Special Sustainability Zone featuring tax exemptions and a private civil code. Nevis Premier Mark Brantley backs the plan as a solution to looming economic challenges on the island of 13,000 people. However, public opposition is mounting as residents question the terms and local landowners refuse to sell their property.",
+  "take": "The project highlights tensions between attracting foreign investment and protecting local interests. As the government navigates economic pressures following its citizenship-by-investment programme, the outcome of the Destiny proposal will set a precedent for future development.",
+  "stat": "13,000",
+  "statLabel": "population of Nevis",
+  "label": "What this means next",
+  "art": "money",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "economy",
+  "id": "nevis-debates-massive-crypto-backed-luxury-development-2026-12-30",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798616665884
+ },
+ {
+  "tag": "Gaza · Conflict",
+  "title": "A year of survival and contradictions in Gaza",
+  "hook": "A Gaza correspondent reflects on daily life under a fragile ceasefire, where rare luxury items sit alongside severe shortages.",
+  "body": "Residents in the Gaza Strip navigate profound contradictions under an ongoing conflict and a nominal ceasefire. While items such as blueberries and protein drinks occasionally appear in markets, basic necessities like eggs, medical spare parts, and plumbing supplies remain heavily restricted. Thousands of families continue to live in plastic tents, struggling with flooded shelters and a persistent hunger crisis affecting over a million people. More than 1,800 individuals have died since the ceasefire started in October 2025, while communities still attempt to maintain moments of normalcy amid widespread destruction.",
+  "take": "The situation in Gaza highlights the stark contrast between superficial signs of commerce and the grim reality of ongoing humanitarian hardship. Observers outside the territory often misinterpret the availability of select goods as an end to the crisis, ignoring the broader struggle for basic survival.",
+  "stat": "1,800",
+  "statLabel": "People killed since the ceasefire began in October 2025",
+  "label": "Why this matters",
+  "art": "globe",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "a-year-of-survival-and-contradictions-in-2026-12-30",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798616605884
+ },
+ {
+  "tag": "Peru · Climate",
+  "title": "Peru sends helicopters to rescue people trapped by intense El Nino rains",
+  "hook": "Helicopters are deployed across Peru to reach residents stranded by severe floods and landslides.",
+  "body": "Authorities in Peru have launched helicopter rescues for citizens trapped by weeks of severe downpours, floods and landslides. These extreme weather events are tied to the strongest El Nino ever recorded. Over 100 individuals have lost their lives in two massive landslides, and hundreds more face hardship.",
+  "take": "Extreme climate patterns continue to disrupt communities and infrastructure globally. Monitoring these severe weather events helps us understand the growing toll of climate change worldwide.",
+  "stat": "100",
+  "statLabel": "People killed in two major landslides",
+  "label": "Why this matters",
+  "art": "suncloud",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "climate",
+  "id": "peru-sends-helicopters-to-rescue-people-trapped-2026-12-30",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798616545884
+ },
+ {
+  "tag": "Scotland · Festivals",
+  "title": "Edinburgh lights up as Viking squads lead Hogmanay parade",
+  "hook": "Huge crowds filled the Scottish capital to witness thousands of fire-bearing marchers launch the New Year festivities.",
+  "body": "Masses of spectators lined the streets of Edinburgh as roughly 15,000 people carrying torches marched through the urban centre. Modern-day Viking groups headed the procession, which marks the traditional start of the local Hogmanay celebrations. The annual event drew large crowds eager to watch the fiery spectacle unfold on 30 Dec 2026.",
+  "take": "Large cultural spectacles draw global tourists and showcase local heritage traditions. Such historic celebrations highlight how communities welcome the new year with unique public displays.",
+  "stat": "15,000",
+  "statLabel": "torchbearers marching through Edinburgh streets",
+  "label": "Why this matters",
+  "art": "flame",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "life",
+  "wr": "europe",
+  "id": "edinburgh-lights-up-as-viking-squads-lead-2026-12-30",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798616485884
+ }
+]
