@@ -1,0 +1,25 @@
+[
+ {
+  "tag": "Google · AI Security",
+  "title": "Hackers steal AI model code from Google in cyberattack",
+  "hook": "Google revealed that hackers accessed source material for two artificial intelligence models by exploiting staff credentials.",
+  "body": "The US technology firm stated that an intruder obtained program copies relating to Gemini 4 Hydrogen and Gemini 4 Carbon. Officials noted that user information and training data remained safe from unauthorised viewing. The company has notified law enforcement agencies while continuing its internal inquiries into the incident. Experts have expressed worry regarding the exact nature of the stolen material and system safety standards.",
+  "take": "Security specialists are pressing for details on whether core parameters were compromised, which could bypass safety controls. This event highlights growing anxieties around the protection of advanced machine learning systems.",
+  "stat": "2",
+  "statLabel": "AI models targeted in the security breach",
+  "label": "What to watch",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "hackers-steal-ai-model-code-from-google-2026-12-30",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798622653841
+ }
+]
