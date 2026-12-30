@@ -1,0 +1,137 @@
+[
+ {
+  "tag": "UN · Cuba",
+  "title": "UN Security Council clashes over US military attack on Cuba",
+  "hook": "The United Nations Security Council held an emergency session following a US military strike on a drone site in Cuba.",
+  "body": "The UN secretary-general labelled the raid unlawful during Tuesday's gathering. Washington defended the operation as necessary to guard against regional threats. China and Russia joined other nations in criticising the military action. Havana strongly denied posing any danger to the United States.",
+  "take": "The fiery exchange highlights deep divisions among global powers over international law and sovereignty. Tensions in the region remain high as diplomatic ties sever.",
+  "stat": "28 Dec",
+  "statLabel": "Date of the military action mentioned by the UK envoy",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "conflict",
+  "id": "un-security-council-clashes-over-us-military-2026-12-30",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798589413048
+ },
+ {
+  "tag": "Ukraine · Conflict",
+  "title": "Zelenskyy warns of planned New Year missile attack",
+  "hook": "Ukrainian leader warns of a massive missile strike before a US-brokered holiday truce, as officials urge residents to store water.",
+  "body": "Ukrainian President Volodymyr Zelenskyy stated that Moscow has gathered roughly 70 missiles ahead of a planned 48-hour ceasefire due to start on Wednesday at 21:01 GMT. The warning arrived as Kyiv utility operators urged citizens to store three days of water during rolling blackouts reaching 21 hours daily. Meanwhile, both nations confirmed a 700-for-700 prisoner exchange scheduled across Wednesday and Thursday following talks in Abu Dhabi. Separate strikes in Zaporizhzhia killed at least three individuals and injured eight more, according to regional police reports.",
+  "take": "This escalation underscores the fragility of holiday truces and the heavy toll on civilian infrastructure. While the prisoner swap offers a rare humanitarian breakthrough, deep political divisions and ongoing military operations signal that a lasting resolution remains distant.",
+  "stat": "70",
+  "statLabel": "Missiles reported ready by Ukrainian intelligence before the holiday truce",
+  "label": "Why this matters",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "conflict",
+  "id": "zelenskyy-warns-of-planned-new-year-missile-2026-12-30",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798589353048
+ },
+ {
+  "tag": "England · Football",
+  "title": "Manchester City slip after Everton draw as Leeds thump Hull 5-0",
+  "hook": "Manchester City missed a chance to put pressure on Arsenal following a goalless draw at Everton in the Premier League.",
+  "body": "Manchester City failed to break down Everton during a 0-0 stalemate, leaving Arsenal with an opportunity to extend their lead at the top of the table. City manager Enzo Maresca dropped goalkeeper Gianluigi Donnarumma for the match, giving Geronimo Rulli his Premier League debut. Elsewhere, Tottenham and Brighton played out a 1-1 draw after early goals from Omar Marmoush and Charalampos Kostoulas. Meanwhile, Leeds United climbed into the top four with a resounding 5-0 victory away against Hull.",
+  "take": "The reigning champions continue to struggle for consistency amid ongoing off-field issues. Every dropped point alters the shape of the title race as the season enters a busy period.",
+  "stat": "0-0",
+  "statLabel": "Scoreline of the match between Everton and Manchester City",
+  "label": "Why this matters",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "wr": "europe",
+  "id": "manchester-city-slip-after-everton-draw-as-2026-12-30",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798589293048
+ },
+ {
+  "tag": "USA · Cuba",
+  "title": "Inside the US decision to launch air strikes against Cuba",
+  "hook": "Top American officials lined up to defend recent air strikes on Havana, but questions remain over their precise influence on the decision.",
+  "body": "US air strikes recently hit port warehouses in Havana, drawing international condemnation and prompting Cuba to cut diplomatic ties. President Donald Trump ordered the military action, standing alongside Secretary of State Marco Rubio and Defense Secretary Pete Hegseth during a televised address. While final authority rests with the president, both advisers played central roles in shaping foreign policy and military strategy. Experts note that Rubio balanced diplomatic duties with his role as national security adviser, while Hegseth directed Pentagon planning through Southern Command.",
+  "take": "The operation highlights how top civilian leaders coordinate military action and diplomacy during a crisis. As international debate continues over the legality of the strikes, the long-term diplomatic fallout for the region remains uncertain.",
+  "stat": "48",
+  "statLabel": "hours required for presidential notification to Congress under the War Powers Resolution",
+  "label": "Why this matters",
+  "art": "capitol",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "conflict",
+  "id": "inside-the-us-decision-to-launch-air-2026-12-30",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798589233048
+ },
+ {
+  "tag": "Iran · Seoul Naval",
+  "title": "Iran warns South Korea over naval expansion near strategic strait",
+  "hook": "Tehran has cautioned Seoul that it faces full accountability for widening its naval presence near vital Gulf shipping lanes.",
+  "body": "Lawmakers in Seoul voted to prolong the mandate of a military detachment and push its patrols into waters south of Oman. Officials stated the mission aims to protect commercial vessels and counter rising piracy risks linked to regional disruptions. Tehran condemned the move as a breach of global rules that feeds into Washington's hostility. Opposition politicians at home also expressed concern that the mandate could drag the country into foreign conflicts.",
+  "take": "The standoff highlights how maritime security and energy supply lines in the Gulf remain deeply tied to broader geopolitical frictions. With heavy reliance on imported crude passing through the waterway, economic stability for Seoul stays closely linked to regional developments.",
+  "stat": "395",
+  "statLabel": "Personnel cap for the deployed naval unit",
+  "label": "Why this matters",
+  "art": "ship",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "iran-warns-south-korea-over-naval-expansion-2026-12-30",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798589173048
+ },
+ {
+  "tag": "Israel · Detention",
+  "title": "Palestinian-American father detained in Israeli prison without trial",
+  "hook": "A US citizen visiting family in Jerusalem remains locked inside an Israeli military facility without formal charges.",
+  "body": "Hatem Mohtaseb was heading back to the United States when security forces intercepted and arrested him. He is currently detained inside Ofer prison, a facility known for harsh conditions. His spouse states that family members have lost all contact with him since authorities took him into custody.",
+  "take": "This case highlights the growing consular challenges for dual nationals caught in regional security sweeps. Observers will monitor how diplomatic channels respond to the prolonged detention without trial.",
+  "stat": "29 Dec",
+  "statLabel": "Date the report was published detailing the ongoing detention",
+  "label": "Why this matters",
+  "art": "gavel",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "palestinian-american-father-detained-in-israeli-prison-2026-12-30",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798589113048
+ }
+]
