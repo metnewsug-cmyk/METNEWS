@@ -1,0 +1,48 @@
+[
+ {
+  "tag": "Cuba · Conflict",
+  "title": "Cubans rally and face uncertainty after US attack on Havana",
+  "hook": "Thousands of residents have marched in Havana following US air strikes, while leaders vow defiance and reject claims of ongoing talks.",
+  "body": "President Miguel Diaz-Canel slammed the recent US military action on a naval shipyard and port as unlawful. Thousands of citizens later gathered at Anti-Imperialist Square to protest the assault. Washington maintains that discussions are happening to resolve the crisis, but Cuban officials deny any structured dialogue is taking place. The strikes caused a brief blackout in the capital and left residents grappling with widespread anxiety.",
+  "take": "The confrontation tests the resilience of Cuba's leadership amid severe economic pressure and a dire humanitarian situation. Observers are watching to see if diplomatic channels can open or if tensions will escalate further.",
+  "stat": "2 hours",
+  "statLabel": "Power outage duration in Havana following the initial attack",
+  "label": "What to watch",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "conflict",
+  "id": "cubans-rally-and-face-uncertainty-after-us-2026-12-31",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798675674713
+ },
+ {
+  "tag": "US · Tech Regulation",
+  "title": "Snap agrees to settle US child safety probe for up to $500m",
+  "hook": "The owner of Snapchat will pay up to $500m to resolve an investigation by 38 US states into youth safety.",
+  "body": "Snap Inc has reached a settlement with dozens of US attorneys general over claims that its application caused harm to young people. The company will initially pay $350m, with payments spread across eight years. Under the terms, Snap will introduce new parental controls, screen-time limits and age checks for teenage users. Cosmetic filter bans and nighttime restrictions are also part of the deal, which takes effect on 1 February 2027.",
+  "take": "This settlement highlights the mounting legal pressure technology firms face regarding adolescent mental health. As major platforms adopt stricter controls and time caps, industry standards around youth digital safety are shifting globally.",
+  "stat": "$500m",
+  "statLabel": "maximum settlement amount agreed by Snap Inc",
+  "label": "Why this matters",
+  "art": "phone",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "tech",
+  "id": "snap-agrees-to-settle-us-child-safety-2026-12-31",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798675734713
+ }
+]
