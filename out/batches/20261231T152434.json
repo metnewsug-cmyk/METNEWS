@@ -1,0 +1,68 @@
+[
+ {
+  "tag": "England · Football",
+  "title": "Mainoo says Manchester United have clicked under Pochettino",
+  "hook": "Midfielder Kobbie Mainoo believes Manchester United are finally responding to Mauricio Pochettino's methods.",
+  "body": "Following a slow start under their new coach, the club secured consecutive home victories over the Christmas period without conceding a goal. Mainoo highlighted the importance of uninterrupted training time during a rare stretch without midweek fixtures. The team shifted toward a more energetic pressing style compared to previous approaches. Despite climbing the table, the squad faces a demanding schedule ahead.",
+  "take": "Consecutive victories provide a timely boost for the squad as a demanding fixture list approaches. Maintaining this momentum will be crucial for their progress.",
+  "stat": "10",
+  "statLabel": "Matches played under the current head coach",
+  "label": "What this means next",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "sports",
+  "wr": "europe",
+  "id": "mainoo-says-manchester-united-have-clicked-under-2026-12-31",
+  "src": "BBC Sport",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798730674963
+ },
+ {
+  "tag": "US · Auto Industry",
+  "title": "US bans Chinese cars and tech until 2042 in major legislative move",
+  "hook": "President Donald Trump signed a law blocking Chinese motor vehicles and technology from the US until 2042.",
+  "body": "US lawmakers pushed the legislation forward to shield domestic carmakers from competition. The new rules also apply to vehicles originating from North Korea, Iran and Russia. Proponents argued that state-backed Chinese manufacturers pose an existential threat and collect sensitive data. Beijing slammed the decision as a protectionist measure that weaponises economic issues. Existing tariffs have already made Chinese vehicles prohibitively expensive in the country.",
+  "take": "The legislation locks Chinese carmakers out of the US market for decades, though existing steep tariffs already limited sales. While largely symbolic, the move could increase trade tensions between Washington and Beijing.",
+  "stat": "2042",
+  "statLabel": "The year until which Chinese cars and related tech are banned from the US",
+  "label": "What this means next",
+  "art": "car",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "economy",
+  "id": "us-bans-chinese-cars-and-tech-until-2026-12-31",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798730614963
+ },
+ {
+  "tag": "US · Treasury Yields",
+  "title": "US Treasury yields spike above 5.1 percent as oil rallies on Iran report",
+  "hook": "U.S. government borrowing costs surged on Thursday after a media report revealed potential military action.",
+  "body": "The benchmark 10-year Treasury note climbed past 5.1 percent following news that officials weighed fresh strikes in Iran. Crude oil markets jumped roughly 6 percent as geopolitical tensions mounted near the end of the year. Shorter and longer-dated bond yields also moved higher during thin holiday trading sessions.",
+  "take": "Higher bond yields push up borrowing costs for consumers and businesses alike. Markets will monitor geopolitical developments closely as traders return to full activity.",
+  "stat": "5.177%",
+  "statLabel": "10-year Treasury yield level",
+  "label": "What this means next",
+  "art": "chart",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "economy",
+  "id": "us-treasury-yields-spike-above-5-1-2026-12-31",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+  "via": "wire",
+  "ts": 1798730554963
+ }
+]
