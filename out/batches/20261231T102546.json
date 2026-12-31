@@ -1,0 +1,70 @@
+[
+ {
+  "tag": "Global · Oil Markets",
+  "title": "Crude prices surge as fresh military action against Iran is weighed",
+  "hook": "Crude benchmarks climbed sharply on Thursday following reports that fresh military actions against Iran are under consideration.",
+  "body": "Global benchmarks moved upward on Thursday after media reports indicated the US president was reviewing potential military actions against Tehran. Brent crude advanced 4.3% to reach $87.88 per barrel, while West Texas Intermediate climbed 4.4% to $79.75. Officials noted that no final choice has been finalised yet. Tehran responded strongly, stating that threats would not force the nation to yield.",
+  "take": "Geopolitical tensions in key shipping lanes continue to drive significant volatility in global energy markets. These disruptions affect worldwide fuel costs and supply chains, putting pressure on economies everywhere.",
+  "stat": "44%",
+  "statLabel": "Projected annual gain for Brent crude, marking its largest yearly surge since 2021.",
+  "label": "Why this matters",
+  "art": "pump",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "conflict",
+  "id": "crude-prices-surge-as-fresh-military-action-2026-12-31",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+  "via": "wire",
+  "ts": 1798712746291
+ },
+ {
+  "tag": "Russia · Ukraine",
+  "title": "Russia and Ukraine begin holiday truce as prisoner swaps continue",
+  "hook": "Moscow and Kyiv have started a two-day New Year ceasefire alongside ongoing prisoner exchanges, despite active fighting.",
+  "body": "Russia and Ukraine began a two-day New Year truce following a previous Christmas ceasefire. The agreement coincides with ongoing prisoner exchanges, with another 350 captives set to be swapped on Thursday in Belarus. Both nations previously accused each other of violating the last holiday truce as heavy combat persisted. Meanwhile, diplomatic mediation efforts led by the United States continue to target a broader settlement.",
+  "take": "Short-term truces and prisoner swaps offer rare moments of relief, but deeper political disagreements remain unresolved. Observers will watch upcoming talks in Abu Dhabi to see if mediation can bridge the gap toward ending the long conflict.",
+  "stat": "350",
+  "statLabel": "Prisoners of war exchanged by each side on Thursday",
+  "label": "What to watch",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "conflict",
+  "id": "russia-and-ukraine-begin-holiday-truce-as-2026-12-31",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+  "via": "wire",
+  "ts": 1798712686291
+ },
+ {
+  "tag": "Global · Refugees",
+  "title": "UN agency reports over 4,400 dead or missing at sea in 2026",
+  "hook": "The UN Refugee Agency reveals that nearly 90 people a week died or vanished during perilous maritime crossings this year.",
+  "body": "UNHCR reports that at least 4,400 individuals perished or vanished across six major maritime corridors in 2026. Deaths on Mediterranean paths climbed by 15 percent to reach 2,233. The central Mediterranean stayed the deadliest corridor globally with 1,133 lives lost or unaccounted for. Meanwhile, South and Southeast Asia recorded 820 deaths or missing cases, driven largely by Rohingya refugees escaping persecution.",
+  "take": "These figures highlight the persistent dangers faced by displaced populations seeking safety across maritime borders. Officials stress that the reported tallies remain conservative minimums.",
+  "stat": "4,400",
+  "statLabel": "people reported dead or missing at sea across six major routes",
+  "label": "Why this matters",
+  "art": "ship",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "conflict",
+  "id": "un-agency-reports-over-4-400-dead-2026-12-31",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798712626291
+ }
+]
