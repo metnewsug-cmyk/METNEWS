@@ -1,0 +1,49 @@
+[
+ {
+  "tag": "Nigeria · Fintech",
+  "title": "Nigeria extends bank data local storage deadline to September 2027",
+  "hook": "The Central Bank of Nigeria grants banks and payment firms nine extra months to move all transaction data home.",
+  "body": "The Central Bank of Nigeria pushed the compliance deadline from January 1 to September 30, 2027. Officials previously inspected data centres in Lagos and Kano and confirmed local facilities have enough capacity. However, a separate readiness check showed some firms are still finalising contracts and testing systems. The policy requiring payment data to be stored inside the country remains unchanged. Regulators will begin verification and enforcement from October 1, 2027.",
+  "take": "The extension acknowledges the complex technical work required to shift live operations without breaking payments. It gives lenders and payment providers a vital cushion to complete migration safely before penalties kick in.",
+  "stat": "9 months",
+  "statLabel": "Extension added to the data localisation compliance deadline",
+  "label": "What this means next",
+  "art": "globe",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "west",
+  "c": "Nigeria",
+  "sub": "business",
+  "id": "nigeria-extends-bank-data-local-storage-deadline-2026-12-31",
+  "src": "TechCabal",
+  "url": "https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/",
+  "via": "wire",
+  "ts": 1798758681173
+ },
+ {
+  "tag": "USA · Diplomacy",
+  "title": "Trump names EPA head Lee Zeldin as acting UN ambassador",
+  "hook": "President Donald Trump has chosen Lee Zeldin to take on the role of acting US ambassador to the United Nations alongside his duties at the EPA.",
+  "body": "Announcing the decision on Thursday, the president stated that the appointment begins immediately. Zeldin replaces Michael Waltz, who departs on Friday to step into the role of White House press secretary. A former New York congressman and House Foreign Affairs Committee member, Zeldin is known as a loyal ally of the president and a firm supporter of Israel. He now joins a group of administration figures handling multiple government roles simultaneously.",
+  "take": "The dual appointment places additional international responsibilities on an EPA administrator who already holds significant domestic duties. Observers will watch how the administration balances global diplomacy with environmental oversight.",
+  "stat": "Friday",
+  "statLabel": "When Michael Waltz is set to leave his UN post",
+  "label": "What this means next",
+  "art": "capitol",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "trump-names-epa-head-lee-zeldin-as-2026-12-31",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+  "via": "wire",
+  "ts": 1798758741173
+ }
+]
