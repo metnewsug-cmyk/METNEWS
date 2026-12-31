@@ -1,0 +1,48 @@
+[
+ {
+  "tag": "Russia · Ceasefire",
+  "title": "Russia and Ukraine begin brief truce following prisoner swap",
+  "hook": "A short-lived New Year ceasefire has started between Russia and Ukraine after a major exchange of captives.",
+  "body": "A brief truce has begun between Russian and Ukrainian forces following an escalation of armed attacks. Both nations traded 350 captives from each side shortly before the pause in fighting began. The agreement was reached as the year drew to a close on 31 Dec 2026.",
+  "take": "Temporary halts in fighting offer brief relief to front-line areas, but long-term peace talks remain difficult. Observers will watch to see if this short pause leads to any deeper diplomatic openings.",
+  "stat": "350",
+  "statLabel": "Captives exchanged by each side before the truce",
+  "label": "What to watch",
+  "art": "dove",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "conflict",
+  "id": "russia-and-ukraine-begin-brief-truce-following-2026-12-31",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798687684190
+ },
+ {
+  "tag": "Australia · Cyber security",
+  "title": "Woolworths reveals $647m blow after massive cyber-attack",
+  "hook": "Australian retail giant Woolworths reports massive losses after a cyber-attack forced it to shut down key online services.",
+  "body": "Supermarket chain Woolworths announced $647m in losses following a cyber-attack that breached a database holding details for 14 million customers. The breach forced the company to halt its online operations, shut down department store websites and suspend its delivery service. The firm reported the worst impact occurred between 8 and 30 December as customer demand peaked before Christmas. While physical stores stayed open, network disruptions caused empty shelves in regional areas. The company expects to fully restore online shopping by the end of January.",
+  "take": "This major breach highlights the severe financial risks that large retailers face from digital security failures. It adds to a growing wave of cyber-attacks hitting major Australian corporations and government departments, prompting urgent warnings about how fast modern tools allow hackers to strike.",
+  "stat": "$647m",
+  "statLabel": "Total losses reported by Woolworths following the cyber-attack",
+  "label": "What this means next",
+  "art": "laptop",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "tech",
+  "id": "woolworths-reveals-647m-blow-after-massive-cyber-2026-12-31",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798687624190
+ }
+]
