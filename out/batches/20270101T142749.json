@@ -1,0 +1,47 @@
+[
+ {
+  "tag": "Gaza · Conflict",
+  "title": "Israeli strikes kill 17 in Gaza as new year begins",
+  "hook": "Strikes across the Gaza Strip left 17 people dead as the new year began, amid ongoing military actions and a looming disarmament deadline.",
+  "body": "At least 17 people died in military strikes across the Gaza Strip as 2027 began. Incidents included drone attacks on vehicles in Nuseirat and Deir el-Balah, artillery shelling in Gaza City, and an overnight assault that killed seven members of the same family. Medical sources and witnesses reported that emergency responders faced obstacles reaching some victims. Israeli Defence Minister Avigdor Liberman stated that a deadline has been set for international bodies to disarm Hamas before the state retains freedom of action.",
+  "take": "The continued violence underscores the fragility of the security situation in Gaza following previous diplomatic efforts. Observers are watching the April deadline set for international stabilisation forces, which could determine whether military operations escalate further.",
+  "stat": "17",
+  "statLabel": "People killed in Gaza in strikes at the start of the new year",
+  "label": "What this means next",
+  "art": "helmet",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "israeli-strikes-kill-17-in-gaza-as-2027-01-01",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798813669174
+ },
+ {
+  "tag": "Istanbul · Gaza Protest",
+  "title": "Mass protest in Istanbul demands halt to Gaza conflict",
+  "hook": "Huge crowds filled Istanbul on New Year's Day to call for a stop to the war in Gaza.",
+  "body": "Massive crowds gathered in Istanbul on 1 Jan 2027 to protest against Israel's military campaign in Gaza. Protesters urged world leaders to increase pressure on Israel to end the fighting. Event coordinators reported that 670,000 individuals joined the demonstration.",
+  "take": "Large-scale public demonstrations in major cities highlight the deep global divisions and intense public feeling surrounding the conflict. Such actions keep international attention focused on the humanitarian situation in Gaza.",
+  "stat": "670,000",
+  "statLabel": "Estimated number of protesters who marched in Istanbul",
+  "label": "Why this matters",
+  "art": "globe",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "mass-protest-in-istanbul-demands-halt-to-2027-01-01",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798813609174
+ }
+]
