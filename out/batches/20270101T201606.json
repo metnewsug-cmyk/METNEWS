@@ -1,0 +1,90 @@
+[
+ {
+  "tag": "Australia · Food",
+  "title": "Flooding and sewage leaks halt oyster harvesting in Port Stephens",
+  "hook": "Heavy Christmas Day rain and floods have forced a 21-day ban on oyster harvesting in Port Stephens due to sewage contamination.",
+  "body": "The New South Wales Food Authority ordered the temporary suspension after septic tanks overflowed into local waterways during severe weather. Growers across multiple areas including Lemon Tree Passage and Carrington Bay now face a three-week pause in sales. Officials stated that harvesting will resume only after microbiological testing confirms the estuaries are safe and clean. Local producers warned that the timing deals a heavy blow to businesses relying on peak holiday trade.",
+  "take": "This incident highlights the vulnerability of decentralized sanitation infrastructure during extreme weather events. As heavy rainfall increases stress on local systems, managing wastewater performance remains critical for safeguarding both public health and regional aquaculture industries.",
+  "stat": "21 days",
+  "statLabel": "Duration of the mandatory oyster harvesting closure",
+  "label": "What to watch",
+  "art": "pot",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "climate",
+  "id": "flooding-and-sewage-leaks-halt-oyster-harvesting-2027-01-01",
+  "src": "ABC News Australia",
+  "url": "https://www.abc.net.au/news/2027-01-02/sewage-contaminates-oyster-leases/107549456",
+  "via": "wire",
+  "ts": 1798834386409
+ },
+ {
+  "tag": "UK · Weather",
+  "title": "Storm Eric brings snow, ice and travel disruption across the UK",
+  "hook": "A severe winter storm has delivered heavy snowfall and freezing conditions, prompting widespread weather alerts and travel warnings as the year begins.",
+  "body": "Storm Eric has caused severe disruption with snow, ice and strong winds across various regions on New Year's Day. The Met Office issued yellow warnings for ice that remain active until Saturday morning. Little Rissington in the Cotswolds recorded the deepest snowfall at 16cm. Transport networks faced severe delays, with racing events cancelled and motorists advised to avoid unnecessary travel due to treacherous roads. Cold health alerts are also active across England until Monday, raising concerns for vulnerable populations.",
+  "take": "Freezing conditions place extra strain on communities as energy costs remain high. Authorities continue to monitor health risks for older residents while transport agencies manage ongoing route blockages.",
+  "stat": "16cm",
+  "statLabel": "Depth of snowfall recorded at Little Rissington in the Cotswolds",
+  "label": "What to watch",
+  "art": "thermo",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "europe",
+  "wt": "climate",
+  "id": "storm-eric-brings-snow-ice-and-travel-2027-01-01",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798834506409
+ },
+ {
+  "tag": "Cuba · US Relations",
+  "title": "Raúl Castro defies obstacles as US warns of possible exits",
+  "hook": "Former Cuban leader Raúl Castro vows endurance following a US military strike, while Washington keeps all options open.",
+  "body": "Cuba's former president Raúl Castro stated that his nation will push past all challenges in a message broadcast on state television following a US military strike on a Havana naval yard. US President Donald Trump stated that he expects the Castro family to depart the island and noted that every option remains under consideration. Washington maintained the attack targeted threatening drones and missiles, whereas Havana rejected the claim as slander. Intelligence assessments leaked to media outlets suggested Cuban drones lacked the range to reach the US mainland, though officials condemned the leaks.",
+  "take": "The confrontation deepens long-standing tensions between Washington and Havana, drawing denials from Iran over alleged military aid. Observers will monitor how diplomatic channels respond to the security claims and regional fallout.",
+  "stat": "95",
+  "statLabel": "Age of former Cuban president Raúl Castro",
+  "label": "What this means next",
+  "art": "globe",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "conflict",
+  "id": "raul-castro-defies-obstacles-as-us-warns-2027-01-01",
+  "src": "Nile Post",
+  "url": "https://nilepost.co.ug/news/397730/raul-castro-says-cuba-will-overcome-obstacles-as-trump-says-castros-could-leave-country",
+  "via": "wire",
+  "ts": 1798834566409
+ },
+ {
+  "tag": "UK · Iran",
+  "title": "UK withdraws embassy staff from Iran amid security fears",
+  "hook": "The UK Foreign Office pulls personnel out of its embassy in Iran as a precautionary security measure.",
+  "body": "British diplomatic staff left the embassy in Tehran following security concerns. The Foreign Office noted that regional tensions remain unpredictable and volatile. Meanwhile, US and Iranian forces continue sporadic exchanges despite a halt in major hostilities. Tehran warned that its military stands ready to counter any aggression.",
+  "take": "This diplomatic withdrawal highlights the fragility of the regional security situation. Continued friction between major players keeps the threat of sudden escalation high across the Middle East.",
+  "stat": "Thursday",
+  "statLabel": "Day of the warning issued by Iranian Foreign Minister Abbas Araghchi",
+  "label": "Why this matters",
+  "art": "shield",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "uk-withdraws-embassy-staff-from-iran-amid-2027-01-01",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798834446409
+ }
+]
