@@ -1,0 +1,141 @@
+[
+ {
+  "tag": "US · Weather",
+  "title": "Rose Bowl and Parade delayed as severe storms hit Los Angeles",
+  "hook": "Heavy downpours, strong winds and a rare tornado have forced the historic postponement of major New Year events in California.",
+  "body": "Organisers pushed the annual American football match and floral parade to Saturday after severe weather lashed the region. A tornado struck Altadena at speeds reaching 75mph, damaging homes and tossing trees onto streets. Officials issued flood watches and evacuation orders across several neighbourhoods as heavy rain continued to batter the coast and valleys. Forecasters warned residents to stay off roads while emergency crews responded to widespread flooding and debris flows.",
+  "take": "Extreme weather events continue to disrupt major public gatherings and infrastructure in densely populated regions. Monitoring how cities adapt to sudden climate shifts remains vital for local safety and emergency planning.",
+  "stat": "75mph",
+  "statLabel": "The minimum speed of the tornado that hit Altadena near Los Angeles",
+  "label": "What to watch",
+  "art": "thermo",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "climate",
+  "id": "rose-bowl-and-parade-delayed-as-severe-2027-01-01",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798841445891
+ },
+ {
+  "tag": "Australia · Weather",
+  "title": "Twin tropical weather systems brew off the coast of Queensland",
+  "hook": "Two low-pressure systems are gathering strength near northern Queensland, while the south experiences a cooler air change.",
+  "body": "A pair of weather disturbances are intensifying over the Coral Sea and the Gulf of Carpentaria. Forecasters indicate system 06U in the Coral Sea carries a high probability of becoming a cyclone without hitting the coast. Meanwhile, system 05U poses a moderate risk of strengthening into a cyclone over the weekend while threatening remote areas with heavy rain. Conversely, southern regions welcomed a southerly wind change that brought relief from high temperatures and humidity.",
+  "take": "Severe weather brings potential flood risks to remote communities like Normanton and Kowanyama early next week. Monitoring these developing patterns remains vital for local safety as storm paths stay unpredictable.",
+  "stat": "33C",
+  "statLabel": "Maximum temperature forecast for Townsville and Cairns",
+  "label": "What to watch",
+  "art": "suncloud",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "climate",
+  "id": "twin-tropical-weather-systems-brew-off-the-2027-01-01",
+  "src": "ABC News Australia",
+  "url": "https://www.abc.net.au/news/2027-01-02/two-potential-lows-forming-either-side-qld-cape-york/107549636",
+  "via": "wire",
+  "ts": 1798841265891
+ },
+ {
+  "tag": "Senegal · Politics",
+  "title": "Senegal leader looks to brighter path after tough economic times",
+  "hook": "President Bassirou Diomaye Faye used his New Year speech to address public debt, youth migration, and national triumphs.",
+  "body": "During his televised address on Thursday, the head of state expressed hope that the coming year would bring fewer hardships. He focused heavily on the nation's severe economic challenges following recent financial turbulence. Authorities recently secured a major loan package from global lenders to ease the ongoing debt burden. The leader also remembered the numerous citizens lost while attempting perilous sea journeys to Europe. Amid these struggles, he celebrated cultural and sporting achievements, including a major continental football title and a big youth sporting event.",
+  "take": "The government faces immense pressure to fix structural economic woes and curb risky youth migration. Successfully deploying recent financial relief will determine whether public confidence holds.",
+  "stat": "$2 billion",
+  "statLabel": "International loan approved to help ease the national debt crisis",
+  "label": "What this means next",
+  "art": "capitol",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "west",
+  "c": "Senegal",
+  "sub": "politics",
+  "id": "senegal-leader-looks-to-brighter-path-after-2027-01-01",
+  "src": "Africanews",
+  "url": "http://www.africanews.com/2027/01/01/senegal-president-wishes-for-less-difficult-2027-in-new-years-address/",
+  "via": "wire",
+  "ts": 1798841385891
+ },
+ {
+  "tag": "Lebanon · UN Peacekeepers",
+  "title": "UN peacekeepers begin phased withdrawal from Lebanon",
+  "hook": "The United Nations Interim Force in Lebanon has started a gradual pull-out after decades of operating as a buffer between Israel and Lebanon.",
+  "body": "UNIFIL announced that its phased drawdown will conclude by the end of 2027. The force has been authorised to keep operating temporarily to prevent sudden security risks. Personnel will help with mine clearance, naval support, reporting, and military communication. The mission previously operated in the region since 1978, with support from 72 countries across its history.",
+  "take": "The end of the decades-long peacekeeping mission removes a key diplomatic and military buffer between the two neighbours. Both states are urged to fully implement existing UN resolutions to protect civilians.",
+  "stat": "2027",
+  "statLabel": "Year by which the phased UNIFIL withdrawal will be completed",
+  "label": "What this means next",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "un-peacekeepers-begin-phased-withdrawal-from-lebanon-2027-01-01",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798841505891
+ },
+ {
+  "tag": "Australia · Music",
+  "title": "Canberra orchestra pairs young talents with veteran mentors",
+  "hook": "A mentoring scheme run by the Canberra Symphony Orchestra helps young musicians build skills and confidence.",
+  "body": "The Future Pathways Program offers students a chance to develop performance techniques alongside professional musicians. Sylvia, an 11-year-old cellist, has spent four years in the project working with retired orchestra member Lindy Reksten. Another participant, 17-year-old French horn player Abby, noted that the initiative helped improve her confidence both individually and in group settings. Organisers say the scheme fills gaps in arts education where school resources may fall short.",
+  "take": "Arts education programmes can provide vital support for young people when school curriculums face competing classroom demands. Mentorship helps build both technical ability and wider social skills for students pursuing creative careers.",
+  "stat": "42",
+  "statLabel": "years of service given by mentor Lindy Reksten before retiring from the orchestra",
+  "label": "Why this matters",
+  "art": "mic",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "politics",
+  "id": "canberra-orchestra-pairs-young-talents-with-veteran-2027-01-01",
+  "src": "ABC News Australia",
+  "url": "https://www.abc.net.au/news/2027-01-02/act-orchestra-program-connecting-generations-through-music/107526944",
+  "via": "wire",
+  "ts": 1798841205891
+ },
+ {
+  "tag": "Plaud · Security",
+  "title": "Plaud AI voice recorder breach exposes private audio files",
+  "hook": "An unauthorized party gained access to user audio recordings, transcripts and summaries following a security breach at AI hardware maker Plaud.",
+  "body": "Plaud revealed that a cyber incident on 15 Dec allowed an outside actor to reach files belonging to a group of buyers. The firm makes stand-alone microphones, pins and recording earbuds used to transcribe discussions. While the company stated that its systems are secure again, representatives declined to reveal the total number of impacted users. Affected clients will receive direct notifications inside the app alongside ninety days of complimentary service.",
+  "take": "Data breaches involving voice data highlight the privacy risks tied to ambient recording gadgets. Non-users who get captured on these devices have few ways to protect their personal information when servers are compromised.",
+  "stat": "15 Dec",
+  "statLabel": "Date when the cyber incident was detected by the company",
+  "label": "What to watch",
+  "art": "phone",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "plaud-ai-voice-recorder-breach-exposes-private-2027-01-01",
+  "src": "The Verge",
+  "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "via": "wire",
+  "ts": 1798841325891
+ }
+]
