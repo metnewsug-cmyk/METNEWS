@@ -1,0 +1,95 @@
+[
+ {
+  "tag": "Uganda · Politics",
+  "title": "Ugandan MP plans constitutional bill to guide presidential transition",
+  "hook": "A Ugandan legislator plans to introduce a bill to regulate presidential succession and prevent potential political instability.",
+  "body": "Kilak North MP Anthony Akol intends to present a Private Member's Bill to amend the national constitution. The proposed legislation aims to clarify procedures for presidential transfers if an incumbent dies, resigns or becomes incapacitated. Current rules state that the Vice President takes charge for up to 90 days before fresh elections, but Akol argues the framework needs strengthening. Opposition MPs have criticized the timing and necessity of the plan, warning it could increase political tensions.",
+  "take": "The debate highlights deep divisions over governance and succession rules in Uganda. While proponents argue that formal legal clarity protects national stability, critics fear the changes could serve narrow interests and spark unnecessary friction.",
+  "stat": "90 days",
+  "statLabel": "Window for fresh presidential elections after a vacancy occurs",
+  "label": "What this means next",
+  "art": "capitol",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "east",
+  "c": "Uganda",
+  "sub": "politics",
+  "id": "ugandan-mp-plans-constitutional-bill-to-guide-2027-01-01",
+  "src": "Nile Post",
+  "url": "https://nilepost.co.ug/news/397758/mp-akol-plans-constitutional-amendment-bill-to-guide-power-transition",
+  "via": "wire",
+  "ts": 1798837903945
+ },
+ {
+  "tag": "Cuba · Military",
+  "title": "Cuba insists bombed drones were defensive",
+  "hook": "Cuban officials have shown international reporters a military base hit by US air raids, arguing the destroyed aircraft were meant solely to protect the nation.",
+  "body": "Government representatives walked journalists through the damaged Granma industrial site close to the port of Havana. Sixteen bombs hit the location during Monday, leaving two structures flattened and a pair partially damaged. Officials acknowledged that an obliterated workshop had contained dozens of aerial and marine craft. US leader Donald Trump claimed the operation targeted offensive missile and drone capabilities. Local directors countered that the hardware existed exclusively to shield the country from threats.",
+  "take": "The competing claims highlight deep mistrust between Washington and Havana as foreign press inspect the wreckage. Observers will watch how both nations manage future security tensions following the rare direct military action.",
+  "stat": "16",
+  "statLabel": "bombs that struck the military complex in the early hours of Monday",
+  "label": "What this means next",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "conflict",
+  "id": "cuba-insists-bombed-drones-were-defensive-2027-01-01",
+  "src": "ABC News Australia",
+  "url": "https://www.abc.net.au/news/2027-01-02/cuba-says-drones-at-bombed-military-site-strictly-for-defence/107550990",
+  "via": "wire",
+  "ts": 1798837963945
+ },
+ {
+  "tag": "Iran · Middle East",
+  "title": "UK pulls embassy staff from Iran as Washington weighs strikes",
+  "hook": "Britain has pulled its diplomatic personnel from Iran as tensions rise over possible U.S. military action.",
+  "body": "The British Foreign Office pulled its embassy team out of Tehran due to worsening regional security, operating remotely instead. U.S. and Israeli officials revealed that President Donald Trump is weighing a return to major combat operations against Iran. Brent crude prices surged 7% to pass $90 a barrel as markets braced for potential supply disruptions. Iranian Foreign Minister Abbas Araghchi warned that his nation's military is ready to answer any aggression.",
+  "take": "Escalating tensions in the Gulf threaten critical energy supply routes and global oil markets. Observers are watching to see if diplomatic channels can prevent a wider military confrontation.",
+  "stat": "7%",
+  "statLabel": "Surge in Brent crude prices as oil markets priced in renewed regional conflict risks",
+  "label": "Why this matters",
+  "art": "barrel",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "uk-pulls-embassy-staff-from-iran-as-2027-01-01",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+  "via": "wire",
+  "ts": 1798838023945
+ },
+ {
+  "tag": "South Africa · New Year",
+  "title": "Cape Town welcomes 2027 with dazzling fireworks display",
+  "hook": "South Africa rings in the new year with bright fireworks over Cape Town as President Cyril Ramaphosa delivers an address.",
+  "body": "Skies above Cape Town lit up with festive fireworks as crowds gathered to welcome 2027 and bid farewell to the previous year. President Cyril Ramaphosa shared a New Year message noting the nation enters the period in a stronger standing. Global cities also hosted major celebrations following a challenging year defined by conflicts and economic strain. Communities in conflict zones such as Gaza and Ukraine expressed strong hopes for peace.",
+  "take": "The transition into the new year offers a moment of reflection after a difficult global period involving economic and security hurdles. Leaders and citizens alike look forward to stability and growth.",
+  "stat": "2027",
+  "statLabel": "The new year welcomed by South Africa and the global community",
+  "label": "What this means next",
+  "art": "calendar",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "south",
+  "c": "South Africa",
+  "sub": "politics",
+  "id": "cape-town-welcomes-2027-with-dazzling-fireworks-2027-01-01",
+  "src": "Africanews",
+  "url": "http://www.africanews.com/2027/01/01/cape-town-welcomes-2027-with-fireworks-as-world-celebrates-new-year/",
+  "via": "wire",
+  "ts": 1798837843945
+ }
+]
