@@ -1,0 +1,48 @@
+[
+ {
+  "tag": "Kashmir · Avalanche",
+  "title": "Kashmir avalanche isolation left villagers searching for days",
+  "hook": "Villagers in Kashmir spent four days digging through snow after an avalanche struck before news reached the outside world.",
+  "body": "An avalanche hit the village of GG Sheikh in the Gurez Valley on 27 December. Heavy snowfall and cut mobile networks prevented residents from contacting authorities. Local volunteers began rescue efforts with bare hands and shovels before word finally reached officials. The official death toll has reached 40, with rescue teams continuing operations.",
+  "take": "Extreme weather events in mountainous regions highlight how infrastructure gaps can isolate communities during emergencies. Improved early warning systems and resilient communication networks remain vital for remote areas.",
+  "stat": "40",
+  "statLabel": "Official death toll confirmed following the disaster",
+  "label": "What this means next",
+  "art": "globe",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "climate",
+  "id": "kashmir-avalanche-isolation-left-villagers-searching-for-2027-01-01",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798810561580
+ },
+ {
+  "tag": "Indonesia · Floods",
+  "title": "Flash floods kill 4 and leave 13 missing on Sulawesi island",
+  "hook": "Torrential rains have unleashed deadly flash floods across three Indonesian villages, destroying bridges and displacing families.",
+  "body": "Four people have died and 13 others remain missing after severe flash floods struck three villages in Central Sulawesi province on Thursday. Heavy downpours caused rivers to overflow, washing away homes and damaging eight bridges in the Parigi Moutong district. Emergency teams, including soldiers and police, are working to clear debris and deliver relief supplies to isolated communities. Monsoon rains frequently cause destructive floods and landslides across the archipelago nation.",
+  "take": "Extreme weather events continue to threaten vulnerable communities residing near floodplains and mountainous regions in island nations.",
+  "stat": "13",
+  "statLabel": "Missing residents sought by search and rescue teams",
+  "label": "Why this matters",
+  "art": "umbrella",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "climate",
+  "id": "flash-floods-kill-4-and-leave-13-2027-01-01",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798810621580
+ }
+]
