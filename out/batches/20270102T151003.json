@@ -1,0 +1,93 @@
+[
+ {
+  "tag": "Iraq · Conflict",
+  "title": "Casualties mount in Iraq as strikes hit Karbala religious sites",
+  "hook": "Rescue teams clear debris in Karbala after fresh strikes impact Shia religious sites amid wider regional attacks.",
+  "body": "Emergency crews cleared rubble from ruined structures and a destroyed Shia religious centre on Saturday 2 January 2027. Officials in Iraq reported that nationwide strikes resulted in at least 28 deaths and wounded roughly 120 individuals. The incident follows renewed military action linked to US and Israeli operations targeting Iran.",
+  "take": "The spread of military action into cultural and religious centres intensifies regional instability and raises fears of a wider escalation. Communities across the Middle East face growing humanitarian risks as infrastructure suffers heavy damage.",
+  "stat": "28",
+  "statLabel": "People killed in nationwide strikes across Iraq",
+  "label": "Why this matters",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "casualties-mount-in-iraq-as-strikes-hit-2027-01-02",
+  "src": "Africanews",
+  "url": "http://www.africanews.com/2027/01/02/iraq-counts-dead-and-wounded-as-us-israeli-strikes-hit-karbala-religious-sites/",
+  "via": "wire",
+  "ts": 1798902603617
+ },
+ {
+  "tag": "Iran · Security",
+  "title": "U.S. justifications for renewed Iran attacks face scrutiny",
+  "hook": "Washington pointed to alleged chemical weapons to resume military action, bypassing international inspection channels.",
+  "body": "On the first day of 2027, the U.S. President sought to justify renewed military operations by claiming Tehran planned to deploy chemical agents. Intelligence assessments released by the White House failed to establish an operational arsenal or explain how agencies reached their conclusions. Israeli officials had previously stated that Iranian chemical capabilities posed no immediate threat. Critics note that Washington bypassed the Chemical Weapons Convention, which allows member states to request challenge inspections through the OPCW.",
+  "take": "Bypassing established global verification mechanisms weakens collective security frameworks. Observers will monitor whether international bodies can assert oversight in ongoing regional escalations.",
+  "stat": "1 Jan 2027",
+  "statLabel": "Date of the U.S. announcement regarding military operations",
+  "label": "What this means next",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "u-s-justifications-for-renewed-iran-attacks-2027-01-02",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/sci-tech/science/problems-with-trumps-chemical-weapons-excuse-to-renew-iran-attacks/article71883520.ece",
+  "via": "wire",
+  "ts": 1798902483617
+ },
+ {
+  "tag": "Middle East · Economy",
+  "title": "Middle East conflict risks pushing global economy into recession, warns expert",
+  "hook": "The escalating crisis involving the US, Israel and Iran threatens to increase living costs and spark a third energy shock in six years.",
+  "body": "Mohamed El-Erian warned that ongoing attacks will bring higher mortgage rates, inflation and energy expenses. Overnight on Friday, fresh strikes hit Iran following earlier military actions across the region. Leaders have exchanged warnings of prolonged military efforts and crushing responses. The economist noted that vulnerable households face the heaviest burden amid mounting affordability pressures.",
+  "take": "Global markets face renewed volatility as energy prices climb and supply chains feel the strain. The crisis demonstrates how geopolitical instability abroad quickly translates to domestic financial pressure worldwide.",
+  "stat": "third",
+  "statLabel": "energy shock in six years facing the global economy",
+  "label": "What this means next",
+  "art": "chart",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "economy",
+  "id": "middle-east-conflict-risks-pushing-global-economy-2027-01-02",
+  "src": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+  "via": "wire",
+  "ts": 1798902423617
+ },
+ {
+  "tag": "Iran · Conflict",
+  "title": "Iran death toll hits 58 following US-Israeli strikes",
+  "hook": "Joint military operations by the US and Israel have resumed in Iran, leaving dozens dead and sparking fears of a wider regional conflict.",
+  "body": "Explosions hit multiple areas including Tehran and Mashhad after military raids resumed following a period of calm. State media outlets confirmed that the nationwide casualty count reached at least 58 fatalities, with nine children among the victims. Emergency workers searched through destroyed residential rubble while officials reported dozens more injured in the attacks. Israel stated that supreme leader Ayatollah Mojtaba Khamenei was a target, and senior adviser Saeed Jalili was reportedly killed alongside his family.",
+  "take": "The resumption of direct military operations risks destabilising the entire Middle East. Observers are closely watching for further retaliatory moves that could draw neighboring nations into a broader confrontation.",
+  "stat": "58",
+  "statLabel": "Reported deaths nationwide",
+  "label": "Why this matters",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "iran-death-toll-hits-58-following-us-2027-01-02",
+  "src": "Africanews",
+  "url": "http://www.africanews.com/2027/01/02/iran-reels-from-deadly-us-israeli-strikes-as-death-toll-rises-to-at-least-58/",
+  "via": "wire",
+  "ts": 1798902543617
+ }
+]
