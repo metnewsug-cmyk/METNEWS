@@ -1,0 +1,46 @@
+[
+ {
+  "tag": "Iran · Conflict",
+  "title": "Israel confirms strike targeting Iran's Supreme Leader Mojtaba Khamenei",
+  "hook": "The Israeli military says it targeted Iran's Supreme Leader in overnight raids, while Washington assesses the chances of his survival.",
+  "body": "Israeli military officials stated on 2 Jan 2027 that they launched an airstrike aimed at Iran's Supreme Leader, Mojtaba Khamenei. A spokesperson explained that the operation involved more than 200 aircraft and also struck other senior officials plus nuclear and chemical program experts. US President Donald Trump told reporters that authorities would know within a day or two whether the Iranian leader survived. The latest wave follows earlier attacks in Feb 2026 that resulted in the death of the previous supreme leader, Ayatollah Ali Khamenei.",
+  "take": "This escalation marks a major turning point in the ongoing conflict between Israel, the US, and Iran. Analysts are watching closely to see how Tehran and regional allies like Hezbollah will respond to these high-level attacks.",
+  "stat": "200",
+  "statLabel": "Israeli planes involved in the latest strikes",
+  "label": "What this means next",
+  "art": "helmet",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "israel-confirms-strike-targeting-iran-s-supreme-2027-01-02",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/irans-supreme-leader-mojtaba-khamenei-targeted-us-israel-strikes-army-assessment/article71883341.ece",
+  "via": "wire",
+  "ts": 1798891581335
+ },
+ {
+  "tag": "Bangladesh · Unrest",
+  "title": "Six killed as clashes hit Bangladesh district amid security sweeps",
+  "hook": "Nighttime violence leaves six dead and 20 injured in Gopalganj during nationwide security operations.",
+  "body": "Six people died from gunshot wounds during overnight violence in Gopalganj, the home district of ousted leader Sheikh Hasina. Security forces opened fire following arrests in a nationwide security sweep that followed unrest over Hasina's attempted return. Home Minister Salahuddin Ahmed denied claims of excessive force, stating that officers acted according to international standards. Hospital officials confirmed that all six deceased individuals suffered bullet injuries during the clashes.",
+  "take": "The violence highlights deep political fractures following the leadership transition. Joint operations across multiple districts aim to recover weapons, while a transport shutdown deepens economic strain for local residents.",
+  "stat": "6",
+  "statLabel": "people killed in the Gopalganj clashes",
+  "label": "What this means next",
+  "art": "helmet",
+  "aud": [
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "conflict",
+  "id": "six-killed-as-clashes-hit-bangladesh-district-2027-01-02",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premier-hasinas-failed-bid-to-end-exile/article71882629.ece",
+  "via": "wire",
+  "ts": 1798891521335
+ }
+]
