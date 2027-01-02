@@ -1,0 +1,72 @@
+[
+ {
+  "tag": "New York · Accident",
+  "title": "Truck explosion in New York leaves eight people injured",
+  "hook": "A makeshift stove inside a vehicle triggered a blast in New York, sending eight people to hospital.",
+  "body": "A vehicle blew up in the East Village area of New York on 1 Jan 2027. Officials stated that a propane cylinder on a portable cooker caused the accidental blast. The explosion scattered wreckage across the road and smashed glass in nearby flats. Emergency services confirmed that eight people suffered injuries, with five taken to local hospitals for treatment.",
+  "take": "Accidents involving makeshift equipment in densely populated urban areas highlight safety risks. Investigators have detained the person who was operating the device.",
+  "stat": "eight",
+  "statLabel": "People injured in the blast",
+  "label": "What this means next",
+  "art": "flame",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "americas",
+  "wt": "politics",
+  "id": "truck-explosion-in-new-york-leaves-eight-2027-01-02",
+  "src": "The Hindu",
+  "url": "https://www.thehindu.com/news/international/makeshift-stove-in-truck-causes-blast-in-new-york-eight-injured/article71882528.ece",
+  "via": "wire",
+  "ts": 1798870492951
+ },
+ {
+  "tag": "Nile Basin · Water",
+  "title": "Nile Basin Pact Seeks Fair Sharing as Tensions Rise Over Rivers",
+  "hook": "Nile basin states face mounting disputes over water resources, historical treaties and major infrastructure projects.",
+  "body": "Disagreements over the Nile river stretch back to colonial-era pacts that favoured downstream nations. A new cooperative framework took effect on 13 Oct 2024 to create an inclusive management commission. Egypt and Sudan have withheld their support due to concerns over water security clauses. Upstream nations maintain that all riparian states deserve equal rights to the shared resource.",
+  "take": "The new legal framework aims to balance development needs across the region. However, securing full participation from every basin nation remains a major diplomatic hurdle for long-term stability.",
+  "stat": "13 Oct",
+  "statLabel": "Date the new Cooperative Framework Agreement officially entered into force",
+  "label": "What to watch",
+  "art": "scales",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "east",
+  "c": "Egypt · Ethiopia · Sudan",
+  "sub": "politics",
+  "id": "nile-basin-pact-seeks-fair-sharing-as-2027-01-02",
+  "src": "Nile Post",
+  "url": "https://nilepost.co.ug/opinions/397765/embrace-the-cooperative-framework-agreement-to-ease-nile-basin-tensions",
+  "via": "wire",
+  "ts": 1798870432951
+ },
+ {
+  "tag": "Tech · Privacy",
+  "title": "Anthropic admits sending Claude user data to third party",
+  "hook": "The AI firm revealed that chat titles and location details were shared with a fraud platform for over two years.",
+  "body": "Anthropic stated it mistakenly shared user chat titles and location details with Sift, a fraud prevention vendor, over a multi-year period. The data sharing affected various desktop and web versions of Claude, including features that transmitted automatically generated summaries and sometimes exact prompts. The company also removed background device-gathering tools following user discoveries. Anthropic is currently collaborating with Sift to delete the exposed information and intends to audit its vendor relationships.",
+  "take": "This privacy lapse highlights growing scrutiny over how artificial intelligence companies handle user information. As firms rely on third-party tools for security, ensuring strict data boundaries remains a critical challenge for the tech sector.",
+  "stat": "two years",
+  "statLabel": "Duration that chat titles and location data were sent to Sift",
+  "label": "Why this matters",
+  "art": "laptop",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "anthropic-admits-sending-claude-user-data-to-2027-01-02",
+  "src": "The Verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "via": "wire",
+  "ts": 1798870372951
+ }
+]
