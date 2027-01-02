@@ -1,0 +1,95 @@
+[
+ {
+  "tag": "Quantum Physics · Tech",
+  "title": "Scientists model rare quantum vortexes using soap bubbles",
+  "hook": "Researchers in Beijing have discovered that ripples in a simple soap film share the same math as complex quantum fluids.",
+  "body": "Quantum fluids usually require extreme temperatures close to absolute zero and remain difficult to study in a lab. To bypass this, researchers at Tsinghua University built a tabletop setup using a film of water and dish soap. They found that ripples in this soap mixture replicate the exact shape seen in quantum fluid waves. This low-cost experiment could help physicists understand hard-to-reach quantum systems.",
+  "take": "Tabletop models offer a cheaper path to explore complex physics without extreme cryogenic equipment. It shows how everyday materials can help unlock mysteries of extreme quantum mechanics.",
+  "stat": "2",
+  "statLabel": "Tsinghua University researchers who led the soap bubble study",
+  "label": "Why this matters",
+  "art": "bulb",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "tech",
+  "id": "scientists-model-rare-quantum-vortexes-using-soap-2027-01-02",
+  "src": "Ars Technica",
+  "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+  "via": "wire",
+  "ts": 1798867118870
+ },
+ {
+  "tag": "DR Congo · Conflict",
+  "title": "New DR Congo ceasefire hit by early claims of attacks",
+  "hook": "A fresh humanitarian truce in the eastern region faces early strains after the FRN accused government forces of fresh attacks.",
+  "body": "A newly agreed one-month humanitarian pause in the Democratic Republic of the Congo has encountered immediate strain. The truce began late on Thursday, 31 December, aiming to ease the delivery of aid to conflict-hit areas in South Kivu. Shortly after it started, the FRN claimed that state-backed troops used heavy artillery and combat drones against civilians in Bitare. These claims remain unverified, and Kinshasa has not yet issued an official reply. Meanwhile, some districts reported a quiet start, highlighting mixed conditions across the volatile zone.",
+  "take": "The early dispute highlights how fragile the diplomatic arrangement is on the ground. International monitors will need to investigate claims swiftly to keep the peace process alive.",
+  "stat": "1 month",
+  "statLabel": "Duration of the newly agreed humanitarian pause",
+  "label": "What to watch",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "east",
+  "c": "Democratic Republic of the Congo",
+  "sub": "politics",
+  "id": "new-dr-congo-ceasefire-hit-by-early-2027-01-02",
+  "src": "Africanews",
+  "url": "http://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations/",
+  "via": "wire",
+  "ts": 1798867178870
+ },
+ {
+  "tag": "Global · Business",
+  "title": "Robot and autonomous tech firms turn to SPACs for funding",
+  "hook": "Robotics and hardware startups are returning to special purpose acquisition companies to fund their ambitious physical projects.",
+  "body": "In 2026, robotics and autonomous hardware firms faced heavy capital limits when trying to scale their technology. To fund physical assets and machinery, six robotics startups merged with SPACs during the year. Notable firms such as Agility went public via this route, while others like May Mobility have pending deals. New regulations from regulators have also added transparency and rules for these listings.",
+  "take": "Hardware startups often struggle to secure venture capital for physical assets. SPAC mergers offer an alternative path to public markets and large contracts, though many of these firms remain unprofitable.",
+  "stat": "6",
+  "statLabel": "Robotics-related startups that went public via SPAC mergers in 2026",
+  "label": "What this means next",
+  "art": "money",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "global",
+  "wt": "economy",
+  "id": "robot-and-autonomous-tech-firms-turn-to-2027-01-02",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+  "via": "wire",
+  "ts": 1798867058870
+ },
+ {
+  "tag": "Iran · US-Israel Strikes",
+  "title": "Former chief nuclear negotiator Saeed Jalili killed in US-Israeli strikes",
+  "hook": "Fresh US-Israeli attacks on Iran have killed former chief nuclear negotiator Saeed Jalili and his family, as reports emerge that top leaders were targeted.",
+  "body": "Saeed Jalili, a close adviser to the supreme leader, died alongside his wife and son in the recent bombardment. Iranian media confirmed the deaths on Saturday, marking the first time a senior official's death has been verified in the renewed wave of hostilities. Explosions hit the city of Mashhad, where media reports suggest a bunker linked to the supreme leader was struck. Additional strikes targeted properties belonging to other high-ranking Iranian figures, though their condition remains unverified.",
+  "take": "These strikes mark a major escalation in the ongoing conflict, directly hitting core figures within the political establishment. Observers are watching closely to see how Tehran responds to the attacks on senior leadership and critical infrastructure.",
+  "stat": "3",
+  "statLabel": "Times Saeed Jalili ran for president of Iran, most recently in 2024",
+  "label": "Why this matters",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "former-chief-nuclear-negotiator-saeed-jalili-killed-2027-01-02",
+  "src": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+  "via": "wire",
+  "ts": 1798867238870
+ }
+]
