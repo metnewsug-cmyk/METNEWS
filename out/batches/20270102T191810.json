@@ -1,0 +1,25 @@
+[
+ {
+  "tag": "US · AI Chips",
+  "title": "US imposes strict limits on China AI chip access",
+  "hook": "New legislation tightens controls on advanced technology exports following a major industry scandal.",
+  "body": "US President Donald Trump permitted a new bill restricting advanced technology transfers to become active without his formal approval. Lawmakers in Congress approved the measure unanimously in December following controversies involving chip manufacturer Nvidia. Authorities in Beijing cautioned that the move damages bilateral ties and promised retaliatory measures.",
+  "take": "This policy escalates technological competition between the world's leading economic powers, potentially disrupting global supply chains for advanced processors and hardware.",
+  "stat": "1",
+  "statLabel": "January deadline for presidential action on the bill",
+  "label": "Why this matters",
+  "art": "chip",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "asia",
+  "wt": "tech",
+  "id": "us-imposes-strict-limits-on-china-ai-2027-01-02",
+  "src": "South China Morning Post",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3380138/us-restricts-chinas-access-ai-chips-following-nvidia-scandal",
+  "via": "wire",
+  "ts": 1798917490502
+ }
+]
