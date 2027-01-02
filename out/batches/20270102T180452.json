@@ -1,0 +1,49 @@
+[
+ {
+  "tag": "Middle East · Conflict",
+  "title": "Missile debris kills 12 in Saudi Arabia as regional conflict widens",
+  "hook": "Falling missile debris killed 12 people south of Riyadh as retaliatory strikes and air defenses shook the Middle East.",
+  "body": "Falling debris from two intercepted ballistic missiles killed 12 people and injured 13 others south of Riyadh on Saturday, according to the Civil Defense agency. The incident followed joint strikes by Israel and the United States against Iran, which prompted retaliatory actions across the region. Kuwait also reported three deaths among Egyptian nationals due to falling shrapnel. Iran's Islamic Revolution Guard Corps said it targeted military sites in several countries and barred oil tankers from docking in the Persian Gulf.",
+  "take": "The widening military escalation threatens broader regional stability and key shipping routes, with potential knock-on effects for global energy supplies and trade.",
+  "stat": "12",
+  "statLabel": "People killed by falling missile debris south of Riyadh",
+  "label": "What this means next",
+  "art": "helmet",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "world",
+  "wr": "mideast",
+  "wt": "conflict",
+  "id": "missile-debris-kills-12-in-saudi-arabia-2027-01-02",
+  "src": "Africanews",
+  "url": "http://www.africanews.com/2027/01/02/saudi-arabia-says-missile-debris-kills-12-as-iran-conflict-widens/",
+  "via": "wire",
+  "ts": 1798913092335
+ },
+ {
+  "tag": "South Africa · Football",
+  "title": "Mamelodi Sundowns forward Arthur Sales dies after training injury",
+  "hook": "The Brazilian footballer passed away following a serious head injury sustained during a training session with his club.",
+  "body": "Arthur Sales died following a serious head injury from a collision in training nearly two weeks ago. The 24-year-old forward had been hospitalized since the incident. His South African club Mamelodi Sundowns confirmed his passing and appealed for privacy for his loved ones. The Brazilian soccer confederation also paid tribute to the player, noting his earlier career roots with Vasco da Gama.",
+  "take": "The sudden loss highlights the unpredictable physical risks players face both on the pitch and in training. It brings profound grief to the football community across South Africa and Brazil.",
+  "stat": "24",
+  "statLabel": "Age of the Brazilian footballer at the time of his passing",
+  "label": "Why this matters",
+  "art": "ball",
+  "aud": [
+   "young",
+   "grown"
+  ],
+  "cat": "africa",
+  "reg": "south",
+  "c": "South Africa",
+  "sub": "tragedy",
+  "id": "mamelodi-sundowns-forward-arthur-sales-dies-after-2027-01-02",
+  "src": "Africanews",
+  "url": "http://www.africanews.com/2027/01/02/24-year-old-brazilian-footballer-arthur-sales-dies-after-training-injury/",
+  "via": "wire",
+  "ts": 1798913032335
+ }
+]
